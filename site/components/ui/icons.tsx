@@ -46,6 +46,10 @@ export function CloseIcon(props: IconProps) {
   );
 }
 
+export function SearchIcon(props: IconProps) {
+  return <svg viewBox="0 0 24 24" {...stroke} {...base(props)}><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>;
+}
+
 export function SealIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 32 32" {...stroke} {...base(props)}>

@@ -22,7 +22,7 @@ export function FeaturedPerfume({
 
   return (
     <section aria-labelledby="destaque-title" className="border-t border-line" data-featured>
-      <div className="mx-auto grid w-full max-w-[80rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-28">
+      <div className="mx-auto grid w-full max-w-[100rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-28">
         <div className="lg:col-span-5">
           <div className="lg:sticky lg:top-24" data-featured-bottle>
             <Parallax from={-28} to={28}>

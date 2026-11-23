@@ -5,6 +5,7 @@ import type { Product } from "@/lib/catalog/types";
 import { formatPrice } from "@/lib/format";
 import { lineLabel } from "@/lib/whatsapp";
 import { PriceValue } from "@/components/motion/PriceRoll";
+import { photoPresentation } from "@/lib/images/presentation";
 
 /** Tira de papel com fio de 1px e ponta cortada. */
 export function Strip({
@@ -95,12 +96,16 @@ export function ProductPhoto({
   p,
   sizes,
   preload = false,
+  eager = false,
+  alt,
   className = "",
   nameClassName = "text-[clamp(1.5rem,7vw,2.25rem)]",
 }: {
   p: Product;
   sizes: string;
   preload?: boolean;
+  eager?: boolean;
+  alt?: string;
   className?: string;
   nameClassName?: string;
 }) {
@@ -125,15 +130,17 @@ export function ProductPhoto({
       </div>
     );
   }
+  const photo = photoPresentation(p.image_path);
   return (
-    <div className={`relative aspect-[4/5] overflow-hidden bg-paper-deep ${className}`}>
+    <div data-photo-framing={photo?.framing} style={photo ? { "--photo-surface": photo.surface, "--photo-scale": photo.scale ?? 1 } as CSSProperties : undefined} className={`product-photo relative overflow-hidden ${className}`}>
       <Image
         src={p.image_path}
-        alt={altFor(p)}
+        alt={alt ?? altFor(p)}
         fill
         sizes={sizes}
         preload={preload}
-        className={`object-cover ${soldOut ? "grayscale-[0.7] opacity-80" : ""}`}
+        loading={!preload && eager ? "eager" : undefined}
+        className={soldOut ? "grayscale-[0.7] opacity-80" : ""}
       />
     </div>
   );

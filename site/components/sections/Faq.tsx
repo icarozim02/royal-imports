@@ -5,7 +5,7 @@ export function Faq({ faq }: { faq: Settings["faq"] }) {
   if (!faq.length) return null;
   return (
     <section aria-labelledby="faq-title" className="border-t border-line">
-      <div className="mx-auto grid w-full max-w-[80rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-24">
+      <div className="mx-auto grid w-full max-w-[100rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-24">
         <h2
           id="faq-title"
           className="font-wide text-[clamp(2rem,6vw,3.5rem)] leading-[1.02] font-light tracking-[-0.035em] lg:col-span-5"

@@ -7,7 +7,7 @@ export function Store({ settings, whatsapp }: { settings: Settings; whatsapp: st
 
   return (
     <section id="loja" aria-labelledby="loja-title" className="border-t border-line">
-      <div className="mx-auto grid w-full max-w-[80rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-24">
+      <div className="mx-auto grid w-full max-w-[100rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-24">
         <div className={address ? "lg:col-span-5" : "lg:col-span-8"}>
           <h2
             id="loja-title"

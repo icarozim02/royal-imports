@@ -5,6 +5,7 @@ import { CloseIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { OldPrice, PriceTag, ProductPhoto, Strip, productMeta, tiersOf } from "@/components/ui/product-bits";
 import { displayName } from "@/lib/catalog/select";
 import type { Product } from "@/lib/catalog/types";
+import { ProductGallery } from "./ProductGallery";
 
 /**
  * Gaveta de notas sobre <dialog> modal: o navegador prende o foco dentro dela e
@@ -27,7 +28,11 @@ export function ProductSheet({
   const ref = useRef<HTMLDialogElement>(null);
   // Na saída a gaveta desliza com o conteúdo de quem estava aberto; não esvazia antes.
   const [shown, setShown] = useState({ product, installments, href });
-  if (product && product !== shown.product) setShown({ product, installments, href });
+  const [copyState, setCopyState] = useState("");
+  if (product && product !== shown.product) {
+    setShown({ product, installments, href });
+    setCopyState("");
+  }
 
   useEffect(() => {
     const d = ref.current;
@@ -93,6 +98,7 @@ export function ProductSheet({
           </div>
 
           <div className="flex-1 overflow-y-auto px-5 py-6 md:px-7">
+            <ProductGallery key={view.id} product={view} />
             {view.accords.length ? (
               <ul className="flex flex-wrap gap-2" aria-label="Acordes">
                 {view.accords.map((a) => (
@@ -122,6 +128,13 @@ export function ProductSheet({
                 </ul>
               </section>
             ) : null}
+            <button type="button" className="mt-5 min-h-11 text-sm underline" onClick={async () => {
+              try {
+                await navigator.clipboard.writeText(`${window.location.origin}${window.location.pathname}#produto-${encodeURIComponent(view.id)}`);
+                setCopyState("Link copiado.");
+              } catch { setCopyState("Copie o endereço desta página para compartilhar."); }
+            }}>Copiar link deste perfume</button>
+            <p className="text-sm text-muted" role="status">{copyState}</p>
           </div>
 
           <div className="border-t border-line px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] md:px-7 md:pb-7">

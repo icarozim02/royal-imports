@@ -6,7 +6,7 @@ const WA = /^https:\/\/wa\.me\/5561991662978/;
 const cards = (page: Page) => page.locator("[data-product-card]");
 
 test.describe("home", () => {
-  for (const width of [360, 390, 768, 1440]) {
+  for (const width of [360, 390, 768, 1024, 1440, 1920]) {
     test(`sem rolagem horizontal em ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
       await page.goto("/");
@@ -23,7 +23,7 @@ test.describe("home", () => {
     const hero = page.locator("#topo");
     await expect(hero.getByRole("heading", { level: 1 })).toHaveText("Perfume árabe original. O melhor preço da região.");
     await expect(hero.locator("[data-hero-stage]")).toContainText("Destaque Teste");
-    await expect(hero.locator("[data-hero-stage] img")).toHaveAttribute("alt", "Destaque Teste, Perfumes Árabes");
+    await expect(hero.getByRole("img", { name: "Destaque Teste, Perfumes Árabes", exact: true })).toBeVisible();
     await expect(hero.locator("[data-hero-strip]")).toHaveCount(3);
     await expect(page.locator("#scooters")).toContainText("Chegando em breve");
     await expect(page.locator("#scooters a[href^='https://wa.me/']")).toHaveCount(1);
@@ -35,6 +35,20 @@ test.describe("home", () => {
     await expect(link).toHaveAttribute("href", WA);
     const href = (await link.getAttribute("href"))!;
     expect(decodeURIComponent(href)).toContain("*Destaque Teste*");
+  });
+
+  test("hero vende o destaque na primeira dobra sem sobrepor preço e botão", async ({ page }) => {
+    for (const width of [360, 390, 768]) {
+      await page.setViewportSize({ width, height: 844 });
+      await page.goto("/");
+      await page.evaluate(() => document.fonts.ready);
+      const link = page.locator("[data-hero-ctas] a[href^='https://wa.me/']");
+      expect(decodeURIComponent((await link.getAttribute("href"))!)).toContain("*Destaque Teste*");
+      const cta = (await link.boundingBox())!;
+      const price = (await page.locator("[data-hero-price]").boundingBox())!;
+      expect(cta.y + cta.height, `${width}px: CTA na primeira dobra`).toBeLessThanOrEqual(844);
+      expect(cta.y >= price.y + price.height || cta.x >= price.x + price.width).toBe(true);
+    }
   });
 
   test("Brand Collection + Feminino mostra só esses; esgotado continua indo ao WhatsApp", async ({ page }) => {

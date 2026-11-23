@@ -51,7 +51,7 @@ export function ProductCard({
         {strip ? (
           <Strip
             cut={10}
-            className="pointer-events-none absolute right-5 -bottom-4 left-2 z-10 origin-left"
+            className="pointer-events-none mt-3"
             faceClassName="px-2.5 py-1.5 pr-5"
             data-card-strip=""
           >
@@ -69,7 +69,7 @@ export function ProductCard({
         ) : null}
       </div>
 
-      <div className={`flex flex-1 flex-col ${strip ? "mt-8" : "mt-4"}`}>
+      <div className="mt-4 flex flex-1 flex-col">
         <p className="font-typed text-[0.75rem] tracking-[0.06em] text-muted">{productMeta(p)}</p>
         <h3 className="mt-1 text-[1.0625rem] leading-snug font-medium text-pretty lg:text-lg">
           <button

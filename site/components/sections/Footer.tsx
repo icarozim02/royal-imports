@@ -1,4 +1,5 @@
 import { InstagramIcon, WhatsAppIcon } from "@/components/ui/icons";
+import { Brand } from "@/components/ui/Brand";
 
 function phoneLabel(raw: string): string {
   const d = raw.replace(/\D/g, "").replace(/^55/, "");
@@ -9,9 +10,9 @@ function phoneLabel(raw: string): string {
 export function Footer({ whatsappNumber, whatsapp }: { whatsappNumber: string; whatsapp: string }) {
   return (
     <footer className="on-ink bg-ink text-paper">
-      <div className="mx-auto w-full max-w-[80rem] px-4 pt-14 pb-28 sm:px-6 lg:px-8 lg:pt-20 lg:pb-16">
+      <div className="mx-auto w-full max-w-[100rem] px-4 pt-14 pb-28 sm:px-6 lg:px-8 lg:pt-20 lg:pb-16">
         <p className="font-wide text-[clamp(1.75rem,7vw,4.5rem)] leading-none font-semibold tracking-[0.06em]">
-          ROYAL IMPORTS
+          <Brand large />
         </p>
         <div className="mt-10 grid gap-8 border-t border-white/15 pt-8 sm:grid-cols-3">
           <div>
@@ -46,7 +47,7 @@ export function Footer({ whatsappNumber, whatsapp }: { whatsappNumber: string; w
                 ["#loja", "Loja"],
               ].map(([href, label]) => (
                 <li key={href}>
-                  <a href={href} className="inline-flex min-h-11 items-center px-2 hover:text-paper hover:underline">
+                  <a href={href} className="inline-flex min-h-11 min-w-11 items-center px-2 hover:text-paper hover:underline">
                     {label}
                   </a>
                 </li>

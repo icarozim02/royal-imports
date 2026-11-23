@@ -1,4 +1,5 @@
 import { WhatsAppIcon } from "@/components/ui/icons";
+import Image from "next/image";
 import { PriceTag, ProductPhoto } from "@/components/ui/product-bits";
 import { displayName } from "@/lib/catalog/select";
 import type { Product, Settings } from "@/lib/catalog/types";
@@ -16,7 +17,7 @@ function specs(p: Product) {
 export function Scooters({ scooters, settings }: { scooters: Product[]; settings: Settings }) {
   return (
     <section id="scooters" aria-labelledby="scooters-title" className="border-t-2 border-scooter">
-      <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <div className="mx-auto w-full max-w-[100rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <h2
           id="scooters-title"
           className="font-wide text-[clamp(2.25rem,7vw,4rem)] leading-none font-light tracking-[-0.035em]"
@@ -25,16 +26,16 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
         </h2>
 
         {scooters.length === 0 ? (
-          <div className="mt-8 grid gap-8 lg:mt-12 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-7">
+          <div className="scooter-editorial mt-8 lg:mt-12">
+            <figure className="scooter-concept"><Image src="/brand/scooter-conceito.webp" alt="Scooter vermelha com banco em showroom, referência conceitual" width={1080} height={923} sizes="(min-width: 1024px) 60vw, 100vw" /><figcaption>Imagem conceitual gerada por IA. Modelos a confirmar.</figcaption></figure>
+            <div className="scooter-editorial-copy">
               <p className="font-wide text-[clamp(1.75rem,5.5vw,3rem)] leading-[1.05] font-semibold tracking-[-0.03em] text-scooter">
                 Chegando em breve
               </p>
               <p className="mt-4 max-w-[44ch] text-[1.0625rem] leading-relaxed text-muted">
                 Scooter elétrica com banco, pra rodar pela cidade. Quer saber dos modelos e do preço? Chama no WhatsApp.
               </p>
-            </div>
-            <div className="lg:col-span-5 lg:justify-self-end">
+              <div className="mt-7">
               <a
                 href={whatsappHref(null, settings)}
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 bg-scooter px-7 font-medium text-paper transition-colors hover:bg-[#9f1f26] sm:w-auto"
@@ -42,6 +43,7 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
                 <WhatsAppIcon size={18} />
                 Chamar no WhatsApp
               </a>
+              </div>
             </div>
           </div>
         ) : (

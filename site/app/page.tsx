@@ -10,6 +10,7 @@ import { Scooters } from "@/components/sections/Scooters";
 import { Store } from "@/components/sections/Store";
 import { WhatsAppFab } from "@/components/sections/WhatsAppFab";
 import { WhyRoyal } from "@/components/sections/WhyRoyal";
+import { LocalBusinessJsonLd } from "@/components/LocalBusinessJsonLd";
 import { getCatalog } from "@/lib/catalog/source";
 import { heroMode, visibleProducts } from "@/lib/catalog/select";
 import type { Product } from "@/lib/catalog/types";
@@ -42,6 +43,7 @@ export default async function Home() {
 
   return (
     <>
+      <LocalBusinessJsonLd phone={settings.whatsapp} />
       <a
         href="#conteudo"
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-ink focus:px-4 focus:py-3 focus:text-paper"
@@ -64,7 +66,7 @@ export default async function Home() {
             "Loja física em Planaltina-DF e envio rastreado para outras cidades. Escolheu? É só chamar no WhatsApp."
           }
           installments={heroProduct ? installmentsFor(heroProduct, settings) : null}
-          whatsapp={general}
+          whatsapp={heroProduct ? whatsappHref(heroProduct, settings) : general}
         />
         <Collections products={perfumes} scooters={scooters} />
         <BrandMarquee />
