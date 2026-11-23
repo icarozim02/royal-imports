@@ -1,5 +1,7 @@
+import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import defaultSeed from "../../data/seed.json";
 import { productSchema, seedSchema, settingsSchema } from "./schema";
 import type { Product, Settings } from "./types";
 
@@ -10,8 +12,10 @@ export function catalogMode(env: Record<string, string | undefined>): "seed" | "
 }
 
 async function fromSeed(): Promise<Catalog> {
-  const file = path.resolve(process.cwd(), process.env.SEED_PATH || "data/seed.json");
-  const parsed = seedSchema.safeParse(JSON.parse(await readFile(file, "utf8")));
+  const custom = process.env.SEED_PATH;
+  const file = custom ? path.resolve(process.cwd(), custom) : "data/seed.json";
+  const raw = custom ? JSON.parse(await readFile(file, "utf8")) : defaultSeed;
+  const parsed = seedSchema.safeParse(raw);
   if (!parsed.success) {
     throw new Error(`Seed invalido (${file}): ${parsed.error.message}`);
   }
@@ -19,14 +23,15 @@ async function fromSeed(): Promise<Catalog> {
 }
 
 async function fromSupabase(): Promise<Catalog> {
-  const { createSupabaseServerClient } = await import("../supabase/server");
-  const supabase = await createSupabaseServerClient();
+  const { createSupabasePublicClient } = await import("../supabase/public");
+  const supabase = createSupabasePublicClient();
   const [prods, sett] = await Promise.all([
     supabase.from("products").select("*").neq("status", "oculto").order("sort"),
-    supabase.from("settings").select("*").limit(1).single(),
+    supabase.from("settings").select("*").limit(1).maybeSingle(),
   ]);
   if (prods.error) throw new Error(`Supabase products: ${prods.error.message}`);
   if (sett.error) throw new Error(`Supabase settings: ${sett.error.message}`);
+  if (!sett.data) throw new Error("Settings ausente");
   return {
     products: productSchema.array().parse(prods.data),
     settings: settingsSchema.parse(sett.data),
