@@ -1,17 +1,17 @@
 # PROJETO (memória curta, ≤ 2 KB; atualizar ao fim de cada bloco)
 
-**O que é:** landing page de venda da Royal Imports (perfumes árabes/Brand Collection + scooters elétricas com banco), loja física em Planaltina-DF. Toda venda termina no WhatsApp do Deyvid (dono). Ele precisa trocar preço/catálogo pelo celular.
-**Stack (proposta, não aprovada):** Next.js App Router + Tailwind v4 + GSAP/Lenis · Supabase (banco, fotos, login do Deyvid) · Vercel.
-**Comandos:** (ainda sem código)
-**Estado (23/11/2026):** brainstorming. Material lido: kit do ChatGPT (`ROYAL_IMPORTS_LANDING_REFERENCIAS_V2.zip`), 41 artes de produto + 7 fotos limpas em `perfumes/`, Instagram @royal.perfumes.oficial, referência motochefebrasil.com.br. Catálogo PDF (52 MB) ainda não extraído.
-**Decidido:** direção CLARA (off-white/grafite/dourado pontual); Brand Collection por código + família, sem nome de grife. Design doc: `docs/superpowers/specs/2026-11-23-royal-landing-design.md`.
-**Pendências / próximo passo:** 1) Design doc APROVADO 23/11. Plano: `docs/superpowers/plans/2026-11-23-royal-landing.md` (Tasks 0-12), aguardando revisão + escolha de execução. 2) Task 7 (criar Supabase) e deploy precisam de OK. 3) Deyvid: scooters (modelos/preço/foto), endereço/horário, domínio.
+**O que é:** landing de venda da Royal Imports (perfumes árabes + Arabic/Brand Collection 25 ml + scooters em breve), loja em Planaltina-DF. Toda venda fecha no WhatsApp do Deyvid (dono), que vai editar o catálogo pelo celular.
+**Stack:** Next.js 16 + Tailwind v4 + GSAP/Lenis em `site/` · Supabase (ainda não criado) · Vercel. Branch `feat/landing`.
+**Comandos (em `site/`, npm com dangerouslyDisableSandbox):** `npm test` · `npm run test:e2e` · `npm run build` · preview `royal-site` na porta 3100.
+**Estado (23/11/2026):** Tasks 0-6 prontas e revisadas (design, esqueleto, domínio, catálogo de 55 produtos do PDF, fonte de dados, página pública, animações). Ícaro achou o visual GENÉRICO, e a próxima sessão é de refino.
+**Próximo passo:** 1) Ícaro roda `para-o-gpt/PROMPT-CHATGPT.md` no ChatGPT e salva o retorno/imagens em `para-o-gpt/retorno/`. 2) Sessão nova com `docs/prompts/PROXIMA-SESSAO-REFINO.md`. 3) Depois: T11 (SEO); T7-10 (Supabase/painel) precisam de OK.
 **Regras do projeto:**
-- Nunca inventar preço, specs de scooter, garantia ou estoque.
-- Brand Collection: não citar o nome do perfume de grife "inspirado" (marca registrada).
-- Preço é texto editável, nunca dentro da imagem (as 41 artes têm preço embutido; não servem como foto de card).
-- Scooter = modelo com banco (citycoco), nunca patinete em pé.
-**Como achar código:** grep; não ler pastas inteiras.
+- Paleta clara pinada; direção "fita de prova" (`.impeccable/surfaces/site-app-page-tsx.md`).
+- Nunca inventar preço/spec/depoimento; nunca nome de grife na Brand Collection (teste em `site/tests/fixtures/forbidden-names.ts`); nunca frasco gerado por IA.
+- Preço é texto (nunca na imagem); preço do hero aparece na 1ª pintura.
+- Plano: `docs/superpowers/plans/2026-11-23-royal-landing.md`; ledger: `.superpowers/sdd/2026-11-23-royal-landing/progress.md`.
 
 ## Aprendido
-- Kit do ChatGPT pede off-white minimalista, mas a marca real (Instagram/artes) é preto + dourado + verde-escuro. Decidir antes de desenhar.
+- Kit do ChatGPT pedia off-white; a marca real é preto/dourado. O dono escolheu claro.
+- As 41 artes do Instagram têm preço embutido: servem só como fonte de dados. As fotos do PDF têm ~480 px, então as fotos novas do Deyvid são o maior ganho visual.
+- O launch.json do preview vive em `Documents\skill claude\.claude\launch.json`, não na pasta do projeto.

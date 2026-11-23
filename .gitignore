@@ -16,3 +16,7 @@ out/
 test-results/
 playwright-report/
 __pycache__/
+
+# insumos/retorno do ChatGPT (fora do git)
+para-o-gpt/telas/
+para-o-gpt/retorno/
