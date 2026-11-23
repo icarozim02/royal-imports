@@ -17,7 +17,8 @@ const courierPrime = Courier_Prime({
 });
 
 export const metadata: Metadata = {
-  title: "Royal Imports",
+  title: "Royal Imports | Perfume árabe original em Planaltina-DF",
+  description: "Perfume árabe original com o melhor preço da região. Loja física em Planaltina-DF e envio rastreado. Escolha no site e fecha no WhatsApp.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

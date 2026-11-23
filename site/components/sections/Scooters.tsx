@@ -1,0 +1,98 @@
+import { WhatsAppIcon } from "@/components/ui/icons";
+import { PriceTag, ProductPhoto } from "@/components/ui/product-bits";
+import { displayName } from "@/lib/catalog/select";
+import type { Product, Settings } from "@/lib/catalog/types";
+import { installmentsFor, whatsappHref } from "@/lib/whatsapp";
+
+function specs(p: Product) {
+  const s = p.specs ?? {};
+  return [
+    s.speed_kmh != null ? { label: "Velocidade", value: String(s.speed_kmh), unit: "km/h" } : null,
+    s.range_km != null ? { label: "Autonomia", value: String(s.range_km), unit: "km" } : null,
+    s.power_w != null ? { label: "Potência", value: String(s.power_w), unit: "W" } : null,
+  ].filter((x): x is { label: string; value: string; unit: string } => x != null);
+}
+
+export function Scooters({ scooters, settings }: { scooters: Product[]; settings: Settings }) {
+  return (
+    <section id="scooters" aria-labelledby="scooters-title" className="border-t-2 border-scooter">
+      <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+        <h2
+          id="scooters-title"
+          className="font-wide text-[clamp(2.25rem,7vw,4rem)] leading-none font-light tracking-[-0.035em]"
+        >
+          Scooters elétricas
+        </h2>
+
+        {scooters.length === 0 ? (
+          <div className="mt-8 grid gap-8 lg:mt-12 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-7">
+              <p className="font-wide text-[clamp(1.75rem,5.5vw,3rem)] leading-[1.05] font-semibold tracking-[-0.03em] text-scooter">
+                Chegando em breve
+              </p>
+              <p className="mt-4 max-w-[44ch] text-[1.0625rem] leading-relaxed text-muted">
+                Scooter elétrica com banco, pra rodar pela cidade. Quer saber dos modelos e do preço? Chama no WhatsApp.
+              </p>
+            </div>
+            <div className="lg:col-span-5 lg:justify-self-end">
+              <a
+                href={whatsappHref(null, settings)}
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2 bg-scooter px-7 font-medium text-paper transition-colors hover:bg-[#9f1f26] sm:w-auto"
+              >
+                <WhatsAppIcon size={18} />
+                Chamar no WhatsApp
+              </a>
+            </div>
+          </div>
+        ) : (
+          <ul className="mt-10 grid gap-x-7 gap-y-14 md:grid-cols-2 lg:mt-14">
+            {scooters.map((p) => {
+              const sp = specs(p);
+              const cnh = p.specs?.needs_cnh;
+              const inst = installmentsFor(p, settings);
+              return (
+                <li key={p.id} className="flex flex-col" data-scooter-card>
+                  <ProductPhoto p={p} sizes="(min-width: 768px) 46vw, 92vw" />
+                  <h3 className="font-wide mt-6 text-2xl font-normal">{displayName(p)}</h3>
+                  {sp.length ? (
+                    <dl className="mt-5 grid grid-cols-3 border-y border-line">
+                      {sp.map((s) => (
+                        <div key={s.label} className="py-4 pr-2">
+                          <dt className="font-typed text-xs tracking-[0.1em] text-muted uppercase">{s.label}</dt>
+                          <dd className="font-wide mt-1 text-[1.75rem] font-semibold tabular-nums">
+                            {s.value}
+                            <span className="ml-1 text-sm font-normal">{s.unit}</span>
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  ) : null}
+                  {cnh != null ? (
+                    <p className="mt-4 self-start border border-scooter px-2.5 py-1 font-typed text-sm">
+                      Precisa de CNH? {cnh ? "Sim" : "Não"}
+                    </p>
+                  ) : null}
+                  <div className="mt-6 flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                      <PriceTag cents={p.price_cents} className="block text-[2.25rem]" />
+                      {inst > 1 && p.price_cents != null ? (
+                        <p className="mt-1 text-sm text-muted">até {inst}x sem juros</p>
+                      ) : null}
+                    </div>
+                    <a
+                      href={whatsappHref(p, settings)}
+                      className="inline-flex min-h-12 items-center gap-2 bg-scooter px-6 font-medium text-paper hover:bg-[#9f1f26]"
+                    >
+                      <WhatsAppIcon size={18} />
+                      Quero esta
+                    </a>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </div>
+    </section>
+  );
+}
