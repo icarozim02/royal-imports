@@ -12,9 +12,9 @@ export const productSchema: z.ZodType<Product> = z.object({
   brand: z.string().nullable(),
   gender: z.enum(["feminino", "masculino", "unissex"]).nullable(),
   size_ml: z.number().nullable(),
-  price_cents: z.number().int().nullable(),
-  old_price_cents: z.number().int().nullable(),
-  installments: z.number().int().nullable(),
+  price_cents: z.number().int().nonnegative().nullable(),
+  old_price_cents: z.number().int().nonnegative().nullable(),
+  installments: z.number().int().nonnegative().nullable(),
   accords: z.array(z.string()),
   notes_top: z.array(z.string()),
   notes_heart: z.array(z.string()),
@@ -30,7 +30,7 @@ export const productSchema: z.ZodType<Product> = z.object({
   image_path: z.string().nullable(),
   status: z.enum(["ativo", "esgotado", "oculto"]),
   featured: z.boolean(),
-  sort: z.number(),
+  sort: z.number().nonnegative(),
 });
 
 export const settingsSchema: z.ZodType<Settings> = z.object({

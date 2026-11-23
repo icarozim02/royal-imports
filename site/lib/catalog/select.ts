@@ -1,7 +1,7 @@
 import type { Line, Product } from "./types";
 
 export function displayName(p: Product): string {
-  if (p.line === "brand_25") return p.code ? `Brand Nº ${p.code}` : p.name;
+  if (p.line === "brand_25") return p.code ? `Brand Nº ${p.code}` : "Brand Collection";
   if (p.line === "arabic_25") {
     if (p.name && p.code) return `${p.name} Nº ${p.code}`;
     if (p.code) return `Nº ${p.code}`;

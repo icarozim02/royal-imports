@@ -9,15 +9,14 @@ export function formatPrice(cents: number): string {
 }
 
 export function parsePrice(input: string): number | null {
-  let s = input.replace(/[^\d.,]/g, "");
-  if (!/\d/.test(s)) return null;
-  if (s.includes(",")) {
-    s = s.replace(/\./g, "").replace(",", ".");
-  } else if (s.includes(".")) {
-    const i = s.lastIndexOf(".");
-    const decimals = s.length - i - 1;
-    s = decimals >= 1 && decimals <= 2 ? s.slice(0, i).replace(/\./g, "") + "." + s.slice(i + 1) : s.replace(/\./g, "");
-  }
-  const n = Number(s);
-  return Number.isFinite(n) ? Math.round(n * 100) : null;
+  if (input.includes("-")) return null;
+  const s = input.replace(/[^\d.,]/g, "");
+  const m =
+    s.match(/^(\d{1,3}(?:\.\d{3})+|\d+),(\d{1,2})$/) ?? // 1.299,90 | 259,9
+    s.match(/^(\d+)\.(\d{1,2})$/) ?? // 79.90
+    s.match(/^(\d{1,3}(?:\.\d{3})+|\d+)()$/); // 1.299 | 79
+  if (!m) return null;
+  const reais = Number(m[1].replace(/\./g, ""));
+  const dec = Number((m[2] + "00").slice(0, 2));
+  return reais * 100 + dec;
 }

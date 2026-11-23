@@ -29,6 +29,12 @@ describe("format", () => {
     expect(parsePrice("R$ 79,90")).toBe(7990);
     expect(parsePrice("79.90")).toBe(7990);
     expect(parsePrice("abc")).toBeNull();
+    expect(parsePrice("1.299")).toBe(129900);
+    expect(parsePrice("0,5")).toBe(50);
+    expect(parsePrice("")).toBeNull();
+    expect(parsePrice("-5")).toBeNull();
+    expect(parsePrice("1.299,9")).toBe(129990);
+    expect(parsePrice("1.5.0")).toBeNull();
   });
 });
 
@@ -70,6 +76,7 @@ describe("displayName", () => {
     expect(displayName(mk({ line: "arabic_25", code: "A020", name: "Lattafa" }))).toBe("Lattafa Nº A020");
     expect(displayName(mk({ line: "arabic_25", code: null, name: "Lattafa" }))).toBe("Lattafa");
     expect(displayName(mk({ line: "arabic_25", code: "A020", name: "" }))).toBe("Nº A020");
+    expect(displayName(mk({ line: "brand_25", code: null, name: "Chanel" }))).toBe("Brand Collection");
     expect(displayName(mk())).toBe("Yara");
   });
 });
