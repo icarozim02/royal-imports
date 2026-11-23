@@ -13,7 +13,8 @@ export function catalogMode(env: Record<string, string | undefined>): "seed" | "
 
 async function fromSeed(): Promise<Catalog> {
   const custom = process.env.SEED_PATH;
-  const file = custom ? path.resolve(process.cwd(), custom) : "data/seed.json";
+  // SEED_PATH só serve a testes/dev; o ignore evita que o build rastreie o projeto inteiro.
+  const file = custom ? path.resolve(/*turbopackIgnore: true*/ process.cwd(), custom) : "data/seed.json";
   const raw = custom ? JSON.parse(await readFile(file, "utf8")) : defaultSeed;
   const parsed = seedSchema.safeParse(raw);
   if (!parsed.success) {

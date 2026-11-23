@@ -1,0 +1,660 @@
+{
+  "products": [
+    {
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Doce",
+        "Baunilha",
+        "Atalcado"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/yara.webp",
+      "status": "ativo",
+      "featured": true,
+      "sort": 10,
+      "id": "e2e-destaque",
+      "line": "arabe_100",
+      "name": "Destaque Teste"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 19990,
+      "old_price_cents": 25990,
+      "installments": null,
+      "accords": [
+        "Doce",
+        "Caramelo"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/eclaire.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 20,
+      "id": "e2e-promo",
+      "line": "arabe_100",
+      "name": "Promo Teste"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "French Avenue",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 129990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Amadeirado Especiado Intenso",
+        "Couro Defumado",
+        "Âmbar"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/khamrah.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 30,
+      "id": "e2e-longo",
+      "line": "arabe_100",
+      "name": "Nome Extremamente Comprido Para Testar Quebra De Linha Intense"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 20000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/asad.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 40,
+      "id": "e2e-arabe-0",
+      "line": "arabe_100",
+      "name": "Árabe Teste 1"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 21000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/khamrah.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 50,
+      "id": "e2e-arabe-1",
+      "line": "arabe_100",
+      "name": "Árabe Teste 2"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 22000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/delilah.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 60,
+      "id": "e2e-arabe-2",
+      "line": "arabe_100",
+      "name": "Árabe Teste 3"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 23000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/tiara.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 70,
+      "id": "e2e-arabe-3",
+      "line": "arabe_100",
+      "name": "Árabe Teste 4"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 24000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/raneen.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 80,
+      "id": "e2e-arabe-4",
+      "line": "arabe_100",
+      "name": "Árabe Teste 5"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 25000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/angham.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 90,
+      "id": "e2e-arabe-5",
+      "line": "arabe_100",
+      "name": "Árabe Teste 6"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 26000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/intrude.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 100,
+      "id": "e2e-arabe-6",
+      "line": "arabe_100",
+      "name": "Árabe Teste 7"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 27000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/victoria.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 110,
+      "id": "e2e-arabe-7",
+      "line": "arabe_100",
+      "name": "Árabe Teste 8"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 28000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/yum-yum.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 120,
+      "id": "e2e-arabe-8",
+      "line": "arabe_100",
+      "name": "Árabe Teste 9"
+    },
+    {
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 10000,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/catalog/asad.webp",
+      "status": "oculto",
+      "featured": false,
+      "sort": 130,
+      "id": "e2e-oculto",
+      "line": "arabe_100",
+      "name": "Oculto Teste"
+    },
+    {
+      "code": "T001",
+      "family": null,
+      "brand": null,
+      "gender": null,
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": null,
+      "status": "ativo",
+      "featured": false,
+      "sort": 140,
+      "id": "e2e-sem-foto",
+      "line": "arabic_25",
+      "name": "Sem Foto"
+    },
+    {
+      "code": "A020",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 12990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/arabic-a020.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 150,
+      "id": "e2e-arabic-1",
+      "line": "arabic_25",
+      "name": "Spectro"
+    },
+    {
+      "code": "340",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-340.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 160,
+      "id": "e2e-brand-f1",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 340"
+    },
+    {
+      "code": "216",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-216.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 170,
+      "id": "e2e-brand-f2",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 216"
+    },
+    {
+      "code": "423",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-423.webp",
+      "status": "esgotado",
+      "featured": false,
+      "sort": 180,
+      "id": "e2e-brand-esgotado",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 423"
+    },
+    {
+      "code": "005",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-005.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 190,
+      "id": "e2e-brand-m1",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 005"
+    },
+    {
+      "code": "321",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-321.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 200,
+      "id": "e2e-brand-m2",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 321"
+    }
+  ],
+  "settings": {
+    "whatsapp": "5561991662978",
+    "address": null,
+    "hours": null,
+    "hero_title": null,
+    "hero_text": null,
+    "notice": null,
+    "faq": [],
+    "installments_default": {
+      "arabe_100": 5,
+      "arabic_25": 2,
+      "brand_25": 2,
+      "scooter": 1,
+      "kit": 1
+    }
+  }
+}
