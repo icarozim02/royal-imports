@@ -32,7 +32,7 @@
         "Sândalo"
       ],
       "specs": null,
-      "image_path": "/catalog/yara.webp",
+      "image_path": "/brand/products/yara-studio-v1.webp",
       "status": "ativo",
       "featured": true,
       "sort": 10
@@ -67,7 +67,7 @@
         "Sândalo"
       ],
       "specs": null,
-      "image_path": "/catalog/yara-moi.webp",
+      "image_path": "/brand/products/yara-moi-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 20
@@ -180,7 +180,7 @@
         "Sândalo"
       ],
       "specs": null,
-      "image_path": "/catalog/fakhar-rose.webp",
+      "image_path": "/brand/products/fakhar-rose-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 50
@@ -218,7 +218,7 @@
         "Âmbar"
       ],
       "specs": null,
-      "image_path": "/catalog/yum-yum.webp",
+      "image_path": "/brand/king-yum-yum.webp",
       "status": "ativo",
       "featured": false,
       "sort": 60
@@ -255,7 +255,7 @@
         "Almíscar"
       ],
       "specs": null,
-      "image_path": "/catalog/eclaire.webp",
+      "image_path": "/brand/products/eclaire-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 70
@@ -287,7 +287,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/victoria.webp",
+      "image_path": "/brand/products/victoria-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 80
@@ -323,7 +323,7 @@
         "Cedro"
       ],
       "specs": null,
-      "image_path": "/catalog/shagaf-al-ward.webp",
+      "image_path": "/brand/king-shagaf-al-ward.webp",
       "status": "ativo",
       "featured": false,
       "sort": 90
@@ -360,7 +360,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/intrude.webp",
+      "image_path": "/brand/king-intrude.webp",
       "status": "ativo",
       "featured": false,
       "sort": 100
@@ -397,7 +397,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/tiara.webp",
+      "image_path": "/brand/products/tiara-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 110
@@ -434,7 +434,7 @@
         "Patchouli"
       ],
       "specs": null,
-      "image_path": "/catalog/sabah-al-ward.webp",
+      "image_path": "/brand/king-sabah-al-ward.webp",
       "status": "ativo",
       "featured": false,
       "sort": 120
@@ -472,7 +472,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/delilah.webp",
+      "image_path": "/brand/king-delilah.webp",
       "status": "ativo",
       "featured": false,
       "sort": 130
@@ -546,7 +546,7 @@
         "Almíscar"
       ],
       "specs": null,
-      "image_path": "/catalog/bad-femme.webp",
+      "image_path": "/brand/products/bad-femme-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 150
@@ -696,7 +696,7 @@
         "Almíscar"
       ],
       "specs": null,
-      "image_path": "/catalog/angham.webp",
+      "image_path": "/brand/products/angham-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 190
@@ -732,7 +732,7 @@
         "Vetiver"
       ],
       "specs": null,
-      "image_path": "/catalog/tharwah-gold.webp",
+      "image_path": "/brand/products/tharwah-gold-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 200
@@ -845,7 +845,7 @@
         "Iris"
       ],
       "specs": null,
-      "image_path": "/catalog/asad.webp",
+      "image_path": "/brand/king-asad.webp",
       "status": "ativo",
       "featured": false,
       "sort": 230
@@ -883,7 +883,7 @@
         "Vetiver"
       ],
       "specs": null,
-      "image_path": "/catalog/asad-bourbon.webp",
+      "image_path": "/brand/products/asad-bourbon-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 240
@@ -921,7 +921,7 @@
         "Patchouli"
       ],
       "specs": null,
-      "image_path": "/catalog/asad-elixir.webp",
+      "image_path": "/brand/king-asad-elixir.webp",
       "status": "ativo",
       "featured": false,
       "sort": 250
@@ -959,7 +959,7 @@
         "Madeira de Âmbar"
       ],
       "specs": null,
-      "image_path": "/catalog/fakhar-black.webp",
+      "image_path": "/brand/products/fakhar-black-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 260
@@ -997,7 +997,7 @@
         "Sândalo"
       ],
       "specs": null,
-      "image_path": "/catalog/fakhar-platin.webp",
+      "image_path": "/brand/king-fakhar-platin.webp",
       "status": "ativo",
       "featured": false,
       "sort": 270
@@ -1035,7 +1035,7 @@
         "Cedro"
       ],
       "specs": null,
-      "image_path": "/catalog/attar-we-sal.webp",
+      "image_path": "/brand/products/attar-we-sal-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 280
@@ -1073,7 +1073,7 @@
         "Âmbar Cinzento"
       ],
       "specs": null,
-      "image_path": "/catalog/vulcan-feu.webp",
+      "image_path": "/brand/products/vulcan-feu-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 290
@@ -1111,7 +1111,7 @@
         "Âmbar"
       ],
       "specs": null,
-      "image_path": "/catalog/his-confession.webp",
+      "image_path": "/brand/products/his-confession-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 300
@@ -1149,7 +1149,7 @@
         "Âmbar"
       ],
       "specs": null,
-      "image_path": "/catalog/hawas-kobra.webp",
+      "image_path": "/brand/products/hawas-kobra-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 310
@@ -1298,7 +1298,7 @@
         "Ladano"
       ],
       "specs": null,
-      "image_path": "/catalog/the-kingdom.webp",
+      "image_path": "/brand/products/the-kingdom-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 350
@@ -1336,7 +1336,7 @@
         "Vetiver"
       ],
       "specs": null,
-      "image_path": "/catalog/odyssey-mandarin-sky.webp",
+      "image_path": "/brand/king-odyssey-mandarin-sky.webp",
       "status": "ativo",
       "featured": false,
       "sort": 360
@@ -1374,7 +1374,7 @@
         "Musgo de Carvalho"
       ],
       "specs": null,
-      "image_path": "/catalog/maahir-legacy.webp",
+      "image_path": "/brand/king-maahir-legacy.webp",
       "status": "ativo",
       "featured": false,
       "sort": 370
@@ -1412,7 +1412,7 @@
         "Almíscar"
       ],
       "specs": null,
-      "image_path": "/catalog/historic-olmeda.webp",
+      "image_path": "/brand/king-historic-olmeda.webp",
       "status": "ativo",
       "featured": false,
       "sort": 380
@@ -1450,7 +1450,7 @@
         "Madeira Guaiac"
       ],
       "specs": null,
-      "image_path": "/catalog/art-of-nature-ii.webp",
+      "image_path": "/brand/king-art-of-nature-ii.webp",
       "status": "ativo",
       "featured": false,
       "sort": 390
@@ -1524,7 +1524,7 @@
         "Madeira de Âmbar"
       ],
       "specs": null,
-      "image_path": "/catalog/khamrah.webp",
+      "image_path": "/brand/products/khamrah-studio-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 410
@@ -1597,7 +1597,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/al-noble-wazeer.webp",
+      "image_path": "/brand/king-al-noble-wazeer.webp",
       "status": "ativo",
       "featured": false,
       "sort": 430
@@ -1634,7 +1634,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-005.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 440
@@ -1671,7 +1671,7 @@
         "Cedro"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-340.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 450
@@ -1743,7 +1743,7 @@
         "Cedro"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-216.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 470
@@ -1817,7 +1817,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-329.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 490
@@ -1854,7 +1854,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-214.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 500
@@ -1890,7 +1890,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-423.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 510
@@ -1926,7 +1926,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/brand-321.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 520
@@ -1962,7 +1962,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/arabic-a020.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 530
@@ -2000,7 +2000,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/arabic-a019.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 540
@@ -2037,7 +2037,7 @@
         "Musk"
       ],
       "specs": null,
-      "image_path": "/catalog/arabic-a031.webp",
+      "image_path": null,
       "status": "ativo",
       "featured": false,
       "sort": 550

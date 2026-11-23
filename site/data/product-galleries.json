@@ -1,0 +1,50 @@
+{
+  "asad-bourbon": [
+    {
+      "src": "/brand/king-asad-bourbon-package.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "fakhar-rose": [
+    {
+      "src": "/brand/products/fakhar-rose-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "victoria": [
+    {
+      "src": "/brand/products/victoria-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "angham": [
+    {
+      "src": "/brand/products/angham-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "tharwah-gold": [
+    {
+      "src": "/brand/products/tharwah-gold-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "fakhar-black": [
+    {
+      "src": "/brand/products/fakhar-black-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "his-confession": [
+    {
+      "src": "/brand/products/his-confession-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "the-kingdom": [
+    {
+      "src": "/brand/products/the-kingdom-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ]
+}

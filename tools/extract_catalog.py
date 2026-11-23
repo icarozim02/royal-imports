@@ -259,6 +259,22 @@ def main():
             status="ativo", featured=it["id"] == "yara", sort=0,
         ))
     products += build_25()
+    # Preserve the curated studio source when regenerating the PDF catalog.
+    curated_yara = ROOT / "site/public/brand/yara-studio.webp"
+    if curated_yara.is_file():
+        next(p for p in products if p["id"] == "yara")["image_path"] = "/brand/yara-studio.webp"
+    curation_file = ROOT / "site/public/brand/catalog-curation.json"
+    if curation_file.is_file():
+        for product_id, image_path in json.loads(curation_file.read_text(encoding="utf-8")).items():
+            product = next((p for p in products if p["id"] == product_id), None)
+            # Null explicitly quarantines artwork with unconfirmed physical packaging.
+            if image_path is None:
+                if product:
+                    product["image_path"] = None
+                continue
+            if (image_path.startswith("/brand/king-") or image_path.startswith("/brand/products/")) and image_path.endswith(".webp") and (ROOT / "site/public" / image_path.lstrip("/")).is_file():
+                if product:
+                    product["image_path"] = image_path
     for i, p in enumerate(products):
         p["sort"] = (i + 1) * 10
     seed = {

@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { seedSchema } from "../../lib/catalog/schema";
@@ -26,9 +26,12 @@ describe("seed.json", () => {
       if (!p.code) expect(p.status).toBe("oculto");
     }
   });
-  it("ids unicos e imagens apontam para /catalog", () => {
+  it("ids unicos e imagens locais existem em catalog ou brand", () => {
     const { products } = seedSchema.parse(JSON.parse(raw));
     expect(new Set(products.map((p) => p.id)).size).toBe(products.length);
-    for (const p of products) if (p.image_path) expect(p.image_path).toBe(`/catalog/${p.id}.webp`);
+    for (const p of products) if (p.image_path) {
+      expect(p.image_path).toMatch(/^\/(catalog|brand)\/(products\/)?[a-z0-9-]+\.webp$/);
+      expect(existsSync(join(__dirname, "../../public", p.image_path))).toBe(true);
+    }
   });
 });

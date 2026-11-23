@@ -27,8 +27,8 @@ async function fromSupabase(): Promise<Catalog> {
   const { createSupabasePublicClient } = await import("../supabase/public");
   const supabase = createSupabasePublicClient();
   const [prods, sett] = await Promise.all([
-    supabase.from("products").select("*").neq("status", "oculto").order("sort"),
-    supabase.from("settings").select("*").limit(1).maybeSingle(),
+    supabase.from("products").select("id,line,name,code,family,brand,gender,size_ml,price_cents,old_price_cents,installments,accords,notes_top,notes_heart,notes_base,specs,image_path,status,featured,sort").neq("status", "oculto").order("sort").limit(500),
+    supabase.from("settings").select("whatsapp,address,hours,hero_title,hero_text,notice,faq,installments_default").limit(1).maybeSingle(),
   ]);
   if (prods.error) throw new Error(`Supabase products: ${prods.error.message}`);
   if (sett.error) throw new Error(`Supabase settings: ${sett.error.message}`);

@@ -14,3 +14,13 @@ python -I tools/extract_catalog.py
   preco, genero so quando a arte diz). Nome de grife nunca entra; sem codigo confirmado seria `oculto`.
 - As grades Brand/Arabic do PDF (paginas 10-15 e 23-26) sao ignoradas.
 - Imagens: WebP, lado maior ate 1600 px, qualidade 82.
+
+Fonte curada: se `site/public/brand/yara-studio.webp` existir, o extrator preserva a referência dessa fotografia para Yara no seed. Sua origem e status de uso estão no manifesto/ORIGEM.md. Os demais produtos continuam vindos das fontes originais.
+
+A curadoria externa em site/public/brand/catalog-curation.json é reaplicada pelo extrator somente quando o arquivo local correspondente existe. tools/compare_king_catalog.py consulta a busca pública da referência com até3 requisições simultâneas, guarda o HTML/metadados fora do git e não altera preços/seed. A integração exige revisão visual separada e registro de direitos.
+
+Primeiro lote de estúdio: a curadoria também aceita caminhos /brand/products/*.webp e null explícito. Null mantém fora da vitrine uma arte cuja embalagem física não foi confirmada. Não substituir esse valor pelo arquivo antigo extraído. Os seis mestres são cópias sem edição das fontes curadas, produzidas por site/tests/prepare-studio-batch.mjs. O script é idempotente, compara hashes e verifica que os dados comerciais não mudaram.
+
+Neste ambiente, a validação do extrator usou o Python isolado em para-o-gpt/retorno/revisao-imagens/python-env/Scripts/python.exe, com pymupdf2.1 e Pillow13.0.0. A instalação global de Python não tinha pymupdf. O ambiente fica fora do git; não é dependência de execução do site.
+
+Lote2: scripts em site/tests/search-studio-remainders.mjs, collect-studio-candidates.mjs e prepare-studio-batch2.mjs fazem pesquisa pública, pranchas e integração revisada, respectivamente. A integração compara pixels RGBA antes/depois da conversão WebP sem perdas e preserva dimensões/dados comerciais. Fontes e aliases escolhidos constam no relatório docs/design/2026-11-23-lote2-imagens.md; os arquivos brutos ficam fora do git. O script do lote1 agora preserva metadados/aprovação do lote2 ao reexecutar.
