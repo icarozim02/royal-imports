@@ -178,6 +178,7 @@ def _n(top, heart, base):
 
 
 COMUM = ["Bergamota", "Limão", "Pimenta Preta", "Cardamomo"]
+# crop=None: rotulo de terceiros (High Heel Red Lady, Robotic Intense) no proprio frasco, sem imagem.
 ARTS_25 = [
     dict(id="brand-005", line="brand_25", code="005", name="Brand Collection Nº 005", gender="masculino",
          price=7990, family=None, art=1, crop=(0.44, 0.16, 1.0, 0.86),
@@ -186,13 +187,13 @@ ARTS_25 = [
          price=8990, family=None, art=40, crop=(0.42, 0.24, 1.0, 0.86),
          notes=_n(["Lichia", "Bergamota", "Pimenta Rosa", "Frutas Vermelhas"], ["Rosa", "Peônia", "Magnólia", "Jasmim"], ["Baunilha", "Âmbar", "Musk", "Cedro"])),
     dict(id="brand-267", line="brand_25", code="267", name="Brand Collection Nº 267", gender="feminino",
-         price=14990, family=None, art=19, crop=(0.34, 0.14, 1.0, 0.82),
+         price=14990, family=None, art=19, crop=None,
          notes=_n(["Frutas Vermelhas", "Pêra", "Bergamota"], ["Jasmim", "Flor de Laranjeira", "Rosa"], ["Baunilha", "Patchouli", "Âmbar", "Musk"])),
     dict(id="brand-216", line="brand_25", code="216", name="Brand Collection Nº 216", gender="feminino",
          price=9990, family=None, art=22, crop=(0.42, 0.10, 1.0, 0.80),
          notes=_n(["Bergamota", "Limão", "Pera", "Frutas Verdes"], ["Jasmim", "Rosa", "Lírio do Vale", "Peônia"], ["Âmbar", "Almíscar", "Madeiras Brancas", "Cedro"])),
     dict(id="brand-427", line="brand_25", code="427", name="Brand Collection Nº 427", gender=None,
-         price=12990, family="Amadeirado aromático", art=23, crop=(0.40, 0.22, 1.0, 0.84),
+         price=12990, family="Amadeirado aromático", art=23, crop=None,
          notes=_n(COMUM, ["Lavanda", "Gerânio", "Íris", "Sálvia"], ["Âmbar", "Patchouli", "Cedro", "Musk"])),
     dict(id="brand-329", line="brand_25", code="329", name="Brand Collection Nº 329", gender="masculino",
          price=9990, family="Aromático amadeirado", art=27, crop=(0.395, 0.28, 1.0, 0.84),
@@ -221,6 +222,15 @@ ARTS_25 = [
 def build_25():
     out = []
     for a in ARTS_25:
+        if a["crop"] is None:
+            (OUT_IMG / f"{a['id']}.webp").unlink(missing_ok=True)
+            out.append(dict(
+                id=a["id"], line=a["line"], name=a["name"], code=a["code"], family=a["family"], brand=None,
+                gender=a["gender"], size_ml=25, price_cents=a["price"], old_price_cents=None, installments=None,
+                accords=[], notes_top=a["notes"]["top"], notes_heart=a["notes"]["heart"], notes_base=a["notes"]["base"],
+                specs=None, image_path=None, status="ativo", featured=False, sort=0,
+            ))
+            continue
         path = ARTS / f"FOTO ROYAL    PARFUMS ({a['art']}).png"
         im = Image.open(path).convert("RGB")
         w, h = im.size

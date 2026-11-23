@@ -2,9 +2,10 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { seedSchema } from "../../lib/catalog/schema";
+import { forbiddenRegex } from "../fixtures/forbidden-names";
 
 const raw = readFileSync(join(__dirname, "../../data/seed.json"), "utf-8");
-const FORBIDDEN = /dior|chanel|invictus|valentino|burberry|212|good girl|scandal|le male|phantom|my self|d&g|la vie/i;
+const FORBIDDEN = forbiddenRegex();
 
 describe("seed.json", () => {
   it("valida contra o schema", () => {
@@ -13,6 +14,11 @@ describe("seed.json", () => {
   });
   it("nao contem nomes de grife", () => {
     expect(raw).not.toMatch(FORBIDDEN);
+  });
+  it("a regex proibida pega nomes e respeita limite de palavra", () => {
+    expect(FORBIDDEN.test("Black Opium")).toBe(true);
+    expect(FORBIDDEN.test("x 212 VIP")).toBe(true);
+    expect(FORBIDDEN.test("Angelica")).toBe(false);
   });
   it("brand_25 e arabic_25 tem codigo; sem codigo fica oculto", () => {
     const { products } = seedSchema.parse(JSON.parse(raw));
