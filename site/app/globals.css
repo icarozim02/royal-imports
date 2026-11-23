@@ -273,15 +273,15 @@ html:has(dialog[open]) {
 
 .motion-ok [data-hero-strip] {
   animation: fan-in 400ms var(--ease-out) backwards;
-  animation-delay: 220ms;
+  animation-delay: 100ms;
 }
 
 .motion-ok [data-hero-strip]:nth-child(2) {
-  animation-delay: 290ms;
+  animation-delay: 150ms;
 }
 
 .motion-ok [data-hero-strip]:nth-child(3) {
-  animation-delay: 360ms;
+  animation-delay: 200ms;
 }
 
 /* Blocos que entram ao aparecer na tela (Reveal). */
@@ -303,8 +303,11 @@ html:has(dialog[open]) {
 .motion-ok [data-reveal][data-in] > :nth-child(5) { animation-delay: 240ms; }
 .motion-ok [data-reveal][data-in] > :nth-child(n + 6) { animation-delay: 300ms; }
 
-/* Preço: os dígitos reais ficam invisíveis só até a camada que rola terminar. */
-.motion-ok [data-price-value][data-roll]:not([data-rolled]) {
+/*
+ * Preço: o texto real só fica invisível enquanto a camada que rola está em cima dele
+ * (data-rolling entra e sai junto com a camada). Preço que nunca rola nunca some.
+ */
+[data-price-value][data-rolling] {
   color: transparent;
 }
 

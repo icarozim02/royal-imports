@@ -103,6 +103,42 @@ for (const width of [390, 1440]) {
   });
 }
 
+test("com movimento, preço do hero e preço abaixo da dobra ficam visíveis antes de rolar", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-motion-ready", "");
+  // O preço do hero não rola: nasce pronto.
+  await expect(page.locator("#topo [data-price-value]")).not.toHaveAttribute("data-roll", /.*/);
+  const state = await page.evaluate(() => {
+    const color = (el: Element) => getComputedStyle(el).color;
+    const hero = document.querySelector("#topo [data-price-value]")!;
+    const below = [...document.querySelectorAll("[data-product-card] [data-price-value]")].find(
+      (el) => el.getBoundingClientRect().top > window.innerHeight,
+    );
+    return {
+      hero: color(hero),
+      below: below ? color(below) : null,
+      belowText: below?.textContent ?? null,
+      belowRolling: below?.hasAttribute("data-rolling") ?? null,
+    };
+  });
+  expect(state.hero).not.toBe("rgba(0, 0, 0, 0)");
+  expect(state.below, "deveria haver um card abaixo da dobra").not.toBeNull();
+  expect(state.below).not.toBe("rgba(0, 0, 0, 0)");
+  expect(state.belowRolling).toBe(false);
+  expect(state.belowText).toMatch(/^\d{1,3}(\.\d{3})*,\d{2}$/);
+});
+
+test("título do hero tem nome acessível inteiro, palavras soltas ficam fora da árvore", async ({ page }) => {
+  await page.goto("/");
+  const title = "Perfume árabe original. O melhor preço da região.";
+  const h1 = page.getByRole("heading", { level: 1, name: title, exact: true });
+  await expect(h1).toHaveAttribute("aria-label", title);
+  const words = h1.locator("[data-hero-word]");
+  expect(await words.count()).toBe(title.split(" ").length);
+  for (const w of await words.all()) await expect(w).toHaveAttribute("aria-hidden", "true");
+});
+
 test("gaveta abre e fecha com animação, interrompível, sem quebrar o foco", async ({ page }) => {
   await page.goto("/");
   const trigger = page.locator("[data-product-card] [data-open]").first();

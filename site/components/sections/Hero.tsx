@@ -19,6 +19,12 @@ function scooterSpecs(p: Product): Line[] {
 
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
 
+/** Stagger das palavras do título: no máximo 200 ms do 1º ao último, para a entrada fechar em ~600 ms. */
+function wordDelays(count: number): number[] {
+  const step = Math.min(35, 200 / Math.max(1, count - 1));
+  return Array.from({ length: count }, (_, i) => Math.round(i * step));
+}
+
 const FAN = ["md:-rotate-[5deg] -rotate-[3deg]", "md:-rotate-[0.6deg] rotate-0", "md:rotate-[4deg] rotate-[2.5deg]"];
 
 export function Hero({
@@ -42,25 +48,29 @@ export function Hero({
       ? scooterSpecs(product)
       : tiersOf(product).map((t) => ({ label: t.label, text: t.notes.join(" · ") }));
 
+  const words = title.split(" ");
+  const delays = wordDelays(words.length);
+
   return (
     <section id="topo" aria-labelledby="hero-title" className="overflow-hidden">
       <div className="mx-auto grid w-full max-w-[80rem] gap-y-8 px-4 pt-6 pb-16 sm:px-6 lg:grid-cols-12 lg:gap-x-10 lg:px-8 lg:pt-16 lg:pb-24">
         <div className="flex flex-col justify-center lg:col-span-5">
           <h1
             id="hero-title"
+            aria-label={title}
             className="font-wide text-[clamp(2.05rem,8.4vw,3rem)] leading-[1.04] font-light tracking-[-0.035em] text-balance lg:text-[clamp(2.75rem,4.2vw,4.25rem)]"
           >
-            {title.split(" ").map((word, i) => (
+            {words.map((word, i) => (
               <Fragment key={i}>
                 {i > 0 ? " " : null}
-                <span data-hero-word className="inline-block" style={delay(60 + i * 35)}>
+                <span data-hero-word aria-hidden className="inline-block" style={delay(delays[i])}>
                   {word}
                 </span>
               </Fragment>
             ))}
           </h1>
-          <p data-hero-rise style={delay(280)} className="mt-5 max-w-[34ch] text-[1.0625rem] leading-relaxed text-muted lg:mt-7 lg:text-lg">{text}</p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10" data-hero-ctas data-hero-rise style={delay(340)}>
+          <p data-hero-rise style={delay(140)} className="mt-5 max-w-[34ch] text-[1.0625rem] leading-relaxed text-muted lg:mt-7 lg:text-lg">{text}</p>
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10" data-hero-ctas data-hero-rise style={delay(200)}>
             <a
               href={mode === "scooter" ? "#scooters" : "#perfumes"}
               className="inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-6 text-[0.95rem] font-medium text-paper transition-colors hover:bg-[#33363a]"
@@ -122,11 +132,8 @@ export function Hero({
                 product.old_price_cents > product.price_cents ? (
                   <OldPrice cents={product.old_price_cents} className="mb-1 block text-sm" />
                 ) : null}
-                <PriceTag
-                  cents={product.price_cents}
-                  rollKey={`hero-${product.id}`}
-                  className="block text-[2.75rem] lg:text-[4.25rem]"
-                />
+                {/* O preço do hero já nasce pronto na primeira pintura: não rola. */}
+                <PriceTag cents={product.price_cents} className="block text-[2.75rem] lg:text-[4.25rem]" />
                 {installments && installments > 1 && product.price_cents != null ? (
                   <span className="mt-2 block text-sm text-muted">até {installments}x sem juros</span>
                 ) : null}

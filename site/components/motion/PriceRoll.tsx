@@ -87,10 +87,15 @@ function roll(value: HTMLElement): Promise<void> {
     layer.append(cell);
   }
   range.detach();
+  // Esconde o texto real no mesmo instante em que a camada entra, e devolve ao fim.
+  value.setAttribute("data-rolling", "");
   root.append(layer);
   return Promise.all(anims.map((a) => a.finished))
     .catch(() => undefined)
-    .then(() => layer.remove());
+    .then(() => {
+      layer.remove();
+      value.removeAttribute("data-rolling");
+    });
 }
 
 export function PriceValue({ text, rollKey }: { text: string; rollKey?: string }) {
