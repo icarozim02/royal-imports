@@ -70,7 +70,11 @@ export default async function Home() {
         />
         <Collections products={perfumes} scooters={scooters} />
         <BrandMarquee />
-        <PerfumeShowcase products={perfumes} settings={settings} />
+        <PerfumeShowcase
+          products={perfumes}
+          settings={settings}
+          highlightExclude={[heroProduct?.id, featured?.id].filter((id): id is string => id != null)}
+        />
         {featured ? (
           <FeaturedPerfume
             product={featured}

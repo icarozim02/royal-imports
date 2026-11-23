@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Archivo, Courier_Prime } from "next/font/google";
+import { Archivo, Courier_Prime, Gelasio } from "next/font/google";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { MOTION_BOOT } from "@/lib/motion";
 import { headers } from "next/headers";
@@ -17,6 +17,16 @@ const courierPrime = Courier_Prime({
   variable: "--font-courier-prime",
   subsets: ["latin"],
   weight: ["400", "700"],
+  display: "swap",
+  preload: false,
+});
+
+// Assinatura "ROYAL": Gelasio tem as métricas da Georgia (DESIGN.md) e existe no
+// Android, onde a Georgia não está instalada. Sem preload: não disputa o LCP.
+const gelasio = Gelasio({
+  variable: "--font-gelasio",
+  subsets: ["latin"],
+  weight: "400",
   display: "swap",
   preload: false,
 });
@@ -39,7 +49,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${archivo.variable} ${courierPrime.variable} h-full antialiased`}
+      className={`${archivo.variable} ${courierPrime.variable} ${gelasio.variable} h-full antialiased`}
       // O boot abaixo põe html.motion-ok antes da primeira pintura.
       suppressHydrationWarning
     >

@@ -58,7 +58,7 @@ Direção V2, 23/11/2026. Página pública em modo Persuade. Referências priori
 
 Base #F8F8F6, grafite #1E2023, dourado #A7834B pontual, vermelho #BE262E exclusivo de mobilidade. Superfície fotográfica #F6F6F6 e plano lateral greige #EBE7E3. Sem fundo escuro dominante, texto em imagem, Royal em embalagem de terceiros ou selo/review inventado.
 
-Coroa, escudo e R em SVG autoral provisório, criado a pedido do Ícaro; não é o arquivo original da marca. Georgia somente na assinatura Royal. Archivo variável para leitura, títulos de traço firme e preços tabulares. Courier Prime somente metadados, códigos e notas. Títulos peso400; preço600; leitura de corpo 15–17px.
+Coroa, escudo e R em SVG autoral provisório, criado a pedido do Ícaro; não é o arquivo original da marca. Assinatura Royal (e só ela) em Gelasio, com as métricas da Georgia e servida pelo site, para não trocar de fonte no Android; Georgia fica como fallback. Archivo variável para leitura, títulos de traço firme e preços tabulares. Courier Prime somente metadados, códigos e notas. Títulos peso400; preço600; leitura de corpo 15–17px.
 
 ## Abertura
 

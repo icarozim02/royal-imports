@@ -37,7 +37,8 @@ export function altFor(p: Product): string {
 /** Linha curta acima do nome: marca (árabes) ou coleção, e o tamanho. */
 export function productMeta(p: Product): string {
   const who = p.line === "arabe_100" && p.brand ? p.brand : lineLabel(p.line);
-  return p.size_ml != null ? `${who} · ${p.size_ml} ml` : who;
+  // Espaços inseparáveis: a linha quebra como "Lattafa ·" / "100 ml", nunca "100" / "ml".
+  return p.size_ml != null ? `${who} · ${p.size_ml} ml` : who;
 }
 
 export function hasNotes(p: Product): boolean {
@@ -76,7 +77,7 @@ export function PriceTag({
       className={`relative font-wide font-semibold tabular-nums leading-none tracking-[-0.02em] ${className}`}
       data-price
     >
-      <span className="mr-[0.18em] align-[0.42em] text-[0.42em] font-medium tracking-normal">R$</span>
+      <span className="mr-[0.18em] align-[0.36em] text-[length:max(0.42em,11px)] font-medium tracking-normal">R$</span>
       <PriceValue text={value} rollKey={rollKey} />
     </span>
   );

@@ -22,7 +22,12 @@ type Gender = "feminino" | "masculino" | null;
 const pill =
   "inline-flex min-h-11 items-center px-4 text-[0.9375rem] border transition-colors aria-pressed:bg-ink aria-pressed:text-paper aria-pressed:border-ink";
 
-export function PerfumeShowcase({ products, settings }: { products: Product[]; settings: Settings }) {
+export function PerfumeShowcase({ products, settings, highlightExclude = [] }: {
+  products: Product[];
+  settings: Settings;
+  /** Hero e destaque "nota por nota" já aparecem na página; o trilho mostra outros. */
+  highlightExclude?: string[];
+}) {
   const [line, setLine] = useState<Line>("arabe_100");
   const [gender, setGender] = useState<Gender>(null);
   const [promo, setPromo] = useState(false);
@@ -116,7 +121,7 @@ export function PerfumeShowcase({ products, settings }: { products: Product[]; s
   return (
     <section id="perfumes" ref={sectionRef} aria-labelledby="perfumes-title" className="border-t border-line">
       <div className="mx-auto w-full max-w-[100rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <ProductHighlights products={products.filter(p => p.line === "arabe_100" && p.status === "ativo" && p.image_path).slice(0, 4)} onOpen={open} />
+        <ProductHighlights products={products.filter(p => p.line === "arabe_100" && p.status === "ativo" && p.image_path && !highlightExclude.includes(p.id)).slice(0, 4)} onOpen={open} />
         <Reveal className="grid gap-4 lg:grid-cols-12 lg:items-end">
           <h2
             id="perfumes-title"
