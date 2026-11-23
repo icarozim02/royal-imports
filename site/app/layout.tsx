@@ -2,13 +2,15 @@ import type { Metadata } from "next";
 import { Archivo, Courier_Prime } from "next/font/google";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { MOTION_BOOT } from "@/lib/motion";
+import { headers } from "next/headers";
+import { canIndexSite, siteOrigin } from "@/lib/site-origin";
 import "./globals.css";
 
 const archivo = Archivo({
   variable: "--font-archivo",
   subsets: ["latin"],
-  axes: ["wdth"],
   display: "swap",
+  preload: true,
 });
 
 const courierPrime = Courier_Prime({
@@ -16,14 +18,24 @@ const courierPrime = Courier_Prime({
   subsets: ["latin"],
   weight: ["400", "700"],
   display: "swap",
+  preload: false,
 });
 
+const TITLE = "Royal Imports | Perfume árabe original em Planaltina-DF";
+const DESCRIPTION = "Perfume árabe original com o melhor preço da região. Loja física em Planaltina-DF e envio rastreado. Escolha no site e fecha no WhatsApp.";
+
 export const metadata: Metadata = {
-  title: "Royal Imports | Perfume árabe original em Planaltina-DF",
-  description: "Perfume árabe original com o melhor preço da região. Loja física em Planaltina-DF e envio rastreado. Escolha no site e fecha no WhatsApp.",
+  title: TITLE,
+  description: DESCRIPTION,
+  // A imagem vem de app/opengraph-image.tsx.
+  openGraph: { type: "website", locale: "pt_BR", siteName: "Royal Imports", title: TITLE, description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+  ...(siteOrigin() ? { metadataBase: new URL(siteOrigin()!), alternates: { canonical: siteOrigin()! } } : {}),
+  robots: { index: canIndexSite(), follow: canIndexSite() },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
     <html
       lang="pt-BR"
@@ -32,7 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: MOTION_BOOT }} />
+        <script nonce={nonce} dangerouslySetInnerHTML={{ __html: MOTION_BOOT }} />
       </head>
       <body className="min-h-full flex flex-col">
         {children}

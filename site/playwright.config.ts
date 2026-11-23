@@ -11,8 +11,8 @@ export default defineConfig({
     command: "npm run build && npm run start",
     url: "http://localhost:3000",
     env: { SEED_PATH: "tests/fixtures/seed.e2e.json" },
-    // A página é estática: o seed entra no build. Reaproveitar um servidor já aberto
-    // poderia testar o seed errado, então cada rodada sobe o seu.
+    // A fixture acompanha o processo de teste; a home usa SSR com nonce.
+    // Cada rodada sobe seu servidor para não testar outro catálogo por engano.
     reuseExistingServer: false,
     timeout: 240_000,
   },
