@@ -105,7 +105,7 @@
         "Âmbar"
       ],
       "specs": null,
-      "image_path": "/catalog/raneen.webp",
+      "image_path": "/brand/products/raneen-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 30
@@ -142,7 +142,7 @@
         "Cumarina"
       ],
       "specs": null,
-      "image_path": "/catalog/durrat-al-aroos.webp",
+      "image_path": "/brand/products/durrat-al-aroos-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 40
@@ -584,7 +584,7 @@
         "Baunilha"
       ],
       "specs": null,
-      "image_path": "/catalog/club-de-nuit-woman.webp",
+      "image_path": "/brand/products/club-de-nuit-woman-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 160
@@ -595,7 +595,7 @@
       "name": "Club De Nuit Imperiale",
       "code": null,
       "family": null,
-      "brand": "Lattafa",
+      "brand": "Armaf",
       "gender": "feminino",
       "size_ml": 100,
       "price_cents": 30990,
@@ -622,7 +622,7 @@
         "Cashmeran"
       ],
       "specs": null,
-      "image_path": "/catalog/club-de-nuit-imperiale.webp",
+      "image_path": "/brand/products/club-de-nuit-imperiale-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 170
@@ -633,7 +633,7 @@
       "name": "Club De Nuit Maleka",
       "code": null,
       "family": null,
-      "brand": "Lattafa",
+      "brand": "Armaf",
       "gender": "feminino",
       "size_ml": 100,
       "price_cents": 31990,
@@ -658,7 +658,7 @@
         "Ambroxan"
       ],
       "specs": null,
-      "image_path": "/catalog/club-de-nuit-maleka.webp",
+      "image_path": "/brand/products/club-de-nuit-maleka-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 180
@@ -769,7 +769,7 @@
         "Musgo"
       ],
       "specs": null,
-      "image_path": "/catalog/infinity-gold.webp",
+      "image_path": "/brand/products/infinity-gold-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 210
@@ -1187,7 +1187,7 @@
         "Patchouli"
       ],
       "specs": null,
-      "image_path": "/catalog/club-de-nuit-intense-man.webp",
+      "image_path": "/brand/products/club-de-nuit-intense-man-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 320
@@ -1225,7 +1225,7 @@
         "Cedro"
       ],
       "specs": null,
-      "image_path": "/catalog/club-de-nuit-urban-elixir.webp",
+      "image_path": "/brand/products/club-de-nuit-urban-elixir-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 330
@@ -1236,7 +1236,7 @@
       "name": "Club De Nuit Untold",
       "code": null,
       "family": null,
-      "brand": "Lattafa",
+      "brand": "Armaf",
       "gender": "masculino",
       "size_ml": 100,
       "price_cents": 30990,
@@ -1260,7 +1260,7 @@
         "Cedro"
       ],
       "specs": null,
-      "image_path": "/catalog/club-de-nuit-untold.webp",
+      "image_path": "/brand/products/club-de-nuit-untold-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 340
@@ -1559,7 +1559,7 @@
         "Patchouli"
       ],
       "specs": null,
-      "image_path": "/catalog/turathi-blue.webp",
+      "image_path": "/brand/products/turathi-blue-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 420

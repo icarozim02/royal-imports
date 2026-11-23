@@ -245,13 +245,23 @@ def build_25():
     return out
 
 
+# O PDF escreve "Lattafa" nestes três, mas o medalhão do frasco na própria foto do
+# catálogo diz ARMAF (linha Club de Nuit). Corrigido em 23/11/2026.
+BRAND_FIX = {
+    "club-de-nuit-imperiale": "Armaf",
+    "club-de-nuit-maleka": "Armaf",
+    "club-de-nuit-untold": "Armaf",
+}
+
+
 def main():
     OUT_IMG.mkdir(parents=True, exist_ok=True)
     doc = pymupdf.open(str(PDF))
     products = []
     for it in extract_arabe(doc):
         products.append(dict(
-            id=it["id"], line="arabe_100", name=it["name"], code=None, family=None, brand=it["brand"],
+            id=it["id"], line="arabe_100", name=it["name"], code=None, family=None,
+            brand=BRAND_FIX.get(it["id"], it["brand"]),
             gender=it["gender"], size_ml=100, price_cents=it["price_cents"], old_price_cents=it["old_price_cents"],
             installments=None, accords=it["accords"], notes_top=it["notes_top"], notes_heart=it["notes_heart"],
             notes_base=it["notes_base"], specs=None,

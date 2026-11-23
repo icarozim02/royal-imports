@@ -342,5 +342,169 @@
         "commercial_permission": "pendente; somente preview"
       }
     ]
+  },
+  "third_batch": {
+    "scope": "Revisão técnica local, não autorização comercial",
+    "items": [
+      {
+        "id": "club-de-nuit-woman",
+        "source": "https://armaf.uk/products/club-de-nuit-woman-eau-de-parfum-105ml",
+        "source_title": "Club De Nuit Woman Eau De Parfum 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/club-de-nuit-woman-official-v1.webp",
+          "/brand/products/club-de-nuit-woman-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "club-de-nuit-imperiale",
+        "source": "https://armaf.uk/products/club-de-nuit-imperiale-eau-de-parfum-105ml",
+        "source_title": "Club De Nuit Imperiale Eau De Parfum 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/club-de-nuit-imperiale-official-v1.webp",
+          "/brand/products/club-de-nuit-imperiale-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "club-de-nuit-maleka",
+        "source": "https://armaf.uk/products/club-de-nuit-maleka-eau-de-parfum-105ml",
+        "source_title": "Club De Nuit Maleka Eau De Parfum 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/club-de-nuit-maleka-official-v1.webp",
+          "/brand/products/club-de-nuit-maleka-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "club-de-nuit-intense-man",
+        "source": "https://armaf.uk/products/club-de-nuit-intense-man-eau-de-toilette-105ml",
+        "source_title": "Club De Nuit Intense Man Eau De Toilette 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/club-de-nuit-intense-man-official-v1.webp",
+          "/brand/products/club-de-nuit-intense-man-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "club-de-nuit-urban-elixir",
+        "source": "https://armaf.uk/products/club-de-nuit-urban-man-elixir-eau-de-parfum-105ml",
+        "source_title": "Club De Nuit Urban Man Elixir Eau De Parfum 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/club-de-nuit-urban-elixir-official-v1.webp",
+          "/brand/products/club-de-nuit-urban-elixir-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "club-de-nuit-untold",
+        "source": "https://armaf.uk/products/club-de-nuit-untold-eau-de-parfum-105ml",
+        "source_title": "Club De Nuit Untold Eau De Parfum 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/club-de-nuit-untold-official-v1.webp",
+          "/brand/products/club-de-nuit-untold-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "infinity-gold",
+        "source": "https://armaf.uk/products/infinity-gold-eau-de-parfum-105ml",
+        "source_title": "Infinity Gold Eau De Parfum 105ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/infinity-gold-official-v1.webp",
+          "/brand/products/infinity-gold-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "raneen",
+        "source": "https://www.lattafa-usa.com/products/raneen",
+        "source_title": "Raneen",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/raneen-official-v1.webp",
+          "/brand/products/raneen-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "turathi-blue",
+        "source": "https://br.afnan.com/products/turathi-blue-homme",
+        "source_title": "Turathi Blue",
+        "variants": [
+          "Eau De Parfum / 90 ML / Masculino"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/turathi-blue-official-v1.webp",
+          "/brand/products/turathi-blue-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "durrat-al-aroos",
+        "source": "https://alwataniah.com/products/durrat-al-aroos",
+        "source_title": "Durrat Al Aroos",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto do catálogo do Deyvid, conferido lado a lado; volume do fabricante pode diferir do cadastro (ver confirmacoes-deyvid-catalogo.md)",
+        "files": [
+          "/brand/products/durrat-al-aroos-official-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      }
+    ]
   }
 }

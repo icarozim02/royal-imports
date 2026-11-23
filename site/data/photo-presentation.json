@@ -280,5 +280,138 @@
     "framing": "bottle",
     "surface": "#ffffff",
     "scale": 1
+  },
+  "/brand/products/club-de-nuit-woman-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-woman-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-imperiale-official-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-imperiale-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-maleka-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-maleka-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-intense-man-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-intense-man-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-urban-elixir-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-urban-elixir-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-untold-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/club-de-nuit-untold-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/infinity-gold-official-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/infinity-gold-package-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/raneen-official-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/raneen-package-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/turathi-blue-official-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#efefef",
+    "scale": 1
+  },
+  "/brand/products/turathi-blue-package-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#efefef",
+    "scale": 1
+  },
+  "/brand/products/durrat-al-aroos-official-v1.webp": {
+    "width": 600,
+    "height": 650,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
   }
 }

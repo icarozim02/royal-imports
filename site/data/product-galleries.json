@@ -46,5 +46,59 @@
       "src": "/brand/products/the-kingdom-package-v1.webp",
       "label": "Frasco e embalagem"
     }
+  ],
+  "club-de-nuit-woman": [
+    {
+      "src": "/brand/products/club-de-nuit-woman-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "club-de-nuit-imperiale": [
+    {
+      "src": "/brand/products/club-de-nuit-imperiale-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "club-de-nuit-maleka": [
+    {
+      "src": "/brand/products/club-de-nuit-maleka-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "club-de-nuit-intense-man": [
+    {
+      "src": "/brand/products/club-de-nuit-intense-man-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "club-de-nuit-urban-elixir": [
+    {
+      "src": "/brand/products/club-de-nuit-urban-elixir-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "club-de-nuit-untold": [
+    {
+      "src": "/brand/products/club-de-nuit-untold-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "infinity-gold": [
+    {
+      "src": "/brand/products/infinity-gold-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "raneen": [
+    {
+      "src": "/brand/products/raneen-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "turathi-blue": [
+    {
+      "src": "/brand/products/turathi-blue-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
   ]
 }
