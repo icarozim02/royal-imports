@@ -2,7 +2,7 @@
 
 > **Para agentes:** SUB-SKILL OBRIGATÓRIA: superpowers:subagent-driven-development (recomendado) ou superpowers:executing-plans. Passos com checkbox (`- [ ]`).
 
-**Objetivo:** landing page clara e animada da Royal Imports que leva ao WhatsApp, com painel `/admin` para o David editar o catálogo pelo celular.
+**Objetivo:** landing page clara e animada da Royal Imports que leva ao WhatsApp, com painel `/admin` para o Deyvid editar o catálogo pelo celular.
 
 **Arquitetura:** app Next.js em `site/`. A página pública lê o catálogo por uma única função (`getCatalog`) que usa o Supabase quando há variáveis de ambiente e o `data/seed.json` quando não há. Assim o site inteiro é construído e testado antes de o banco existir. O admin grava no Supabase e chama `revalidatePath('/')`.
 
@@ -127,5 +127,5 @@
 
 ### Task 12: Acabamento e publicação
 - [ ] `/impeccable critique` + `/impeccable audit` na página e no admin; corrigir o que for P0/P1.
-- [ ] Teste real no celular (preview Vercel) por Ícaro/David: trocar 1 preço e 1 foto sozinho.
+- [ ] Teste real no celular (preview Vercel) por Ícaro/Deyvid: trocar 1 preço e 1 foto sozinho.
 - [ ] Deploy de produção e domínio: **só com OK do Ícaro**. Atualizar `PROJETO.md`.

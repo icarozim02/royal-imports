@@ -6,8 +6,8 @@ Data: 23/11/2026 · Status: rascunho para aprovação do Ícaro
 A Royal vende perfumes árabes e Brand Collection numa loja física em Planaltina-DF e começa a vender scooters elétricas com banco. Hoje a vitrine é o Instagram (@royal.perfumes.oficial, 1,5 mil seguidores) e um catálogo em PDF de 52 MB com o preço desenhado nas artes: cada mudança de preço exige refazer imagem.
 
 O site resolve as duas coisas:
-1. **Vender:** quem chega (link da bio, anúncio, Google "perfume árabe Planaltina") vê produto, preço e notas, e com um toque cai no WhatsApp do David (61 99166-2978) com o produto já escrito na mensagem.
-2. **Ser fácil de manter:** o David troca preço, foto, esgotado e catálogo pelo celular, sozinho, em menos de 1 minuto por produto.
+1. **Vender:** quem chega (link da bio, anúncio, Google "perfume árabe Planaltina") vê produto, preço e notas, e com um toque cai no WhatsApp do Deyvid (61 99166-2978) com o produto já escrito na mensagem.
+2. **Ser fácil de manter:** o Deyvid troca preço, foto, esgotado e catálogo pelo celular, sozinho, em menos de 1 minuto por produto.
 
 ## 2. Objetivos, não-objetivos, anti-objetivos
 **Objetivos**
@@ -23,7 +23,7 @@ O site resolve as duas coisas:
 - Animação que trava no celular ou atrasa o primeiro carregamento (LCP > 2,5 s no 4G).
 - Preço, autonomia, garantia ou estoque inventados.
 - Logo da Royal estampado em frasco ou scooter de outra marca.
-- O David precisar chamar alguém para trocar um preço.
+- O Deyvid precisar chamar alguém para trocar um preço.
 
 ## 3. Restrições e fatos
 - **Direção visual: CLARA** (decidida pelo Ícaro). Base do kit: off-white `#F8F8F6`, grafite `#1E2023`, dourado pontual `#A7834B` (marca), vermelho `#BE262E` (só na linha de scooters). Verde-escuro e o brasão da marca aparecem só no logo.
@@ -37,17 +37,17 @@ O site resolve as duas coisas:
 - Hospedagem gratuita: Vercel + Supabase (planos free).
 
 ## 4. Abordagens consideradas (o Ícaro deixou o "como" comigo)
-| | Como o David edita | Prós | Contras |
+| | Como o Deyvid edita | Prós | Contras |
 |---|---|---|---|
 | **A. Next.js + Supabase (escolhida)** | Painel próprio `/admin` no celular | Tela feita para ele (foto pela câmera, 1 toque p/ esgotado); grátis; mesma base que o Ícaro já usa (AURALEN, AuraOS) | Mais código para construir |
 | B. Planilha Google como banco | Edita a planilha no app do Sheets | Quase zero código de admin | Foto vira link; fácil quebrar a planilha; parece gambiarra |
 | C. CMS pronto (Sanity/Decap) | Painel do CMS | Painel genérico pronto | Mais uma conta/serviço; painel em inglês e pesado no celular |
 
-Escolha: **A**, porque o requisito central é "o David consegue sozinho pelo celular", e só um painel feito para ele garante isso.
+Escolha: **A**, porque o requisito central é "o Deyvid consegue sozinho pelo celular", e só um painel feito para ele garante isso.
 
 ## 5. Desenho
 ### 5.1 Stack
-Next.js (App Router) + Tailwind v4 + GSAP/ScrollTrigger + Lenis · Supabase (Postgres, Storage, Auth) · Vercel. Página pública gerada estática e revalidada quando o David salva (`revalidatePath`).
+Next.js (App Router) + Tailwind v4 + GSAP/ScrollTrigger + Lenis · Supabase (Postgres, Storage, Auth) · Vercel. Página pública gerada estática e revalidada quando o Deyvid salva (`revalidatePath`).
 
 ### 5.2 Página pública (ordem)
 1. **Barra fina + header**: logo Royal Imports, links (Scooters, Perfumes, Loja), botão "Falar no WhatsApp".
@@ -71,7 +71,7 @@ Mensagem do WhatsApp: `Olá! Vi no site o *{nome}* ({linha}, {tamanho}) por {pre
 - Critério: nenhuma animação atrasa o conteúdo; LCP é a foto do hero, pré-carregada.
 
 ### 5.4 Painel `/admin` (celular primeiro)
-- Login por e-mail e senha (só a conta do David; cadastro público desligado).
+- Login por e-mail e senha (só a conta do Deyvid; cadastro público desligado).
 - Tela inicial: lista com busca e abas por linha; cada item mostra foto, nome, preço e chave Ativo/Esgotado.
 - Editar produto: nome, marca, linha, gênero, tamanho, preço, preço antigo (opcional, mostra riscado), parcelas, acordes, notas, specs de scooter, foto (câmera ou galeria; o navegador comprime antes de subir), destaque, visível.
 - Reordenar com setas ↑↓.
@@ -85,28 +85,28 @@ Mensagem do WhatsApp: `Olá! Vi no site o *{nome}* ({linha}, {tamanho}) por {pre
 - Storage: bucket público `products/` (fotos em WebP).
 
 ### 5.6 Medição
-Evento de clique no WhatsApp por produto (Vercel Analytics custom event). Meta Pixel só se o David for anunciar.
+Evento de clique no WhatsApp por produto (Vercel Analytics custom event). Meta Pixel só se o Deyvid for anunciar.
 
 ## 6. Divisão de trabalho
 - **Claude:** design (impeccable init/document), página pública, animações, painel, revisão final.
 - **Codex:** tarefas repetitivas e isoladas: extrair e tratar imagens do PDF (recorte, WebP), montar o seed do catálogo (26 páginas → JSON), segunda revisão de código.
-- **Ícaro/David:** fotos e dados reais das scooters, endereço/horário, domínio.
+- **Ícaro/Deyvid:** fotos e dados reais das scooters, endereço/horário, domínio.
 
 ## 7. Decisões minhas (o Ícaro pode trocar)
 - **Brand Collection sem nome de grife no site** (DECIDIDO pelo Ícaro em 23/11). O PDF chama os itens de "Miss Dior", "Invictus" etc.; publicar isso num site indexado é risco de marca registrada. No site eles aparecem com código e família olfativa (ex.: "Brand Nº 005 · Amadeirado especiado"); a referência é dita no WhatsApp.
 - Nome no site: **Royal Imports**, com "Royal Perfumes" como nome da linha de perfumes.
 - Tipografia: ponto de partida do kit (serifada elegante nos títulos + sem serifa limpa no texto); a escolha final sai do `/impeccable init`.
 - Hero e scooters usam imagem provisória marcada como tal até chegarem fotos reais.
-- **Seed do catálogo:** o texto do PDF já é extraível (nome, marca, tamanho, preço, acordes, notas por página); cada página também traz as fotos embutidas. O seed sai do PDF e do que for ilegível o David completa no admin. Nada é inventado: campo sem dado fica vazio e não aparece.
-- **Produto sem foto limpa:** card tipográfico elegante (nome grande + família, fundo neutro), nunca a arte com preço. O David troca pela câmera quando quiser.
+- **Seed do catálogo:** o texto do PDF já é extraível (nome, marca, tamanho, preço, acordes, notas por página); cada página também traz as fotos embutidas. O seed sai do PDF e do que for ilegível o Deyvid completa no admin. Nada é inventado: campo sem dado fica vazio e não aparece.
+- **Produto sem foto limpa:** card tipográfico elegante (nome grande + família, fundo neutro), nunca a arte com preço. O Deyvid troca pela câmera quando quiser.
 - **Parcelas:** valor padrão por linha em `settings` (Árabes 5x, 25 ml 2x), com campo opcional por produto que sobrescreve.
-- **Conta do David:** o Ícaro cria o usuário no Supabase (cadastro público desligado). Recuperação de senha pelo e-mail padrão do Supabase (limite baixo basta para 1 usuário); se falhar, o Ícaro redefine.
+- **Conta do Deyvid:** o Ícaro cria o usuário no Supabase (cadastro público desligado). Recuperação de senha pelo e-mail padrão do Supabase (limite baixo basta para 1 usuário); se falhar, o Ícaro redefine.
 - **Sem scooter cadastrada:** o hero vira perfume automaticamente e a seção Scooters mostra "Chegando em breve, fale com a gente" com CTA do WhatsApp. Com ≥1 scooter ativa, volta o hero de scooter.
 
 ## 8. Fica para o construtor
 Biblioteca de componentes, nomes de arquivos, estrutura de pastas, detalhes de easing, compressão de imagem, testes.
 
-## 9. Pendências (do Ícaro/David)
+## 9. Pendências (do Ícaro/Deyvid)
 1. Modelos de scooter: nomes, preços, specs, CNH, fotos reais.
 2. Domínio.
 3. Endereço e horário da loja.
