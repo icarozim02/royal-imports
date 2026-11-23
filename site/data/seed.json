@@ -1,0 +1,2062 @@
+{
+  "products": [
+    {
+      "id": "yara",
+      "line": "arabe_100",
+      "name": "Yara",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Doce",
+        "Baunilha",
+        "Atalcado"
+      ],
+      "notes_top": [
+        "Orquídea",
+        "Heliotrópio",
+        "Tangerina"
+      ],
+      "notes_heart": [
+        "Gourmand",
+        "Frutas Tropicais"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Almíscar",
+        "Sândalo"
+      ],
+      "specs": null,
+      "image_path": "/catalog/yara.webp",
+      "status": "ativo",
+      "featured": true,
+      "sort": 10
+    },
+    {
+      "id": "yara-moi",
+      "line": "arabe_100",
+      "name": "Yara Moi",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 24990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Amadeirado",
+        "Floral Branco",
+        "Patchouli"
+      ],
+      "notes_top": [
+        "Jasmin",
+        "Pêssego"
+      ],
+      "notes_heart": [
+        "Caramelo",
+        "Âmbar"
+      ],
+      "notes_base": [
+        "Patchouli",
+        "Sândalo"
+      ],
+      "specs": null,
+      "image_path": "/catalog/yara-moi.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 20
+    },
+    {
+      "id": "raneen",
+      "line": "arabe_100",
+      "name": "Raneen",
+      "code": null,
+      "family": null,
+      "brand": "Asdaaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 27990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Frutado",
+        "Floral"
+      ],
+      "notes_top": [
+        "Pitaia",
+        "Pera",
+        "Mandarina"
+      ],
+      "notes_heart": [
+        "Flor de Laranjeira",
+        "Jasmin",
+        "Frésia"
+      ],
+      "notes_base": [
+        "Almíscar",
+        "Baunilha",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/raneen.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 30
+    },
+    {
+      "id": "durrat-al-aroos",
+      "line": "arabe_100",
+      "name": "Durrat Al Aroos",
+      "code": null,
+      "family": null,
+      "brand": "Al Wataniah",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 21990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Especiado Quente",
+        "Amadeirado",
+        "Baunilha"
+      ],
+      "notes_top": [
+        "Almíscar branco",
+        "Nagarmota",
+        "´Óleo de Cipriol"
+      ],
+      "notes_heart": [
+        "Baunilha",
+        "Cardamomo",
+        "Açafrão"
+      ],
+      "notes_base": [
+        "Madeira Guaiac",
+        "Cumarina"
+      ],
+      "specs": null,
+      "image_path": "/catalog/durrat-al-aroos.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 40
+    },
+    {
+      "id": "fakhar-rose",
+      "line": "arabe_100",
+      "name": "Fakhar Rose",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 28990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Frutado",
+        "Tuberosa"
+      ],
+      "notes_top": [
+        "Frutas",
+        "Lírio",
+        "Romã"
+      ],
+      "notes_heart": [
+        "Tuberosa",
+        "Jasmin",
+        "Gardênia"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Almíscar Branco",
+        "Sândalo"
+      ],
+      "specs": null,
+      "image_path": "/catalog/fakhar-rose.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 50
+    },
+    {
+      "id": "yum-yum",
+      "line": "arabe_100",
+      "name": "Yum Yum",
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 32990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Atalcado",
+        "Frutado",
+        "Cereja"
+      ],
+      "notes_top": [
+        "Frutos Silvestres",
+        "Cereja",
+        "Laranja"
+      ],
+      "notes_heart": [
+        "Rosa",
+        "Flores Brancas",
+        "Baunilha"
+      ],
+      "notes_base": [
+        "Notas Atalcadas",
+        "Almíscar",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/yum-yum.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 60
+    },
+    {
+      "id": "eclaire",
+      "line": "arabe_100",
+      "name": "Eclaire",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 19990,
+      "old_price_cents": 25990,
+      "installments": null,
+      "accords": [
+        "Doce",
+        "Baunilha",
+        "Caramelo"
+      ],
+      "notes_top": [
+        "Caramelo",
+        "Leite",
+        "Açúcar"
+      ],
+      "notes_heart": [
+        "Mel",
+        "Flores Brancas"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Praliné",
+        "Almíscar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/eclaire.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 70
+    },
+    {
+      "id": "victoria",
+      "line": "arabe_100",
+      "name": "Victoria",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Baunilha",
+        "Cítrico",
+        "Floral Branco"
+      ],
+      "notes_top": [
+        "Torta de Limão"
+      ],
+      "notes_heart": [
+        "Néroli"
+      ],
+      "notes_base": [
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/victoria.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 80
+    },
+    {
+      "id": "shagaf-al-ward",
+      "line": "arabe_100",
+      "name": "Shagaf Al Ward",
+      "code": null,
+      "family": null,
+      "brand": "Al Wataniah",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 21990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Rosa",
+        "Floral"
+      ],
+      "notes_top": [
+        "Rosa de Maio",
+        "Jasmin",
+        "Osmanthus"
+      ],
+      "notes_heart": [
+        "Narciso",
+        "Tuberosa Indiana"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/catalog/shagaf-al-ward.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 90
+    },
+    {
+      "id": "intrude",
+      "line": "arabe_100",
+      "name": "Intrude",
+      "code": null,
+      "family": null,
+      "brand": "Maison Alhambra",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 22990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Tuberosa",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Pera",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Tuberosa",
+        "Flor de Laranjeira",
+        "Jasmim Sambac"
+      ],
+      "notes_base": [
+        "Patchouli",
+        "Ambroxan",
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/intrude.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 100
+    },
+    {
+      "id": "tiara",
+      "line": "arabe_100",
+      "name": "Tiara",
+      "code": null,
+      "family": null,
+      "brand": "Al Wataniah",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 19990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Rosa",
+        "Amadeirado"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pera"
+      ],
+      "notes_heart": [
+        "Rosa Turca",
+        "Oud",
+        "Incenso"
+      ],
+      "notes_base": [
+        "Notas Amadeiradas",
+        "Âmbar",
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/tiara.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 110
+    },
+    {
+      "id": "sabah-al-ward",
+      "line": "arabe_100",
+      "name": "Sabah Al Ward",
+      "code": null,
+      "family": null,
+      "brand": "Al Wataniah",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 23990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Baunilha",
+        "Doce"
+      ],
+      "notes_top": [
+        "Pimenta Rosa",
+        "Mandarin"
+      ],
+      "notes_heart": [
+        "Vagem de Cacau",
+        "Flor de Laranjeira",
+        "Jasmin Sambac"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Fava Tonka",
+        "Patchouli"
+      ],
+      "specs": null,
+      "image_path": "/catalog/sabah-al-ward.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 120
+    },
+    {
+      "id": "delilah",
+      "line": "arabe_100",
+      "name": "Delilah",
+      "code": null,
+      "family": null,
+      "brand": "Maison Alhambra",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Rosa",
+        "Floral",
+        "Frutado"
+      ],
+      "notes_top": [
+        "Ruibarbo",
+        "Lichia",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Rosa Turca",
+        "Peônia",
+        "Lírio"
+      ],
+      "notes_base": [
+        "Almíscar Branco",
+        "Cashmeran",
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/delilah.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 130
+    },
+    {
+      "id": "ameerat-al-arab",
+      "line": "arabe_100",
+      "name": "Ameerat Al Arab",
+      "code": null,
+      "family": null,
+      "brand": "Asdaaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 21990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Floral Branco",
+        "Almíscarado"
+      ],
+      "notes_top": [
+        "Cítricos",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Almíscar Branco",
+        "Babosa"
+      ],
+      "notes_base": [
+        "Jasmin",
+        "Almíscar",
+        "Notas amadeiradas"
+      ],
+      "specs": null,
+      "image_path": "/catalog/ameerat-al-arab.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 140
+    },
+    {
+      "id": "bad-femme",
+      "line": "arabe_100",
+      "name": "Bad Femme",
+      "code": null,
+      "family": null,
+      "brand": "Maison Alhambra",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 21990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Doce",
+        "Amadeirado"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Amêndoa",
+        "Café"
+      ],
+      "notes_heart": [
+        "Tuberosa",
+        "Flor de Laranjeira",
+        "Jasmin Sambac"
+      ],
+      "notes_base": [
+        "Fava Tonka",
+        "Baunilha",
+        "Almíscar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/bad-femme.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 150
+    },
+    {
+      "id": "club-de-nuit-woman",
+      "line": "arabe_100",
+      "name": "Club De Nuit Woman",
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 30990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Patchouli",
+        "Rosa"
+      ],
+      "notes_top": [
+        "Laranja",
+        "Bergamota",
+        "Toranja"
+      ],
+      "notes_heart": [
+        "Rosa",
+        "Jasmin",
+        "Gerânio"
+      ],
+      "notes_base": [
+        "Patchouli",
+        "Almíscar",
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/club-de-nuit-woman.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 160
+    },
+    {
+      "id": "club-de-nuit-imperiale",
+      "line": "arabe_100",
+      "name": "Club De Nuit Imperiale",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 30990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Rosa",
+        "Floral",
+        "Atalcado"
+      ],
+      "notes_top": [
+        "Lichia",
+        "Bergamota",
+        "Noz-moscada"
+      ],
+      "notes_heart": [
+        "Rosa Turca",
+        "Baunilha",
+        "Almíscar"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Incenso",
+        "Cashmeran"
+      ],
+      "specs": null,
+      "image_path": "/catalog/club-de-nuit-imperiale.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 170
+    },
+    {
+      "id": "club-de-nuit-maleka",
+      "line": "arabe_100",
+      "name": "Club De Nuit Maleka",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 31990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Íris",
+        "Atalcado",
+        "Frutado"
+      ],
+      "notes_top": [
+        "Lichia",
+        "Bergamota",
+        "Pimenta Rosa"
+      ],
+      "notes_heart": [
+        "Raíz de Orris"
+      ],
+      "notes_base": [
+        "Pralinê",
+        "Sândalo",
+        "Ambroxan"
+      ],
+      "specs": null,
+      "image_path": "/catalog/club-de-nuit-maleka.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 180
+    },
+    {
+      "id": "angham",
+      "line": "arabe_100",
+      "name": "Angham",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Baunilha",
+        "Doce",
+        "Lavanda"
+      ],
+      "notes_top": [
+        "Gengibre",
+        "Mandarina",
+        "Pimenta Rosa"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Pralinê",
+        "Cacau"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar",
+        "Almíscar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/angham.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 190
+    },
+    {
+      "id": "tharwah-gold",
+      "line": "arabe_100",
+      "name": "Tharwah Gold",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 37990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Floral Branco",
+        "Cítrico",
+        "Baunilha"
+      ],
+      "notes_top": [
+        "Lavanda",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Flor de Laranjeira",
+        "Jasmin Egípcio"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar",
+        "Vetiver"
+      ],
+      "specs": null,
+      "image_path": "/catalog/tharwah-gold.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 200
+    },
+    {
+      "id": "infinity-gold",
+      "line": "arabe_100",
+      "name": "Infinity Gold",
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 37990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Doce",
+        "Floral Amarelo",
+        "Frutado"
+      ],
+      "notes_top": [
+        "Pera",
+        "Lavanda",
+        "Rosa"
+      ],
+      "notes_heart": [
+        "Ylang Ylang",
+        "Jasmin"
+      ],
+      "notes_base": [
+        "Almíscar",
+        "Baunilha",
+        "Musgo"
+      ],
+      "specs": null,
+      "image_path": "/catalog/infinity-gold.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 210
+    },
+    {
+      "id": "musamam-white-intense",
+      "line": "arabe_100",
+      "name": "Musamam White Intense",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "feminino",
+      "size_ml": 100,
+      "price_cents": 32990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Amadeirado",
+        "Especiado Quente",
+        "Coco"
+      ],
+      "notes_top": [
+        "Especiarias",
+        "Bergamota",
+        "Laranja"
+      ],
+      "notes_heart": [
+        "Coco",
+        "Ylang Ylang",
+        "Ambroxan"
+      ],
+      "notes_base": [
+        "Sândalo",
+        "Almíscar",
+        "Benjoim"
+      ],
+      "specs": null,
+      "image_path": "/catalog/musamam-white-intense.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 220
+    },
+    {
+      "id": "asad",
+      "line": "arabe_100",
+      "name": "Asad",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 28990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Ámbar",
+        "Especiado Fresco",
+        "Amadeirado"
+      ],
+      "notes_top": [
+        "Pimenta Preta",
+        "Tabaco",
+        "Abacaxi"
+      ],
+      "notes_heart": [
+        "Pachouli",
+        "Café",
+        "Iris"
+      ],
+      "notes_base": [
+        "Pachouli",
+        "Café",
+        "Iris"
+      ],
+      "specs": null,
+      "image_path": "/catalog/asad.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 230
+    },
+    {
+      "id": "asad-bourbon",
+      "line": "arabe_100",
+      "name": "Asad Bourbon",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 34990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Baunilha",
+        "Cacau",
+        "Doce"
+      ],
+      "notes_top": [
+        "Lavanda",
+        "Ameixa",
+        "Pimenta Rosa"
+      ],
+      "notes_heart": [
+        "Cacau",
+        "Noz-Moscada",
+        "Davana"
+      ],
+      "notes_base": [
+        "Baunilha de Bourbon",
+        "Âmbar",
+        "Vetiver"
+      ],
+      "specs": null,
+      "image_path": "/catalog/asad-bourbon.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 240
+    },
+    {
+      "id": "asad-elixir",
+      "line": "arabe_100",
+      "name": "Asad Elixir",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 30990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Âmbar",
+        "Amadeirado",
+        "Tabaco"
+      ],
+      "notes_top": [
+        "Pimenta Rosa",
+        "Açafrão",
+        "Toranja"
+      ],
+      "notes_heart": [
+        "Tabaco",
+        "Baunilha",
+        "Cedro"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Olíbano",
+        "Patchouli"
+      ],
+      "specs": null,
+      "image_path": "/catalog/asad-elixir.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 250
+    },
+    {
+      "id": "fakhar-black",
+      "line": "arabe_100",
+      "name": "Fakhar Black",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 26990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Aromático",
+        "Fresco Especiado",
+        "Amadeirado"
+      ],
+      "notes_top": [
+        "Maça",
+        "Bergamota",
+        "Gengibre"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Salva",
+        "Bagas de Zimbro"
+      ],
+      "notes_base": [
+        "Fava Tonka",
+        "Cedro",
+        "Madeira de Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/fakhar-black.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 260
+    },
+    {
+      "id": "fakhar-platin",
+      "line": "arabe_100",
+      "name": "Fakhar Platin",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 26990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco Especiado",
+        "Amadeirado",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pimenta Rosa",
+        "Cardamomo"
+      ],
+      "notes_heart": [
+        "Goiaba",
+        "Lavanda",
+        "Gengibre"
+      ],
+      "notes_base": [
+        "Incenso",
+        "Palo Santo",
+        "Sândalo"
+      ],
+      "specs": null,
+      "image_path": "/catalog/fakhar-platin.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 270
+    },
+    {
+      "id": "attar-we-sal",
+      "line": "arabe_100",
+      "name": "Attar We Sal",
+      "code": null,
+      "family": null,
+      "brand": "Al Wataniah",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Aromático",
+        "Lavanda",
+        "Baunilha"
+      ],
+      "notes_top": [
+        "Lavanda",
+        "Pera",
+        "Hortelã"
+      ],
+      "notes_heart": [
+        "Canela",
+        "Sálvia",
+        "Cominho"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/catalog/attar-we-sal.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 280
+    },
+    {
+      "id": "vulcan-feu",
+      "line": "arabe_100",
+      "name": "Vulcan Feu",
+      "code": null,
+      "family": null,
+      "brand": "French Avenue",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 36990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Tropical",
+        "Frutado",
+        "Doce"
+      ],
+      "notes_top": [
+        "Manga",
+        "Limão",
+        "Gengibre"
+      ],
+      "notes_heart": [
+        "Pimenta Rosa",
+        "Jasmin",
+        "Violeta"
+      ],
+      "notes_base": [
+        "Fava Tonka",
+        "Cedro",
+        "Âmbar Cinzento"
+      ],
+      "specs": null,
+      "image_path": "/catalog/vulcan-feu.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 290
+    },
+    {
+      "id": "his-confession",
+      "line": "arabe_100",
+      "name": "His Confession",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 28990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Âmbar",
+        "Baunilha",
+        "Especiado Quente"
+      ],
+      "notes_top": [
+        "Lavanda",
+        "Canela",
+        "Mandarin"
+      ],
+      "notes_heart": [
+        "Íris",
+        "Benjoim",
+        "Cipreste"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Fava Tonka",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/his-confession.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 300
+    },
+    {
+      "id": "hawas-kobra",
+      "line": "arabe_100",
+      "name": "Hawas Kobra",
+      "code": null,
+      "family": null,
+      "brand": "Rasasi",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 30990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Fresco Especiado",
+        "Fresco"
+      ],
+      "notes_top": [
+        "Gengibre",
+        "Bergamota",
+        "Tangerina"
+      ],
+      "notes_heart": [
+        "Chá verde",
+        "Neroli",
+        "Canela"
+      ],
+      "notes_base": [
+        "Almíscar",
+        "Notas amadeiradas",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/hawas-kobra.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 310
+    },
+    {
+      "id": "club-de-nuit-intense-man",
+      "line": "arabe_100",
+      "name": "Club De Nuit Intense Man",
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 29990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Frutado",
+        "Couro"
+      ],
+      "notes_top": [
+        "Limão",
+        "Abacaxi",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Bétula",
+        "Jasmin",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Almíscar",
+        "Âmbar cinzento",
+        "Patchouli"
+      ],
+      "specs": null,
+      "image_path": "/catalog/club-de-nuit-intense-man.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 320
+    },
+    {
+      "id": "club-de-nuit-urban-elixir",
+      "line": "arabe_100",
+      "name": "Club De Nuit Urban Elixir",
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 32990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Âmbar",
+        "Aromático",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Bergamota",
+        "Pimenta Rosa",
+        "Flor de Laranjeira"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Elemi",
+        "Gerânio"
+      ],
+      "notes_base": [
+        "Ambroxan",
+        "Âmbar",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/catalog/club-de-nuit-urban-elixir.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 330
+    },
+    {
+      "id": "club-de-nuit-untold",
+      "line": "arabe_100",
+      "name": "Club De Nuit Untold",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 30990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Amadeirado",
+        "Âmbar",
+        "Especiado Quente"
+      ],
+      "notes_top": [
+        "Açafrão",
+        "Jasmin"
+      ],
+      "notes_heart": [
+        "Madeira de Âmbar",
+        "Âmbar cinzento"
+      ],
+      "notes_base": [
+        "Resina de Abeto",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/catalog/club-de-nuit-untold.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 340
+    },
+    {
+      "id": "the-kingdom",
+      "line": "arabe_100",
+      "name": "The Kingdom",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 26990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Baunilha",
+        "Aromático",
+        "Doce"
+      ],
+      "notes_top": [
+        "Lavanda",
+        "Hortelã",
+        "Salva"
+      ],
+      "notes_heart": [
+        "Baunilha",
+        "Tabaco",
+        "Flor de Laranjeira"
+      ],
+      "notes_base": [
+        "Fava de Tonka",
+        "Benjoim",
+        "Ladano"
+      ],
+      "specs": null,
+      "image_path": "/catalog/the-kingdom.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 350
+    },
+    {
+      "id": "odyssey-mandarin-sky",
+      "line": "arabe_100",
+      "name": "Odyssey Mandarin Sky",
+      "code": null,
+      "family": null,
+      "brand": "Armaf",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 26990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Caramelo",
+        "Doce"
+      ],
+      "notes_top": [
+        "Mandarina",
+        "Laranja",
+        "Açafrão"
+      ],
+      "notes_heart": [
+        "Caramelo",
+        "Fava Tonka",
+        "Tagetes"
+      ],
+      "notes_base": [
+        "Ambroxan",
+        "Cedro",
+        "Vetiver"
+      ],
+      "specs": null,
+      "image_path": "/catalog/odyssey-mandarin-sky.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 360
+    },
+    {
+      "id": "maahir-legacy",
+      "line": "arabe_100",
+      "name": "Maahir Legacy",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 26990,
+      "old_price_cents": 29990,
+      "installments": null,
+      "accords": [
+        "Aromático",
+        "Fresco Especiado",
+        "Cítrico"
+      ],
+      "notes_top": [
+        "Lima",
+        "Hortelã",
+        "Toranja"
+      ],
+      "notes_heart": [
+        "Pimenta Preta",
+        "Alecrim",
+        "Bagas de Zimbro"
+      ],
+      "notes_base": [
+        "Ambroxan",
+        "Vetiver",
+        "Musgo de Carvalho"
+      ],
+      "specs": null,
+      "image_path": "/catalog/maahir-legacy.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 370
+    },
+    {
+      "id": "historic-olmeda",
+      "line": "arabe_100",
+      "name": "Historic Olmeda",
+      "code": null,
+      "family": null,
+      "brand": "Afnan",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 29990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Fresco Especiado",
+        "Cítrico",
+        "Aromático"
+      ],
+      "notes_top": [
+        "Toranja",
+        "Pimenta Rosa",
+        "Zimbro"
+      ],
+      "notes_heart": [
+        "Bergamota",
+        "Cedro",
+        "Noz-moscada"
+      ],
+      "notes_base": [
+        "Âmbar cinzento",
+        "Maça",
+        "Almíscar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/historic-olmeda.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 380
+    },
+    {
+      "id": "art-of-nature-ii",
+      "line": "arabe_100",
+      "name": "Art Of Nature Ii",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 29990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Especiado Quente",
+        "Baunilha",
+        "Âmbar"
+      ],
+      "notes_top": [
+        "Olíbano",
+        "Mandarina",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Cardamomo",
+        "Flor de Laranjeira",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Almíscar",
+        "Madeira Guaiac"
+      ],
+      "specs": null,
+      "image_path": "/catalog/art-of-nature-ii.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 390
+    },
+    {
+      "id": "qaed-al-fursan",
+      "line": "arabe_100",
+      "name": "Qaed Al Fursan",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 22990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Frutado",
+        "Doce",
+        "Amadeirado"
+      ],
+      "notes_top": [
+        "Abacaxi",
+        "Açafrão"
+      ],
+      "notes_heart": [
+        "Bálsamo de abeto",
+        "Jasmin"
+      ],
+      "notes_base": [
+        "Cedro",
+        "Âmbar",
+        "Oud"
+      ],
+      "specs": null,
+      "image_path": "/catalog/qaed-al-fursan.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 400
+    },
+    {
+      "id": "khamrah",
+      "line": "arabe_100",
+      "name": "Khamrah",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 25990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Doce",
+        "Especíado Quente",
+        "Baunilha"
+      ],
+      "notes_top": [
+        "Canela",
+        "Noz-moscada",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Tâmaras",
+        "Pralinê",
+        "Tuberosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Fava Tonka",
+        "Madeira de Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/catalog/khamrah.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 410
+    },
+    {
+      "id": "turathi-blue",
+      "line": "arabe_100",
+      "name": "Turathi Blue",
+      "code": null,
+      "family": null,
+      "brand": "Afnan",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 29990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Cítrico",
+        "Almíscarado",
+        "Amadeirado"
+      ],
+      "notes_top": [
+        "Cítricos"
+      ],
+      "notes_heart": [
+        "Amadeiradas",
+        "Âmbar"
+      ],
+      "notes_base": [
+        "Almíscar",
+        "Especiarias",
+        "Patchouli"
+      ],
+      "specs": null,
+      "image_path": "/catalog/turathi-blue.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 420
+    },
+    {
+      "id": "al-noble-wazeer",
+      "line": "arabe_100",
+      "name": "Al Noble Wazeer",
+      "code": null,
+      "family": null,
+      "brand": "Lattafa",
+      "gender": "masculino",
+      "size_ml": 100,
+      "price_cents": 23990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [
+        "Amadeirado",
+        "Especiado Quente",
+        "Atalcado"
+      ],
+      "notes_top": [
+        "Conhaque",
+        "Açafrão",
+        "Noz-Moscada"
+      ],
+      "notes_heart": [
+        "Cedro",
+        "Sândalo",
+        "Whiskey"
+      ],
+      "notes_base": [
+        "Mirra",
+        "Ambroxan",
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/al-noble-wazeer.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 430
+    },
+    {
+      "id": "brand-005",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 005",
+      "code": "005",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Gengibre"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Cardamomo",
+        "Gerânio",
+        "Maçã Verde"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-005.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 440
+    },
+    {
+      "id": "brand-340",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 340",
+      "code": "340",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Lichia",
+        "Bergamota",
+        "Pimenta Rosa",
+        "Frutas Vermelhas"
+      ],
+      "notes_heart": [
+        "Rosa",
+        "Peônia",
+        "Magnólia",
+        "Jasmim"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Âmbar",
+        "Musk",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-340.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 450
+    },
+    {
+      "id": "brand-267",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 267",
+      "code": "267",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 14990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Frutas Vermelhas",
+        "Pêra",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Flor de Laranjeira",
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Patchouli",
+        "Âmbar",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-267.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 460
+    },
+    {
+      "id": "brand-216",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 216",
+      "code": "216",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pera",
+        "Frutas Verdes"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Rosa",
+        "Lírio do Vale",
+        "Peônia"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Almíscar",
+        "Madeiras Brancas",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-216.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 470
+    },
+    {
+      "id": "brand-427",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 427",
+      "code": "427",
+      "family": "Amadeirado aromático",
+      "brand": null,
+      "gender": null,
+      "size_ml": 25,
+      "price_cents": 12990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Cardamomo"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Gerânio",
+        "Íris",
+        "Sálvia"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Patchouli",
+        "Cedro",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-427.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 480
+    },
+    {
+      "id": "brand-329",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 329",
+      "code": "329",
+      "family": "Aromático amadeirado",
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Hortelã"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Gerânio",
+        "Sálvia Esclareia",
+        "Maçã Verde"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-329.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 490
+    },
+    {
+      "id": "brand-214",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 214",
+      "code": "214",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Hortelã"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Gerânio",
+        "Sálvia Esclareia",
+        "Maçã Verde"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-214.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 500
+    },
+    {
+      "id": "brand-423",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 423",
+      "code": "423",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Cardamomo"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Noz-moscada",
+        "Íris"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-423.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 510
+    },
+    {
+      "id": "brand-321",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 321",
+      "code": "321",
+      "family": null,
+      "brand": null,
+      "gender": null,
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Cardamomo"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Noz-moscada",
+        "Íris"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/brand-321.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 520
+    },
+    {
+      "id": "arabic-a020",
+      "line": "arabic_25",
+      "name": "Spectro",
+      "code": "A020",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 12990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Pimenta Preta",
+        "Noz-moscada"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Íris",
+        "Cardamomo",
+        "Gerânio"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Patchouli",
+        "Sândalo",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/arabic-a020.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 530
+    },
+    {
+      "id": "arabic-a019",
+      "line": "arabic_25",
+      "name": "Wazeer",
+      "code": "A019",
+      "family": null,
+      "brand": null,
+      "gender": null,
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Canela"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Íris",
+        "Gerânio",
+        "Noz-moscada"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Patchouli",
+        "Madeiras Preciosas",
+        "Musk",
+        "Baunilha"
+      ],
+      "specs": null,
+      "image_path": "/catalog/arabic-a019.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 540
+    },
+    {
+      "id": "arabic-a031",
+      "line": "arabic_25",
+      "name": "O Reino",
+      "code": "A031",
+      "family": null,
+      "brand": null,
+      "gender": null,
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Cardamomo"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Gerânio",
+        "Noz-moscada",
+        "Íris"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/catalog/arabic-a031.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 550
+    }
+  ],
+  "settings": {
+    "whatsapp": "5561991662978",
+    "address": null,
+    "hours": null,
+    "hero_title": null,
+    "hero_text": null,
+    "notice": null,
+    "faq": [],
+    "installments_default": {
+      "arabe_100": 5,
+      "arabic_25": 2,
+      "brand_25": 2,
+      "scooter": 1,
+      "kit": 1
+    }
+  }
+}
