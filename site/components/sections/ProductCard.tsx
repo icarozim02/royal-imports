@@ -95,6 +95,7 @@ export function ProductCard({
         >
           <WhatsAppIcon size={17} />
           Quero este
+          <span className="sr-only">: {displayName(p)}</span>
         </a>
       </div>
     </article>

@@ -48,7 +48,7 @@ export function Hero({
             {title}
           </h1>
           <p className="mt-5 max-w-[34ch] text-[1.0625rem] leading-relaxed text-muted lg:mt-7 lg:text-lg">{text}</p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10">
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-10" data-hero-ctas>
             <a
               href={mode === "scooter" ? "#scooters" : "#perfumes"}
               className="inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-6 text-[0.95rem] font-medium text-paper transition-colors hover:bg-[#33363a]"
@@ -108,7 +108,9 @@ export function Hero({
                 <span className="font-wide mt-1 block text-xl font-normal lg:text-2xl">{displayName(product)}</span>
               </span>
               <span className="block sm:text-right" data-hero-price>
-                {product.old_price_cents != null ? (
+                {product.old_price_cents != null &&
+                product.price_cents != null &&
+                product.old_price_cents > product.price_cents ? (
                   <OldPrice cents={product.old_price_cents} className="mb-1 block text-sm" />
                 ) : null}
                 <PriceTag cents={product.price_cents} className="block text-[2.75rem] lg:text-[4.25rem]" />

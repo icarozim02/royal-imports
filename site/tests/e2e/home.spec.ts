@@ -118,4 +118,46 @@ test.describe("home", () => {
     }
     expect(text).not.toMatch(forbiddenRegex());
   });
+  test("em 390px o WhatsApp fixo nunca cobre os CTAs do hero e aparece ao rolar", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+    const fab = page.locator("[data-whatsapp-fab]");
+    const intersects = (a: { x: number; y: number; width: number; height: number }, b: typeof a) =>
+      a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+    for (const y of [0, 200, 400]) {
+      await page.evaluate((top) => window.scrollTo(0, top), y);
+      await page.waitForTimeout(250);
+      if (!(await fab.isVisible())) continue;
+      const f = (await fab.boundingBox())!;
+      for (const cta of await page.locator("[data-hero-ctas] a").all()) {
+        expect(intersects(f, (await cta.boundingBox())!)).toBe(false);
+      }
+    }
+    await page.locator("#perfumes").scrollIntoViewIfNeeded();
+    await expect(fab).toBeVisible();
+  });
+
+  test("destaque nota por nota não repete o produto do hero", async ({ page }) => {
+    await page.goto("/");
+    const featured = page.locator("[data-featured]");
+    await expect(featured.getByRole("heading", { level: 2 })).toHaveText("Promo Teste, nota por nota");
+    await expect(featured).not.toContainText("Destaque Teste");
+  });
+
+  test("links Quero este têm nomes acessíveis distintos", async ({ page }) => {
+    await page.goto("/");
+    const names = await cards(page).getByRole("link").evaluateAll((els) => els.map((e) => e.textContent?.trim()));
+    expect(new Set(names).size).toBe(names.length);
+    await expect(cards(page).first().getByRole("link", { name: /^Quero este\s*:\s*Destaque Teste$/ })).toBeVisible();
+  });
+
+  test("foco no rodapé grafite usa anel cor de papel", async ({ page }) => {
+    await page.goto("/");
+    const link = page.locator("footer a").first();
+    await link.focus();
+    await page.keyboard.press("Shift+Tab");
+    await page.keyboard.press("Tab");
+    const color = await link.evaluate((el) => getComputedStyle(el).outlineColor);
+    expect(color).toBe("rgb(248, 248, 246)");
+  });
 });

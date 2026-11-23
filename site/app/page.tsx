@@ -24,11 +24,20 @@ export default async function Home() {
   const scooters = visible.filter((p) => p.line === "scooter" && p.status === "ativo");
   const mode = heroMode(visible);
 
-  const featured: Product | null =
+  const heroPerfume: Product | null =
     perfumes.find((p) => p.featured && p.status === "ativo") ??
     perfumes.find((p) => p.status === "ativo" && p.image_path) ??
     null;
-  const heroProduct = mode === "scooter" ? scooters[0] : featured;
+  const heroProduct = mode === "scooter" ? scooters[0] : heroPerfume;
+
+  // O destaque "nota por nota" nunca repete o produto do hero: outro destaque marcado,
+  // senão o primeiro árabe 100 ml com foto e as três camadas de notas; senão some.
+  const fullNotes = (p: Product) => p.notes_top.length > 0 && p.notes_heart.length > 0 && p.notes_base.length > 0;
+  const notHero = (p: Product) => p.status === "ativo" && p.id !== heroProduct?.id;
+  const featured: Product | null =
+    perfumes.find((p) => p.featured && notHero(p) && fullNotes(p)) ??
+    perfumes.find((p) => p.line === "arabe_100" && notHero(p) && p.image_path && fullNotes(p)) ??
+    null;
   const general = whatsappHref(null, settings);
 
   return (

@@ -55,8 +55,9 @@ body {
   outline-offset: 3px;
 }
 
-.on-ink :focus-visible,
-.on-ink:focus-visible {
+/* Em fundo grafite o anel de foco vira papel. */
+.on-ink :focus-visible {
+  outline-color: var(--color-paper);
 }
 
 a {

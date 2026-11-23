@@ -137,6 +137,7 @@ export function ProductSheet({
             >
               <WhatsAppIcon size={18} />
               Quero este
+              <span className="sr-only">: {displayName(product)}</span>
             </a>
           </div>
         </div>
