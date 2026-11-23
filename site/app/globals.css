@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F8F8F6;
+  --color-strip: #FFFFFF;
+  --color-line: #E4E2DC;
+  --color-ink: #1E2023;
+  --color-gold: #A7834B;
+  --color-scooter: #BE262E;
+
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-typed: var(--font-courier-prime), "Courier New", monospace;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
