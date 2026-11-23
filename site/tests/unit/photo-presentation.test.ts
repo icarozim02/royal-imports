@@ -4,7 +4,11 @@ import { join } from "node:path";
 import { expect, it } from "vitest";
 import sharp from "sharp";
 import seed from "../../data/seed.json";
-import manifest from "../../public/brand/manifest.json";
+// Lido em tempo de teste, não importado: o build de publicação tira o manifesto de
+// public/ (scripts/prune-public.mjs) e um import quebraria a checagem de tipos.
+const manifest: { file: string; sha256?: string; source_file?: string; width?: number; height?: number }[] = JSON.parse(
+  readFileSync(join(__dirname, "../../public/brand/manifest.json"), "utf8"),
+);
 import { canEnlargePhoto } from "../../lib/images/presentation";
 
 const batch = ["yara", "yara-moi", "asad-bourbon", "khamrah", "eclaire", "hawas-kobra"];
