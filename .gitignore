@@ -1,0 +1,18 @@
+# fontes pesadas (ficam no disco, fora do git)
+*.zip
+*.pdf
+perfumes/
+desktop.ini
+# sdd scratch
+.superpowers/
+# node / next
+node_modules/
+.next/
+out/
+.env*.local
+.env
+!.env.example
+.vercel
+test-results/
+playwright-report/
+__pycache__/
