@@ -100,6 +100,23 @@ Só entraram arquivos que a outra sessão não estava editando. Os builds e test
 - **Testes novos:** `tests/unit/resilience.test.ts` (3) e `tests/e2e/share.spec.ts` (1).
 - **Verificação:** 40 unitários, 41 e2e e 8 com o seed real passaram; lint e tipagem limpos. A imagem de prévia foi conferida visualmente.
 
+## Segunda rodada (20:37–21:30, com a sessão de imagens já parada)
+| Achado | Situação |
+|---|---|
+| P0 V2 fora do git | **Resolvido.** 5 commits (`806d395`..`b906162`), feitos depois de a suíte completa passar no estado final. |
+| P1 mapa bloqueado | **Resolvido** (`806d395`). |
+| P1 prévia de link | **Parcial.** Cartão da home pronto; falta a URL por produto. |
+| P1 sem cache e sem plano B | **Parcial.** Página de erro pronta; o cache entra junto com o Supabase. |
+| P1 25 ml sem foto | **Aberto.** Depende das fotos físicas. |
+| P2 imagens publicadas sem uso | **Resolvido no deploy** (`ed05883`): `prune-public` tira de `public/` 54 arquivos sem uso, incluindo manifesto e prompts. O acervo continua no git para o extrator e os testes. Correção à primeira rodada: eram 54 arquivos, não 29, e parte deles é matéria-prima do pipeline; por isso a limpeza só acontece no build da publicação. |
+| P2 texto pequeno | **Resolvido** (`7434469`), com teste e2e de piso de 11 px. |
+| P2 trilho repete o hero | **Resolvido** (`7434469`). A ordem das seções foi mantida (decisão de composição do V2). |
+| P2 FAB sobre a seta do trilho | **Mantido.** É passageiro (some ao rolar), e as setas no celular são comportamento testado pelo V2. |
+| P2 logo em Georgia | **Resolvido** com Gelasio (`7434469`); DESIGN.md atualizado. |
+| Fotos pesadas (até 1,2 MB) | **Não é problema.** O `next/image` entrega versões redimensionadas; o original sem perdas fica só como fonte. |
+
+Medição final (build de publicação com limpeza, seed real): Lighthouse mobile 97 · 100 · 100, LCP 2,6 s (laboratório), CLS 0. O detector acusa só o nome decorativo `aria-hidden` do hero, que é falso positivo. A nota impeccable sobe de 14 para cerca de 16/20; o que ainda pesa é a integridade (25 ml sem foto e fundos de foto mistos).
+
 ## Ordem sugerida
 1. Commitar o V2 (P0), quando a outra sessão parar.
 2. Corrigir a CSP do mapa, criar `error.tsx` e decidir cache/estático (P1 3–4). São mudanças pequenas e testáveis.
