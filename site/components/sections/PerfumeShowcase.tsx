@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
+import { Reveal } from "@/components/motion/Reveal";
 import { WhatsAppIcon } from "@/components/ui/icons";
 import { visibleProducts } from "@/lib/catalog/select";
 import type { Line, Product, Settings } from "@/lib/catalog/types";
@@ -81,7 +82,7 @@ export function PerfumeShowcase({ products, settings }: { products: Product[]; s
   return (
     <section id="perfumes" ref={sectionRef} aria-labelledby="perfumes-title" className="border-t border-line">
       <div className="mx-auto w-full max-w-[80rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="grid gap-4 lg:grid-cols-12 lg:items-end">
+        <Reveal className="grid gap-4 lg:grid-cols-12 lg:items-end">
           <h2
             id="perfumes-title"
             className="font-wide text-[clamp(2.25rem,7vw,4rem)] leading-none font-light tracking-[-0.035em] lg:col-span-6"
@@ -91,7 +92,7 @@ export function PerfumeShowcase({ products, settings }: { products: Product[]; s
           <p className="max-w-[46ch] text-[1.0625rem] leading-relaxed text-muted lg:col-span-6 lg:justify-self-end">
             Toque no perfume para ver as notas. Gostou? Toque em “Quero este” e o pedido já vai escrito no WhatsApp.
           </p>
-        </div>
+        </Reveal>
 
         <div role="tablist" aria-label="Linhas de perfume" className="mt-10 grid grid-cols-3 border-b border-line lg:mt-14 lg:flex lg:gap-10">
           {TABS.map((t, i) => {

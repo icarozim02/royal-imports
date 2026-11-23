@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/motion/Reveal";
 import { ArrowIcon } from "@/components/ui/icons";
 import { formatPrice } from "@/lib/format";
 import type { Line, Product } from "@/lib/catalog/types";
@@ -29,7 +30,7 @@ export function Collections({ products, scooters }: { products: Product[]; scoot
         >
           Perfume importado e scooter elétrica, no mesmo lugar.
         </h2>
-        <ul className="mt-10 border-t border-ink lg:mt-14">
+        <Reveal as="ul" className="mt-10 border-t border-ink lg:mt-14">
           {rows.map((r) => (
             <li key={r.line} className="border-b border-line">
               <a
@@ -69,7 +70,7 @@ export function Collections({ products, scooters }: { products: Product[]; scoot
               />
             </a>
           </li>
-        </ul>
+        </Reveal>
       </div>
     </section>
   );

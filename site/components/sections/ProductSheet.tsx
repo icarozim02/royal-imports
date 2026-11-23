@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CloseIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { OldPrice, PriceTag, ProductPhoto, Strip, productMeta, tiersOf } from "@/components/ui/product-bits";
 import { displayName } from "@/lib/catalog/select";
@@ -25,6 +25,9 @@ export function ProductSheet({
   returnFocus: HTMLElement | null;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
+  // Na saída a gaveta desliza com o conteúdo de quem estava aberto; não esvazia antes.
+  const [shown, setShown] = useState({ product, installments, href });
+  if (product && product !== shown.product) setShown({ product, installments, href });
 
   useEffect(() => {
     const d = ref.current;
@@ -44,29 +47,33 @@ export function ProductSheet({
     return () => d.removeEventListener("close", handleClose);
   }, [onClose, returnFocus]);
 
-  const tiers = product ? tiersOf(product) : [];
-  const soldOut = product?.status === "esgotado";
+  const view = product ?? shown.product;
+  const inst = product ? installments : shown.installments;
+  const link = product ? href : shown.href;
+  const tiers = view ? tiersOf(view) : [];
+  const soldOut = view?.status === "esgotado";
 
   return (
     <dialog
       ref={ref}
       className="sheet"
       aria-labelledby="sheet-title"
+      data-lenis-prevent
       onClick={(e) => {
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}
     >
-      {product ? (
+      {view ? (
         <div className="flex max-h-[inherit] min-h-full flex-col" data-sheet>
           <div className="flex items-start justify-between gap-4 border-b border-line px-5 pt-5 pb-4 md:px-7 md:pt-7">
             <div className="flex items-center gap-4">
-              {product.image_path ? (
-                <ProductPhoto p={product} sizes="96px" className="w-[4.5rem] shrink-0 md:w-24" />
+              {view.image_path ? (
+                <ProductPhoto p={view} sizes="96px" className="w-[4.5rem] shrink-0 md:w-24" />
               ) : null}
               <div>
-                <p className="font-typed text-xs tracking-[0.06em] text-muted">{productMeta(product)}</p>
+                <p className="font-typed text-xs tracking-[0.06em] text-muted">{productMeta(view)}</p>
                 <h2 id="sheet-title" className="font-wide mt-1 text-xl leading-tight font-normal text-balance">
-                  {displayName(product)}
+                  {displayName(view)}
                 </h2>
                 {soldOut ? (
                   <p className="mt-2 inline-block bg-ink px-2 py-0.5 font-typed text-xs tracking-[0.1em] text-paper uppercase">
@@ -86,9 +93,9 @@ export function ProductSheet({
           </div>
 
           <div className="flex-1 overflow-y-auto px-5 py-6 md:px-7">
-            {product.accords.length ? (
+            {view.accords.length ? (
               <ul className="flex flex-wrap gap-2" aria-label="Acordes">
-                {product.accords.map((a) => (
+                {view.accords.map((a) => (
                   <li key={a} className="border border-line bg-strip px-2.5 py-1 font-typed text-[0.8125rem]">
                     {a}
                   </li>
@@ -97,7 +104,7 @@ export function ProductSheet({
             ) : null}
 
             {tiers.length ? (
-              <section aria-label="Notas" data-notes className={product.accords.length ? "mt-6" : ""}>
+              <section aria-label="Notas" data-notes className={view.accords.length ? "mt-6" : ""}>
                 <ul className="flex flex-col gap-3">
                   {tiers.map((t, i) => (
                     <Strip
@@ -120,24 +127,24 @@ export function ProductSheet({
           <div className="border-t border-line px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] md:px-7 md:pb-7">
             <div className="flex items-end justify-between gap-4">
               <div>
-                {product.old_price_cents != null &&
-                product.price_cents != null &&
-                product.old_price_cents > product.price_cents ? (
-                  <OldPrice cents={product.old_price_cents} className="block text-sm" />
+                {view.old_price_cents != null &&
+                view.price_cents != null &&
+                view.old_price_cents > view.price_cents ? (
+                  <OldPrice cents={view.old_price_cents} className="block text-sm" />
                 ) : null}
-                <PriceTag cents={product.price_cents} className="block text-[2rem]" />
+                <PriceTag cents={view.price_cents} className="block text-[2rem]" />
               </div>
-              {installments > 1 && product.price_cents != null ? (
-                <p className="pb-1 text-sm text-muted">até {installments}x sem juros</p>
+              {inst > 1 && view.price_cents != null ? (
+                <p className="pb-1 text-sm text-muted">até {inst}x sem juros</p>
               ) : null}
             </div>
             <a
-              href={href}
+              href={link}
               className="mt-4 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-ink px-4 font-medium text-paper transition-colors hover:bg-[#33363a]"
             >
               <WhatsAppIcon size={18} />
               Quero este
-              <span className="sr-only">: {displayName(product)}</span>
+              <span className="sr-only">: {displayName(view)}</span>
             </a>
           </div>
         </div>

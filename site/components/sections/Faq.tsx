@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/motion/Reveal";
 import type { Settings } from "@/lib/catalog/types";
 
 export function Faq({ faq }: { faq: Settings["faq"] }) {
@@ -11,7 +12,7 @@ export function Faq({ faq }: { faq: Settings["faq"] }) {
         >
           Perguntas frequentes
         </h2>
-        <div className="border-t border-ink lg:col-span-7">
+        <Reveal className="border-t border-ink lg:col-span-7">
           {faq.map((f) => (
             <details key={f.q} className="group border-b border-line">
               <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 text-lg font-medium [&::-webkit-details-marker]:hidden">
@@ -24,7 +25,7 @@ export function Faq({ faq }: { faq: Settings["faq"] }) {
               <p className="max-w-[65ch] pb-6 leading-relaxed text-muted">{f.a}</p>
             </details>
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

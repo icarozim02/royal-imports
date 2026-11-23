@@ -13,6 +13,10 @@
   --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
   --font-typed: var(--font-courier-prime), "Courier New", monospace;
+
+  /* Curvas fortes (a ease-out padrão é fraca demais para entrada). */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 /* Archivo em largura expandida: títulos, preços, marca. */
@@ -134,11 +138,264 @@ html:has(dialog[open]) {
   }
 }
 
+/*
+ * Abrir/fechar a gaveta: sobe de baixo no celular, entra pela direita no desktop.
+ * Transição (não keyframe) para poder ser interrompida no meio; display/overlay
+ * discretos seguram o <dialog> na tela enquanto ele sai.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .sheet,
+  .sheet::backdrop {
+    transition:
+      transform 300ms var(--ease-drawer),
+      opacity 300ms var(--ease-drawer),
+      overlay 300ms allow-discrete,
+      display 300ms allow-discrete;
+  }
+
+  .sheet:not([open]),
+  .sheet:not([open])::backdrop {
+    transition-duration: 220ms;
+  }
+
+  .sheet {
+    transform: translateY(100%);
+  }
+
+  .sheet[open] {
+    transform: none;
+  }
+
+  .sheet::backdrop {
+    opacity: 0;
+  }
+
+  .sheet[open]::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    .sheet[open] {
+      transform: translateY(100%);
+    }
+
+    .sheet[open]::backdrop {
+      opacity: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .sheet {
+      transform: translateX(100%);
+    }
+
+    @starting-style {
+      .sheet[open] {
+        transform: translateX(100%);
+      }
+    }
+  }
+}
+
+/* Movimento reduzido: a gaveta só aparece e some em fade curto, sem deslocar. */
+@media (prefers-reduced-motion: reduce) {
+  .sheet,
+  .sheet::backdrop {
+    opacity: 0;
+    transition:
+      opacity 150ms ease,
+      overlay 150ms allow-discrete,
+      display 150ms allow-discrete;
+  }
+
+  .sheet[open],
+  .sheet[open]::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    .sheet[open],
+    .sheet[open]::backdrop {
+      opacity: 0;
+    }
+  }
+}
+
 .no-scrollbar {
   scrollbar-width: none;
 }
 
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+}
+
+/* ---------------------------------------------------------------------------
+ * Movimento. Todo estado inicial escondido fica sob html.motion-ok (posto pelo
+ * script do <head> só quando o visitante não pediu movimento reduzido).
+ * ------------------------------------------------------------------------- */
+@layer components {
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 0.4em;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+  }
+}
+
+@keyframes reveal-strip {
+  from {
+    opacity: 0;
+    translate: -28px 0;
+  }
+}
+
+/* As fitas saem de trás do frasco e se abrem até o giro de cada uma. */
+@keyframes fan-in {
+  from {
+    opacity: 0;
+    rotate: 0deg;
+    translate: -32px 0;
+  }
+}
+
+.motion-ok [data-hero-word],
+.motion-ok [data-hero-rise] {
+  animation: rise 400ms var(--ease-out) backwards;
+  animation-delay: var(--d, 0ms);
+}
+
+.motion-ok [data-hero-strip] {
+  animation: fan-in 400ms var(--ease-out) backwards;
+  animation-delay: 220ms;
+}
+
+.motion-ok [data-hero-strip]:nth-child(2) {
+  animation-delay: 290ms;
+}
+
+.motion-ok [data-hero-strip]:nth-child(3) {
+  animation-delay: 360ms;
+}
+
+/* Blocos que entram ao aparecer na tela (Reveal). */
+.motion-ok [data-reveal]:not([data-in]) > * {
+  opacity: 0;
+}
+
+.motion-ok [data-reveal="up"][data-in] > * {
+  animation: reveal-up 400ms var(--ease-out) backwards;
+}
+
+.motion-ok [data-reveal="strip"][data-in] > * {
+  animation: reveal-strip 400ms var(--ease-out) backwards;
+}
+
+.motion-ok [data-reveal][data-in] > :nth-child(2) { animation-delay: 60ms; }
+.motion-ok [data-reveal][data-in] > :nth-child(3) { animation-delay: 120ms; }
+.motion-ok [data-reveal][data-in] > :nth-child(4) { animation-delay: 180ms; }
+.motion-ok [data-reveal][data-in] > :nth-child(5) { animation-delay: 240ms; }
+.motion-ok [data-reveal][data-in] > :nth-child(n + 6) { animation-delay: 300ms; }
+
+/* Preço: os dígitos reais ficam invisíveis só até a camada que rola terminar. */
+.motion-ok [data-price-value][data-roll]:not([data-rolled]) {
+  color: transparent;
+}
+
+.price-roll {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.price-roll-cell {
+  position: absolute;
+  overflow: hidden;
+  white-space: pre;
+}
+
+.price-roll-col,
+.price-roll-col > span {
+  display: block;
+}
+
+/* Card: no mouse, a foto chega 3% mais perto e a fita "mergulha" um pouco. */
+@media (hover: hover) and (pointer: fine) {
+  [data-product-card] img {
+    transition: transform 300ms var(--ease-out);
+  }
+
+  [data-product-card]:hover img {
+    transform: scale(1.03);
+  }
+
+  [data-card-strip] {
+    transition:
+      translate 240ms var(--ease-out),
+      rotate 240ms var(--ease-out);
+  }
+
+  [data-product-card]:hover [data-card-strip] {
+    translate: 0 5px;
+    rotate: 1.5deg;
+  }
+}
+
+/* Faixa de marcas: corre sozinha, para no mouse por cima. */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+[data-marquee-track] {
+  animation: marquee 42s linear infinite;
+}
+
+@media (hover: hover) {
+  [data-marquee]:hover [data-marquee-track] {
+    animation-play-state: paused;
+  }
+}
+
+/* Movimento reduzido: a faixa para e as marcas quebram linha, todas à vista. */
+@media (prefers-reduced-motion: reduce) {
+  [data-marquee-track] {
+    animation: none;
+    width: auto;
+    justify-content: center;
+    padding-inline: 1rem;
+  }
+
+  [data-marquee-row] {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 0.75rem;
+    padding-right: 0;
+  }
+
+  [data-marquee-row][aria-hidden="true"] {
+    display: none;
+  }
+}
+
+/* Lenis (só no desktop com mouse). */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
 }
 }

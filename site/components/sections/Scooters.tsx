@@ -74,7 +74,7 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
                   ) : null}
                   <div className="mt-6 flex flex-wrap items-end justify-between gap-4">
                     <div>
-                      <PriceTag cents={p.price_cents} className="block text-[2.25rem]" />
+                      <PriceTag cents={p.price_cents} rollKey={`scooter-${p.id}`} className="block text-[2.25rem]" />
                       {inst > 1 && p.price_cents != null ? (
                         <p className="mt-1 text-sm text-muted">até {inst}x sem juros</p>
                       ) : null}

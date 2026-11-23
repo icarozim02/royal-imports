@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/motion/Reveal";
 import { LockIcon, ParcelIcon, SealIcon, StoreIcon } from "@/components/ui/icons";
 
 const ITEMS = [
@@ -17,14 +18,14 @@ export function WhyRoyal() {
         >
           Por que comprar na Royal
         </h2>
-        <ul className="grid border-t border-white/15 sm:grid-cols-2 lg:col-span-7">
+        <Reveal as="ul" className="grid border-t border-white/15 sm:grid-cols-2 lg:col-span-7">
           {ITEMS.map(({ Icon, text }) => (
             <li key={text} className="flex items-center gap-5 border-b border-white/15 py-6 sm:pr-6">
               <Icon size={36} className="shrink-0 text-gold" />
               <span className="text-[1.1875rem] leading-snug lg:text-xl">{text}</span>
             </li>
           ))}
-        </ul>
+        </Reveal>
       </div>
     </section>
   );

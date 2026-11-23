@@ -1,3 +1,5 @@
+import { Parallax } from "@/components/motion/Parallax";
+import { Reveal } from "@/components/motion/Reveal";
 import { WhatsAppIcon } from "@/components/ui/icons";
 import { OldPrice, PriceTag, ProductPhoto, Strip, productMeta, tiersOf } from "@/components/ui/product-bits";
 import { displayName } from "@/lib/catalog/select";
@@ -23,7 +25,9 @@ export function FeaturedPerfume({
       <div className="mx-auto grid w-full max-w-[80rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-28">
         <div className="lg:col-span-5">
           <div className="lg:sticky lg:top-24" data-featured-bottle>
-            <ProductPhoto p={product} sizes="(min-width: 1024px) 420px, 92vw" className="mx-auto max-w-[17rem] sm:max-w-[26rem]" />
+            <Parallax from={-28} to={28}>
+              <ProductPhoto p={product} sizes="(min-width: 1024px) 420px, 92vw" className="mx-auto max-w-[17rem] sm:max-w-[26rem]" />
+            </Parallax>
           </div>
         </div>
 
@@ -42,14 +46,14 @@ export function FeaturedPerfume({
             </p>
           ) : null}
 
-          <ol className="mt-10 flex flex-col gap-6 lg:mt-16 lg:gap-10" aria-label={`Notas de ${name}`}>
+          <Reveal as="ol" variant="strip" className="mt-10 flex flex-col gap-6 lg:mt-16 lg:gap-10" aria-label={`Notas de ${name}`}>
             {tiers.map((t, i) => (
               <Strip as="li" key={t.label} cut={18} className={INDENT[i]} faceClassName="px-5 py-5 pr-10 lg:px-8 lg:py-7" data-featured-tier={i}>
                 <h3 className="font-typed text-xs font-bold tracking-[0.18em] text-muted uppercase">{t.label}</h3>
                 <p className="mt-2 font-typed text-[1.125rem] leading-snug lg:text-[1.5rem]">{t.notes.join(" · ")}</p>
               </Strip>
             ))}
-          </ol>
+          </Reveal>
 
           <div className="mt-12 flex flex-col gap-6 border-t border-line pt-8 sm:flex-row sm:items-end sm:justify-between lg:mt-16">
             <div>
@@ -58,7 +62,11 @@ export function FeaturedPerfume({
               product.old_price_cents > product.price_cents ? (
                 <OldPrice cents={product.old_price_cents} className="block text-sm" />
               ) : null}
-              <PriceTag cents={product.price_cents} className="block text-[3rem] lg:text-[3.75rem]" />
+              <PriceTag
+                cents={product.price_cents}
+                rollKey={`featured-${product.id}`}
+                className="block text-[3rem] lg:text-[3.75rem]"
+              />
               {installments > 1 && product.price_cents != null ? (
                 <p className="mt-2 text-sm text-muted">até {installments}x sem juros</p>
               ) : null}

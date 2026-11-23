@@ -4,6 +4,7 @@ import { displayName } from "@/lib/catalog/select";
 import type { Product } from "@/lib/catalog/types";
 import { formatPrice } from "@/lib/format";
 import { lineLabel } from "@/lib/whatsapp";
+import { PriceValue } from "@/components/motion/PriceRoll";
 
 /** Tira de papel com fio de 1px e ponta cortada. */
 export function Strip({
@@ -52,16 +53,30 @@ export function tiersOf(p: Product) {
   return NOTE_TIERS.map((t) => ({ label: t.label, notes: p[t.key] })).filter((t) => t.notes.length > 0);
 }
 
-/** "R$" pequeno e o número grande, em algarismos tabulares. */
-export function PriceTag({ cents, className = "" }: { cents: number | null; className?: string }) {
+/**
+ * "R$" pequeno e o número grande, em algarismos tabulares.
+ * Com `rollKey`, os dígitos rolam uma vez quando o preço entra na tela.
+ */
+export function PriceTag({
+  cents,
+  className = "",
+  rollKey,
+}: {
+  cents: number | null;
+  className?: string;
+  rollKey?: string;
+}) {
   if (cents == null) {
     return <span className={`font-wide font-semibold ${className}`}>Consulte</span>;
   }
   const [, value] = formatPrice(cents).split(" ");
   return (
-    <span className={`font-wide font-semibold tabular-nums leading-none tracking-[-0.02em] ${className}`}>
+    <span
+      className={`relative font-wide font-semibold tabular-nums leading-none tracking-[-0.02em] ${className}`}
+      data-price
+    >
       <span className="mr-[0.18em] align-[0.42em] text-[0.42em] font-medium tracking-normal">R$</span>
-      {value}
+      <PriceValue text={value} rollKey={rollKey} />
     </span>
   );
 }

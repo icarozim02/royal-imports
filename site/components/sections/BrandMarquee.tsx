@@ -19,7 +19,7 @@ function Row({ hidden = false }: { hidden?: boolean }) {
 
 export function BrandMarquee() {
   return (
-    <section aria-label="Marcas árabes na loja" className="overflow-hidden border-y border-line bg-strip py-6 lg:py-8">
+    <section aria-label="Marcas árabes na loja" className="overflow-hidden border-y border-line bg-strip py-6 lg:py-8" data-marquee>
       <div className="flex w-max" data-marquee-track>
         <Row />
         <Row hidden />

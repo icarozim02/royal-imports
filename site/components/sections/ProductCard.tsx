@@ -51,7 +51,7 @@ export function ProductCard({
         {strip ? (
           <Strip
             cut={10}
-            className="pointer-events-none absolute right-5 -bottom-4 left-2 z-10 transition-transform duration-300 group-hover:-translate-y-1"
+            className="pointer-events-none absolute right-5 -bottom-4 left-2 z-10 origin-left"
             faceClassName="px-2.5 py-1.5 pr-5"
             data-card-strip=""
           >
@@ -84,7 +84,7 @@ export function ProductCard({
         </h3>
         <div className="mt-auto pt-3">
           {promo && p.old_price_cents != null ? <OldPrice cents={p.old_price_cents} className="block text-sm" /> : null}
-          <PriceTag cents={p.price_cents} className="block text-[1.55rem] lg:text-[1.9rem]" />
+          <PriceTag cents={p.price_cents} rollKey={`card-${p.id}`} className="block text-[1.55rem] lg:text-[1.9rem]" />
           {installments > 1 && p.price_cents != null ? (
             <p className="mt-1.5 text-[0.8125rem] text-muted">até {installments}x sem juros</p>
           ) : null}
