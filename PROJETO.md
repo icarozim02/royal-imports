@@ -1,17 +1,34 @@
-# PROJETO (memória curta, ≤ 2 KB; atualizar ao fim de cada bloco)
+# PROJETO
 
-**O que é:** landing de venda da Royal Imports (perfumes árabes + Arabic/Brand Collection 25 ml + scooters em breve), loja em Planaltina-DF. Toda venda fecha no WhatsApp do Deyvid (dono), que vai editar o catálogo pelo celular.
-**Stack:** Next.js 16 + Tailwind v4 + GSAP/Lenis em `site/` · Supabase (ainda não criado) · Vercel. Branch `feat/landing`.
-**Comandos (em `site/`, npm com dangerouslyDisableSandbox):** `npm test` · `npm run test:e2e` · `npm run build` · preview `royal-site` na porta 3100.
-**Estado (23/11/2026):** Tasks 0-6 prontas e revisadas (design, esqueleto, domínio, catálogo de 55 produtos do PDF, fonte de dados, página pública, animações). Ícaro achou o visual GENÉRICO, e a próxima sessão é de refino.
-**Próximo passo:** 1) Ícaro roda `para-o-gpt/PROMPT-CHATGPT.md` no ChatGPT e salva o retorno/imagens em `para-o-gpt/retorno/`. 2) Sessão nova com `docs/prompts/PROXIMA-SESSAO-REFINO.md`. 3) Depois: T11 (SEO); T7-10 (Supabase/painel) precisam de OK.
-**Regras do projeto:**
-- Paleta clara pinada; direção "fita de prova" (`.impeccable/surfaces/site-app-page-tsx.md`).
-- Nunca inventar preço/spec/depoimento; nunca nome de grife na Brand Collection (teste em `site/tests/fixtures/forbidden-names.ts`); nunca frasco gerado por IA.
-- Preço é texto (nunca na imagem); preço do hero aparece na 1ª pintura.
-- Plano: `docs/superpowers/plans/2026-11-23-royal-landing.md`; ledger: `.superpowers/sdd/2026-11-23-royal-landing/progress.md`.
+Landing Royal Imports: perfumes em Planaltina-DF, compra no WhatsApp do Deyvid; scooters em breve. Next.js/Tailwind/GSAP/Lenis em site/. Branch feat/landing. Banco/admin remoto ainda não entregues.
 
-## Aprendido
-- Kit do ChatGPT pedia off-white; a marca real é preto/dourado. O dono escolheu claro.
-- As 41 artes do Instagram têm preço embutido: servem só como fonte de dados. As fotos do PDF têm ~480 px, então as fotos novas do Deyvid são o maior ganho visual.
-- O launch.json do preview vive em `Documents\skill claude\.claude\launch.json`, não na pasta do projeto.
+## Estado — 23/11/2026
+Tasks 0–6 prontas. Ícaro rejeitou o refino papel/limão como protagonista e pediu direção mais forte, margens menores, boas fotos, movimento e base de segurança/LGPD. Referências principais: MotoChefe e Atlântico Stor.
+
+Prompt atual: docs/prompts/ROYAL-IMPORTS-PROMPT-MESTRE-V2.md.
+Pesquisa com fontes: docs/design/2026-11-23-pesquisa-v2.md.
+Plano: docs/superpowers/plans/2026-11-23-royal-reconstrucao-v2.md.
+
+V2 local: hero39/61 com frasco dominante e preço estático; trilho de destaques, busca global pelo header/ordenação, detalhe compartilhável com Voltar/Avançar e zoom nas fontes curadas. The King of Parfums adicionada como referência:43 perfumes confrontados,18 fotos principais e1 foto de galeria integradas somente ao preview, sem alteração dos dados comerciais; Yara mantém fonte Lattafa. Relatório docs/design/2026-11-23-confronto-king-of-parfums.md.
+
+CSP de scripts com nonce por resposta e teste de bloqueio/hidratação. Migração local e testes PostgreSQL de RLS/grants/MFA; processador raster testado. Nenhum projeto remoto/admin/Storage, política jurídica definitiva, backup/restauração ou deploy entregues. Requisitos e runbook em docs/security/2026-11-23-controles-e-operacao.md. Validação atual em docs/design/2026-11-23-validacao-v2.md; LCP padrão ainda acima da meta. Não declarar sistema completo ou adequação LGPD concluída.
+
+## Regras
+Paleta clara, grafite, dourado pontual, vermelho só scooters. Brand Collection sem grife. Não inventar produto, preço, spec ou depoimento. WhatsApp único CTA de compra. IA pode tratar assets fielmente; estudo de Yara foi rejeitado por alterar rótulo. Origem/manifesto em site/public/brand/. Anexos em para-o-gpt/retorno/ (fora do git).
+
+## Continuidade
+Fechar materiais de campanha e LCP; depois continuar painel/integração e operação da etapa4. Supabase/projeto remoto e publicação continuam sujeitos a OK específico. Confirmar dados jurídicos, endereço/horário, políticas, domínio e scooters. Preview http://localhost:3100. Comandos em site/: npm test; npm run test:e2e; npm run build; npm run lint. Notas Lighthouse anteriores não valem como medição da nova composição.
+
+SEO local factual/robots/sitemap condicionados a SITE_URL+SITE_INDEXABLE; previews seguem noindex. Ícone de navegador substituído pelo brasão. Últimos checks:34 unitários,39 e2e de borda e8 com catálogo real; build/lint passaram. Ver relatório para limites de desempenho e integração.
+
+Preview atual: npm run start -- --port3100, build de produção com SSR e seed real. Para continuar editando, encerrar esse servidor e subir npm run dev -- --port3100; não presumir hot reload no processo atual.
+
+Ícaro rejeitou o tríptico de ingredientes/papel: Collections agora usa Asad, SpectroA020 e BrandNº329 do acervo, título curto e disposição horizontal mobile. Revisão validada com40 e2e,34 unitários, lint/build e capturas390/1440; preview3100 reiniciado. Lighthouse anterior não refeito nesta troca.
+
+Revisão integral de imagens:55 produtos,53 com imagem,2 sem foto;79 arquivos públicos inventariados. Novo contrato de imagem em docs/design/2026-11-23-direcao-imagens.md; plano em docs/superpowers/plans/2026-11-23-royal-imagens.md; prompts em docs/prompts/ROYAL-IMAGENS.md. Frascos e rótulos invariantes; confirmar embalagens físicas25ml antes de substituir as artes. Prancha com6 fotos preservadas e cenário vazio de IA em retorno/revisao-imagens/, ambos estudos, sem aplicação ao site. Página capturada integralmente em390/1440. Redação revisada com humanizer. Esta etapa não executou as trocas finais, build/testes ou nova medição Lighthouse.
+
+Lote1 aplicado: seis mestres em brand/products/, cópias binárias; apresentação por metadados, sem moldura dupla e com acordes fora da foto. Khamrah na coleção; papel/limão removidos da loja. As12 unidades25ml aguardam foto da embalagem real e usam fallback por código; as10 artes permanecem guardadas. Extrator reaplica caminhos e null.37 unitários,40 e2e,8 catálogo real, build e lint passaram; cinco larguras sem overflow. Lighthouse mobile padrão isolado96/100, LCP2,513s, CLS0: LCP ainda acima da meta. Relatório docs/design/2026-11-23-lote1-imagens.md. Preview de produção3100, sessão12798. Próximo lote:24 fontes árabes restantes e fotos físicas25ml; direitos comerciais pendentes.
+
+Lote2 aplicado:11 fontes principais novas e7 fotos com caixa;30 dos43 árabes agora com fonte curada. WebP sem perdas, pixels RGBA iguais aos originais, sem redesenho/recorte/ampliação. Fontes Lattafa/King/Oscar, aliases e direitos no manifesto. Escala óptica1,15 dos novos primários Lattafa também na galeria contain; hero/caixa em1. Treze pendentes em docs/design/confirmacoes-deyvid-catalogo.md;12 unidades25ml ainda aguardam fotografia física. Dados comerciais/settings preservados; extrator e reexecução do script lote1 mantêm lote2.
+
+Estado atual do lote2:41 unitários,41 e2e de borda,8 reais, build/lint passaram; revisão independente sem achados. Capturas e verificação em telas/imagens-lote2:5 larguras,22 detalhes e14 caixas. Lighthouse mobile padrão isolado93/100, LCP3,046s, CLS0; meta de LCP não atendida. Relatório docs/design/2026-11-23-lote2-imagens.md. Preview produção3100, sessão39337. Não anunciar catálogo visual completo nem usar nota96 do lote1 como medição atual. Cloud/deploy/direitos comerciais permanecem pendentes.

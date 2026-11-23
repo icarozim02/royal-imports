@@ -1,0 +1,346 @@
+{
+  "scope": "Lote 1; revisão técnica local, não autorização comercial",
+  "items": [
+    {
+      "id": "yara",
+      "file": "/brand/products/yara-studio-v1.webp",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-11-23",
+      "visual": "Corpo, tampa e inscrições preservados por cópia binária; fonte confrontada com catálogo",
+      "source": "https://www.lattafa-usa.com/products/yara",
+      "commercial_permission": "pendente; somente preview",
+      "sha256": "fa7268e61ce52849b9e73531cfe1498681936ac0cfd1021710685164d30516af"
+    },
+    {
+      "id": "yara-moi",
+      "file": "/brand/products/yara-moi-studio-v1.webp",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-11-23",
+      "visual": "Corpo, tampa e inscrições preservados por cópia binária; fonte confrontada com catálogo",
+      "source": "https://www.thekingofparfums.com.br/produtos/lattafa-yara-moi/",
+      "commercial_permission": "pendente; somente preview",
+      "sha256": "b7fda60cb0cf412a9b98720ca5f1eacaa58799ca8600d04536b0b55138d0e9ff"
+    },
+    {
+      "id": "asad-bourbon",
+      "file": "/brand/products/asad-bourbon-studio-v1.webp",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-11-23",
+      "visual": "Corpo, tampa e inscrições preservados por cópia binária; fonte confrontada com catálogo",
+      "source": "https://www.thekingofparfums.com.br/produtos/lattafa-asad-bourbon/",
+      "commercial_permission": "pendente; somente preview",
+      "sha256": "d5498180b7b370d4a8a7254f33864e29f9a05741cfa49b0d6eed50436de90f54"
+    },
+    {
+      "id": "khamrah",
+      "file": "/brand/products/khamrah-studio-v1.webp",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-11-23",
+      "visual": "Corpo, tampa e inscrições preservados por cópia binária; fonte confrontada com catálogo",
+      "source": "https://www.thekingofparfums.com.br/produtos/lattafa-khamrah/",
+      "commercial_permission": "pendente; somente preview",
+      "sha256": "7a820fadfebd65888a916a49c386fddaf1cd3e9d1e00350cd98fac4393e40eab"
+    },
+    {
+      "id": "eclaire",
+      "file": "/brand/products/eclaire-studio-v1.webp",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-11-23",
+      "visual": "Corpo, tampa e inscrições preservados por cópia binária; fonte confrontada com catálogo",
+      "source": "https://www.thekingofparfums.com.br/produtos/lattafa-eclaire-100ml-rosa/",
+      "commercial_permission": "pendente; somente preview",
+      "sha256": "203ba8c96b63d8104ac1b61af6e12f42710595ee81a4eac2a753245c3c4bd1bb"
+    },
+    {
+      "id": "hawas-kobra",
+      "file": "/brand/products/hawas-kobra-studio-v1.webp",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-11-23",
+      "visual": "Corpo, tampa e inscrições preservados por cópia binária; fonte confrontada com catálogo",
+      "source": "https://www.thekingofparfums.com.br/produtos/rasasi-hawas-kobra/",
+      "commercial_permission": "pendente; somente preview",
+      "sha256": "91f8b165d281f1da0e05c2754f054d4d3ca154a3df09baf04f757d117dfa9b09"
+    }
+  ],
+  "pendingPackaging": [
+    {
+      "id": "brand-005",
+      "artwork": "/catalog/brand-005.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-340",
+      "artwork": "/catalog/brand-340.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-267",
+      "artwork": null,
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-216",
+      "artwork": "/catalog/brand-216.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-427",
+      "artwork": null,
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-329",
+      "artwork": "/catalog/brand-329.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-214",
+      "artwork": "/catalog/brand-214.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-423",
+      "artwork": "/catalog/brand-423.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "brand-321",
+      "artwork": "/catalog/brand-321.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "arabic-a020",
+      "artwork": "/catalog/arabic-a020.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "arabic-a019",
+      "artwork": "/catalog/arabic-a019.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    },
+    {
+      "id": "arabic-a031",
+      "artwork": "/catalog/arabic-a031.webp",
+      "status": "Foto da embalagem física pendente; arte não aprovada para representar o item vendido"
+    }
+  ],
+  "second_batch": {
+    "scope": "Revisão técnica local, não autorização comercial",
+    "items": [
+      {
+        "id": "fakhar-rose",
+        "source": "https://www.lattafa-usa.com/products/fakhar",
+        "source_title": "Fakhar Women",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/fakhar-rose-studio-v1.webp",
+          "/brand/products/fakhar-rose-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "victoria",
+        "source": "https://www.lattafa-usa.com/products/victoria",
+        "source_title": "Victoria",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/victoria-studio-v1.webp",
+          "/brand/products/victoria-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "angham",
+        "source": "https://www.lattafa-usa.com/products/angham",
+        "source_title": "Angham",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/angham-studio-v1.webp",
+          "/brand/products/angham-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "tharwah-gold",
+        "source": "https://www.lattafa-usa.com/products/tharwah-gold",
+        "source_title": "Tharwah Gold",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/tharwah-gold-studio-v1.webp",
+          "/brand/products/tharwah-gold-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "fakhar-black",
+        "source": "https://www.lattafa-usa.com/products/fakhar-men",
+        "source_title": "Fakhar Black",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/fakhar-black-studio-v1.webp",
+          "/brand/products/fakhar-black-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "his-confession",
+        "source": "https://www.lattafa-usa.com/products/his-confession",
+        "source_title": "His Confession",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/his-confession-studio-v1.webp",
+          "/brand/products/his-confession-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "the-kingdom",
+        "source": "https://www.lattafa-usa.com/products/the-kingdom",
+        "source_title": "The Kingdom Men",
+        "options": [
+          {
+            "name": "Size",
+            "position": 1,
+            "values": [
+              "100ML"
+            ]
+          }
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/the-kingdom-studio-v1.webp",
+          "/brand/products/the-kingdom-package-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "attar-we-sal",
+        "source": "https://www.thekingofparfums.com.br/produtos/al-wataniah-attar-al-wesal/",
+        "source_title": "Al Wataniah - Attar Al Wesal",
+        "options": [
+          "100 ML"
+        ],
+        "match": "Alias de grafia: Attar We Sal / Attar Al Wesal; mesmo frasco preto, relevo frontal e tampa translúcida",
+        "files": [
+          "/brand/products/attar-we-sal-studio-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "vulcan-feu",
+        "source": "https://www.thekingofparfums.com.br/produtos/french-avenue-vulcan-feu/",
+        "source_title": "French Avenue - Vulcan Feu",
+        "options": [
+          "1OO ML"
+        ],
+        "match": "100ml confirmado na página French Avenue; 1OO ML é grafia da referência King",
+        "files": [
+          "/brand/products/vulcan-feu-studio-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "tiara",
+        "source": "https://www.thekingofparfums.com.br/produtos/al-wataniah-tiara-pink1/",
+        "source_title": "Al Wataniah - Tiara Pink",
+        "options": [
+          "100 ML"
+        ],
+        "match": "Correspondência visual com Tiara Pink, frasco rosa com base clara e tampa dourada; nome Royal mantido",
+        "files": [
+          "/brand/products/tiara-studio-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "bad-femme",
+        "source": "https://oscarfragrance.com/en/products/bad-femme/",
+        "source_title": "B.A.D. Femme - Maison Alhambra",
+        "options": [
+          "100ML"
+        ],
+        "match": "Nome/variante/volume e embalagem confrontados com catálogo Royal",
+        "files": [
+          "/brand/products/bad-femme-studio-v1.webp"
+        ],
+        "reviewer": "Codex",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      }
+    ]
+  }
+}

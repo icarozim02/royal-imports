@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T19:43:00Z",
+  "title": "Royal Imports — presença de produto",
+  "extensions": {
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Entradas, resposta de pressão e hover."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Continuidade espacial da gaveta."
+      },
+      {
+        "name": "press",
+        "value": "120ms",
+        "purpose": "Feedback de pressão do botão editorial."
+      },
+      {
+        "name": "sheet-enter",
+        "value": "300ms",
+        "purpose": "Entrada da gaveta."
+      },
+      {
+        "name": "sheet-exit",
+        "value": "220ms",
+        "purpose": "Saída da gaveta."
+      },
+      {
+        "name": "reduced-sheet",
+        "value": "150ms",
+        "purpose": "Fade sem deslocamento com movimento reduzido."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "WhatsApp, ação principal de compra.",
+      "html": "<button class=\"ds-primary\">Quero este</button>",
+      "css": ".ds-primary{min-height:48px;padding:12px 20px;border:0;border-radius:0;background:var(--color-ink,#1E2023);color:var(--color-paper,#F8F8F6);font-family:var(--font-sans,Archivo,sans-serif);font-size:14px;font-weight:500;transition:background-color 160ms ease,transform 120ms cubic-bezier(.23,1,.32,1)}.ds-primary:focus-visible{outline:2px solid var(--color-ink,#1E2023);outline-offset:3px}@media(hover:hover) and (pointer:fine){.ds-primary:hover{background:#33363a}}@media(prefers-reduced-motion:no-preference){.ds-primary:active{transform:scale(.97)}}"
+    },
+    {
+      "name": "Botão secundário",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ação auxiliar em contorno grafite.",
+      "html": "<button class=\"ds-secondary\">Ver mais</button>",
+      "css": ".ds-secondary{min-height:44px;padding:12px 20px;background:var(--color-paper,#F8F8F6);color:var(--color-ink,#1E2023);border:1px solid currentColor;border-radius:0;font-family:var(--font-sans,Archivo,sans-serif);font-weight:500;transition:background-color 160ms ease,color 160ms ease}.ds-secondary:hover{background:var(--color-ink,#1E2023);color:var(--color-paper,#F8F8F6)}.ds-secondary:focus-visible{outline:2px solid var(--color-ink,#1E2023);outline-offset:3px}.ds-secondary:active{opacity:.85}"
+    },
+    {
+      "name": "Filtro selecionado",
+      "kind": "chip",
+      "refersTo": "filter-selected",
+      "description": "Estado selecionado explícito em texto e superfície.",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">Todos</button>",
+      "css": ".ds-filter{min-height:44px;padding:0 16px;background:var(--color-ink,#1E2023);color:var(--color-paper,#F8F8F6);border:1px solid var(--color-ink,#1E2023);border-radius:0;font-family:var(--font-sans,Archivo,sans-serif);font-size:15px}.ds-filter:hover{background:#33363a}.ds-filter:focus-visible{outline:2px solid var(--color-ink,#1E2023);outline-offset:3px}.ds-filter:active{opacity:.85}"
+    },
+    {
+      "name": "Navegação",
+      "kind": "nav",
+      "description": "Links de seção com sublinhado de marca.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Seções\"><a href=\"#perfumes\">Perfumes</a><a href=\"#scooters\">Scooters</a><a href=\"#loja\">Loja</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:4px;font-family:var(--font-sans,Archivo,sans-serif);color:var(--color-ink,#1E2023)}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:inherit;text-decoration:none;font-size:15px}.ds-nav a:hover{text-decoration:underline;text-decoration-color:var(--color-gold,#A7834B);text-underline-offset:.22em}.ds-nav a:focus-visible{outline:2px solid currentColor;outline-offset:3px}"
+    },
+    {
+      "name": "Fita de prova",
+      "kind": "custom",
+      "refersTo": "blotter",
+      "description": "Notas de perfume numa tira branca chanfrada.",
+      "html": "<div class=\"ds-blotter\"><div class=\"ds-blotter-face\"><span>BASE</span><p>Baunilha · Almíscar · Sândalo</p></div></div>",
+      "css": ".ds-blotter{padding:1px;background:var(--color-line,#E4E2DC);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);font-family:var(--font-typed,'Courier Prime',monospace);color:var(--color-ink,#1E2023)}.ds-blotter-face{background:var(--color-strip,#fff);padding:12px 28px 12px 16px;clip-path:polygon(0 0,calc(100% - 13.41px) 0,100% 13.41px,100% calc(100% - 13.41px),calc(100% - 13.41px) 100%,0 100%)}.ds-blotter span{font-size:10px;letter-spacing:.16em;color:var(--color-muted,#5C5E63)}.ds-blotter p{margin:4px 0 0;font-size:14px;line-height:1.25}"
+    },
+    {
+      "name": "Moldura de foto",
+      "kind": "card",
+      "refersTo": "photo-frame",
+      "description": "Superfície clara sem moldura dupla; fotografia e acordes em áreas separadas.",
+      "html": "<div class=\"ds-photo-frame\"><span>Fotografia original do produto</span></div>",
+      "css": ".ds-photo-frame{aspect-ratio:4/5;max-width:240px;padding:5%;border:0;background:#F7F7F7;color:var(--color-muted,#5C5E63);font-family:var(--font-typed,'Courier Prime',monospace);display:grid;place-items:center;text-align:center;border-radius:0}.ds-photo-frame span{font-size:12px;line-height:1.4}"
+    }
+  ],
+  "narrative": {
+    "direction": "Campanha clara de produto; foto dominante, escala de nome/preço e WhatsApp contextual. Fita limitada a acordes/notas.",
+    "source": "DESIGN.md",
+    "limitations": "30 dos43 árabes com fonte curada;13 com imagem antiga e12 itens25ml aguardando foto física. Fotos externas provisórias e direitos comerciais pendentes; banco/admin remotos não entregues."
+  }
+}
