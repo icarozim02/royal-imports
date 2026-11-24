@@ -1,0 +1,22 @@
+import fs from 'node:fs/promises';
+import sharp from 'sharp';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+
+const source='C:/Users/Icaro/.codex/generated_images/01a209e1-949e-7bc0-ac43-710ccebadb6e/exec-8bbd963f-1698-4cec-90c8-30d7c4c479a3.png';
+const original=await fs.readFile(source);
+const metadata=await sharp(original).metadata();
+assert.equal(metadata.width/metadata.height,1.5);
+const output=await sharp(original).resize({width:1200,withoutEnlargement:true}).webp({quality:85}).toBuffer();
+const m=await sharp(output).metadata();
+assert.equal(m.width/m.height,1.5);
+await fs.copyFile(source,'../para-o-gpt/retorno/scooter-cidade-conceito-v1.png');
+await fs.writeFile('public/brand/scooter-cidade-conceito-v1.webp',output);
+const manifest=JSON.parse(await fs.readFile('public/brand/manifest.json','utf8'));
+const record={id:'scooter-cidade-conceito-v1',file:'scooter-cidade-conceito-v1.webp',width:m.width,height:m.height,component:'Scooters',source:'para-o-gpt/retorno/scooter-cidade-conceito-v1.png',origin:'Gerada por IA com imagegen integrada; exportação WebP sem recorte',status:'conceito provisório; não representa modelo ou estoque confirmado',product_reference:null,sha256:crypto.createHash('sha256').update(output).digest('hex')};
+const index=manifest.findIndex(m=>m.id===record.id);
+if(index<0)manifest.push(record);else manifest[index]=record;
+const previous=manifest.find(m=>m.id==='scooter-conceito');
+if(previous)previous.component='sem uso; referência anterior arquivada';
+await fs.writeFile('public/brand/manifest.json',JSON.stringify(manifest,null,2)+'\n');
+console.log(JSON.stringify({width:m.width,height:m.height,bytes:output.length}));

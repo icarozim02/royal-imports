@@ -132,20 +132,23 @@ test.describe("home", () => {
     }
     expect(text).not.toMatch(forbiddenRegex());
   });
-  test("em 390px o WhatsApp do cabeçalho acompanha a rolagem e nada flutua sobre os cards", async ({ page }) => {
+  test("no celular a navegação e o WhatsApp do cabeçalho ficam à mão sobre o catálogo, sem botão flutuante", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/");
-    const header = page.locator("header [data-wa-section=cabecalho]");
-    await page.locator("#perfumes").scrollIntoViewIfNeeded();
-    await expect(header).toBeInViewport();
+    const nav = page.getByRole("navigation", { name: "Seções" });
+    await expect(nav).toBeVisible();
+    await nav.getByRole("link", { name: "Perfumes", exact: true }).click();
+    await expect(page.locator('header [data-wa-section="cabecalho"]')).toBeInViewport();
     await expect(page.locator("[data-whatsapp-fab]")).toHaveCount(0);
   });
 
-  test("destaque nota por nota não repete o produto do hero", async ({ page }) => {
+  test("shopping journey keeps perfumes together before store and scooters", async ({ page }) => {
     await page.goto("/");
-    const featured = page.locator("[data-featured]");
-    await expect(featured.getByRole("heading", { level: 2 })).toHaveText("Promo Teste, nota por nota");
-    await expect(featured).not.toContainText("Destaque Teste");
+    const order = await page.locator("main > section[id]").evaluateAll(els => els.map(el => el.id));
+    expect(order.indexOf("perfumes")).toBeLessThan(order.indexOf("loja"));
+    expect(order.indexOf("loja")).toBeLessThan(order.indexOf("scooters"));
+    await expect(page.locator('[data-catalog-help] a')).toHaveAttribute("href", /^https:\/\/wa.me\//);
+    await expect(page.locator("#loja .royal-brand img")).toBeVisible();
   });
 
   test("links Quero este têm nomes acessíveis distintos", async ({ page }) => {

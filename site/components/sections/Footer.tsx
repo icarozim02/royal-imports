@@ -43,8 +43,8 @@ export function Footer({ whatsappNumber, whatsapp }: { whatsappNumber: string; w
             <ul className="flex gap-1">
               {[
                 ["#perfumes", "Perfumes"],
-                ["#scooters", "Scooters"],
                 ["#loja", "Loja"],
+                ["#scooters", "Scooters"],
               ].map(([href, label]) => (
                 <li key={href}>
                   <a href={href} className="inline-flex min-h-11 min-w-11 items-center px-2 hover:text-paper hover:underline">

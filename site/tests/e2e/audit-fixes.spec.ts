@@ -1,12 +1,10 @@
 import { expect, test } from "@playwright/test";
 
-test("o trilho de destaques não repete o perfume do hero", async ({ page }) => {
+test("category choice precedes catalog products without a duplicate highlights rail", async ({ page }) => {
   await page.goto("/");
-  const hero = (await page.locator(".hero-product-label .font-wide").textContent())!.trim();
-  const rail = page.getByRole("list", { name: "Perfumes em foco" });
-  await expect(rail.getByRole("listitem").first()).toBeVisible();
-  const names = await rail.locator(".highlight-description .font-wide").allTextContents();
-  expect(names.map((n) => n.trim())).not.toContain(hero);
+  await expect(page.getByRole("list", { name: "Perfumes em foco" })).toHaveCount(0);
+  const positions = await page.evaluate(() => [document.querySelector('[role="tablist"]')!.getBoundingClientRect().top, document.querySelector('[data-product-card]')!.getBoundingClientRect().top]);
+  expect(positions[0]).toBeLessThan(positions[1]);
 });
 
 // Piso de leitura no celular: nada que a pessoa precise ler abaixo de 11 px.
@@ -14,7 +12,7 @@ test("no celular, cabeçalho, hero e coleções não têm texto abaixo de 11 px"
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/");
   const tiny = await page.evaluate(() => {
-    const scopes = [document.querySelector("header"), document.querySelector("#topo"), document.querySelector('[aria-labelledby="colecoes-title"]')];
+    const scopes = [document.querySelector("header"), document.querySelector("#topo"), document.querySelector('[role="tablist"]')];
     const out: string[] = [];
     for (const scope of scopes) {
       if (!scope) continue;

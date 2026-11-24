@@ -27,9 +27,9 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
 
         {scooters.length === 0 ? (
           <div className="scooter-editorial mt-8 lg:mt-12">
-            <figure className="scooter-concept"><Image src="/brand/scooter-conceito.webp" alt="Scooter vermelha com banco em showroom, referência conceitual" width={1080} height={923} sizes="(min-width: 1024px) 60vw, 100vw" /><figcaption>Imagem conceitual gerada por IA. Modelos a confirmar.</figcaption></figure>
+            <figure className="scooter-concept"><Image src="/brand/scooter-cidade-conceito-v1.webp" alt="Ilustração de scooter vermelha com banco em pátio urbano claro" width={1200} height={800} sizes="(min-width: 1600px) 900px, (min-width: 1024px) 57vw, 100vw" /><figcaption>Imagem conceitual gerada por IA. Modelos a confirmar.</figcaption></figure>
             <div className="scooter-editorial-copy">
-              <p className="font-wide text-[clamp(1.75rem,5.5vw,3rem)] leading-[1.05] font-semibold tracking-[-0.03em] text-scooter">
+              <p className="font-wide text-[clamp(1.5rem,4vw,2.5rem)] leading-[1.05] font-medium tracking-[-0.03em] text-scooter">
                 Chegando em breve
               </p>
               <p className="mt-4 max-w-[44ch] text-[1.0625rem] leading-relaxed text-muted">
