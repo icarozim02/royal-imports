@@ -43,6 +43,20 @@ Uma foto principal por modelo que a Royal vender, a partir de `motochefebrasil.c
 ## Decisão de 24/11/2026
 O Ícaro confirmou que a Royal **ainda não** é revendedora MotoChefe. Por isso nenhuma foto, nome de modelo ou especificação da MotoChefe entra no site. Vale só a estrutura (linhas, card com três números, selos, perguntas), preenchida com o que o Deyvid cadastrar no painel. As fotos só entram se a revenda for fechada.
 
+## Acervo de referência (baixado em 24/11/2026)
+27 fotos principais (uma por modelo) em `para-o-gpt/retorno/referencia-motochefe/` (fora do git; painel `_painel.jpg`, regras no LEIA-ME). Uso interno, não publicar.
+
+O que elas ensinam para as fotos da Royal:
+- **Recorte sem fundo** (PNG/WebP transparente): o site põe a scooter sobre qualquer superfície, sem caixa branca. É o mesmo problema que tivemos com os frascos de perfume.
+- **Ângulo ¾ lateral, frente para a direita**, altura do guidão, scooter inteira com folga. Todas na mesma escala, então a grade fica alinhada.
+- **Luz de estúdio neutra**, sem cenário, sem texto e sem preço na foto.
+- **Foto de cor:** uma por cor disponível, mesmo ângulo.
+- O tipo que combina com a imagem de campanha (scooter vermelha, banco largo, pneus largos) é o estilo "X12 / MC20 Mini" da MotoChefe.
+
+## Para ter fotos reais no site
+1. **Revenda oficial fechada:** usar as fotos da fábrica dos modelos vendidos.
+2. **Sem revenda:** o Deyvid fotografa as scooters que tiver, no padrão acima: fundo liso claro, ¾ lateral, celular na horizontal na altura do guidão. A gente recorta o fundo, sem alterar a scooter.
+
 ## Depende do Deyvid
 - Fechar ou não a revenda oficial MotoChefe (ou de outra marca).
 - Quais modelos ele vende ou vai vender, cores, preços e parcelamento.
