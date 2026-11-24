@@ -14,7 +14,7 @@ Vamos continuar a landing da Royal Imports. Leia primeiro, só isto:
 
 Não refaça a auditoria nem a pesquisa de imagens; está tudo registrado. Comece pelo **bloco A** e só passe ao próximo com ele verde.
 
-### A. Link próprio por perfume (prévia no WhatsApp)
+### A. Link próprio por perfume (prévia no WhatsApp): FEITO em 23/11 (`/p/[id]`)
 Hoje o link de um perfume é `/#produto-<id>`. O servidor não vê o `#`, então a prévia no WhatsApp sempre mostra a home.
 - Criar uma URL que o servidor veja: `/p/[id]`, ou `/?p=<id>` com `generateMetadata`.
 - Gerar a prévia com o frasco e o nome. Reaproveitar `app/opengraph-image.tsx`, sem preço na imagem.

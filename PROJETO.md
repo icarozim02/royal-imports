@@ -40,6 +40,9 @@ Pendente de decisão do Ícaro antes do deploy: direitos das fotos de fontes ext
 
 Lotes 3 e 4 de imagens (Claude, docs/design/2026-11-23-lotes3-4-imagens-oficiais.md): lote 4 trocou 10 fotos da King of Parfums pela oficial (Lattafa USA, Armaf, Afnan). Lote 3: 10 recortes do PDF trocados por fotos oficiais de fabricante (Armaf UK, Lattafa USA, Afnan, Al Wataniah) com caixa na galeria; 40/43 árabes agora em estúdio claro. Marca de Imperiale/Maleka/Untold corrigida para Armaf (seed + BRAND_FIX no extrator). Ameerat, Qaed e Musamam seguem com foto antiga (sem fonte oficial acessível ou frasco divergente). Script: site/tests/prepare-studio-batch3.mjs; fontes em para-o-gpt/retorno/revisao-imagens/lote3.
 
+Bloco A, link próprio por perfume (Claude, 23/11 noite): `/p/<id>` renderiza a home com título, descrição e cartão de prévia do frasco (`app/p/[id]/opengraph-image.tsx`, sem preço; Brand sem grife). No navegador o endereço vira `/#produto-<id>` e a gaveta abre; "Copiar link deste perfume" copia `/p/<id>`. Id oculto, scooter ou desconhecido mostra a home sem 404. O robô do WhatsApp recebe os metadados no `<head>` (lista htmlLimitedBots do Next). Checks: 48 unitários, 46 e2e, 8 reais, lint. Próximo: bloco B (evento de clique no WhatsApp e LCP).
+
 ## Aprendido
 - Duas sessões no mesmo projeto: a segunda só edita arquivos que a primeira não tocou e builda numa cópia (build na pasta sobrescreve o preview da outra). Commitar cedo; o V2 passou o dia inteiro fora do git.
+- Next 16 faz streaming dos metadados para navegador comum; robôs da lista htmlLimitedBots (WhatsApp, facebookexternalhit) recebem no `<head>`. Teste de prévia deve mandar o user-agent do WhatsApp.
 - Limpeza de public/ no deploy tem de ser testada de ponta a ponta: um import de JSON de public/ num teste quebrou a checagem de tipos do build.

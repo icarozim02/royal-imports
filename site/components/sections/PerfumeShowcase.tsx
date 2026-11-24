@@ -22,9 +22,11 @@ type Gender = "feminino" | "masculino" | null;
 const pill =
   "inline-flex min-h-11 items-center px-4 text-[0.9375rem] border transition-colors aria-pressed:bg-ink aria-pressed:text-paper aria-pressed:border-ink";
 
-export function PerfumeShowcase({ products, settings, highlightExclude = [] }: {
+export function PerfumeShowcase({ products, settings, initialProductId, highlightExclude = [] }: {
   products: Product[];
   settings: Settings;
+  /** Veio de /p/<id>: o endereço vira /#produto-<id> e a gaveta abre como num link antigo. */
+  initialProductId?: string;
   /** Hero e destaque "nota por nota" já aparecem na página; o trilho mostra outros. */
   highlightExclude?: string[];
 }) {
@@ -109,10 +111,14 @@ export function PerfumeShowcase({ products, settings, highlightExclude = [] }: {
       const p = products.find(p => encodeURIComponent(p.id) === id && p.status !== "oculto");
       setSelected(p ?? null);
     };
+    if (initialProductId != null && window.location.pathname.startsWith("/p/")) {
+      const known = products.some(p => p.id === initialProductId && p.status !== "oculto");
+      window.history.replaceState(null, "", known ? `/#produto-${encodeURIComponent(initialProductId)}` : "/");
+    }
     fromProductHash();
     window.addEventListener("hashchange", fromProductHash);
     return () => window.removeEventListener("hashchange", fromProductHash);
-  }, [products]);
+  }, [products, initialProductId]);
 
   const shown = list.slice(0, limit);
   const rest = list.length - shown.length;

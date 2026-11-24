@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { CloseIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { OldPrice, PriceTag, ProductPhoto, Strip, productMeta, tiersOf } from "@/components/ui/product-bits";
 import { displayName } from "@/lib/catalog/select";
+import { productSharePath } from "@/lib/catalog/share";
 import type { Product } from "@/lib/catalog/types";
 import { ProductGallery } from "./ProductGallery";
 
@@ -130,7 +131,7 @@ export function ProductSheet({
             ) : null}
             <button type="button" className="mt-5 min-h-11 text-sm underline" onClick={async () => {
               try {
-                await navigator.clipboard.writeText(`${window.location.origin}${window.location.pathname}#produto-${encodeURIComponent(view.id)}`);
+                await navigator.clipboard.writeText(`${window.location.origin}${productSharePath(view.id)}`);
                 setCopyState("Link copiado.");
               } catch { setCopyState("Copie o endereço desta página para compartilhar."); }
             }}>Copiar link deste perfume</button>
