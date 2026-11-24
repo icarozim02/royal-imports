@@ -57,6 +57,8 @@ O que elas ensinam para as fotos da Royal:
 1. **Revenda oficial fechada:** usar as fotos da fábrica dos modelos vendidos.
 2. **Sem revenda:** o Deyvid fotografa as scooters que tiver, no padrão acima: fundo liso claro, ¾ lateral, celular na horizontal na altura do guidão. A gente recorta o fundo, sem alterar a scooter.
 
+**Decidido em 24/11/2026: caminho 2.** O Deyvid fotografa. Guia e mensagem pronta em `docs/guias/FOTOS-SCOOTERS-DEYVID.md`; recorte com `site/scripts/recorte-fundo.cjs`.
+
 ## Depende do Deyvid
 - Fechar ou não a revenda oficial MotoChefe (ou de outra marca).
 - Quais modelos ele vende ou vai vender, cores, preços e parcelamento.
