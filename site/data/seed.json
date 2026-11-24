@@ -67,7 +67,7 @@
         "Sândalo"
       ],
       "specs": null,
-      "image_path": "/brand/products/yara-moi-studio-v1.webp",
+      "image_path": "/brand/products/yara-moi-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 20
@@ -218,7 +218,7 @@
         "Âmbar"
       ],
       "specs": null,
-      "image_path": "/brand/king-yum-yum.webp",
+      "image_path": "/brand/products/yum-yum-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 60
@@ -255,7 +255,7 @@
         "Almíscar"
       ],
       "specs": null,
-      "image_path": "/brand/products/eclaire-studio-v1.webp",
+      "image_path": "/brand/products/eclaire-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 70
@@ -845,7 +845,7 @@
         "Iris"
       ],
       "specs": null,
-      "image_path": "/brand/king-asad.webp",
+      "image_path": "/brand/products/asad-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 230
@@ -921,7 +921,7 @@
         "Patchouli"
       ],
       "specs": null,
-      "image_path": "/brand/king-asad-elixir.webp",
+      "image_path": "/brand/products/asad-elixir-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 250
@@ -997,7 +997,7 @@
         "Sândalo"
       ],
       "specs": null,
-      "image_path": "/brand/king-fakhar-platin.webp",
+      "image_path": "/brand/products/fakhar-platin-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 270
@@ -1374,7 +1374,7 @@
         "Musgo de Carvalho"
       ],
       "specs": null,
-      "image_path": "/brand/king-maahir-legacy.webp",
+      "image_path": "/brand/products/maahir-legacy-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 370
@@ -1412,7 +1412,7 @@
         "Almíscar"
       ],
       "specs": null,
-      "image_path": "/brand/king-historic-olmeda.webp",
+      "image_path": "/brand/products/historic-olmeda-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 380
@@ -1450,7 +1450,7 @@
         "Madeira Guaiac"
       ],
       "specs": null,
-      "image_path": "/brand/king-art-of-nature-ii.webp",
+      "image_path": "/brand/products/art-of-nature-ii-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 390
@@ -1524,7 +1524,7 @@
         "Madeira de Âmbar"
       ],
       "specs": null,
-      "image_path": "/brand/products/khamrah-studio-v1.webp",
+      "image_path": "/brand/products/khamrah-official-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 410

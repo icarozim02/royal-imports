@@ -384,7 +384,7 @@
     "height": 1600,
     "framing": "bottle",
     "surface": "#f6f6f6",
-    "scale": 1
+    "scale": 1.15
   },
   "/brand/products/raneen-package-v1.webp": {
     "width": 1600,
@@ -412,6 +412,139 @@
     "height": 650,
     "framing": "bottle",
     "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/yara-moi-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/yara-moi-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/eclaire-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/eclaire-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/khamrah-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/khamrah-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/asad-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/asad-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/asad-elixir-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/asad-elixir-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/fakhar-platin-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/fakhar-platin-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/maahir-legacy-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/maahir-legacy-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/art-of-nature-ii-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#f6f6f6",
+    "scale": 1.15
+  },
+  "/brand/products/art-of-nature-ii-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#f6f6f6",
+    "scale": 1
+  },
+  "/brand/products/yum-yum-official-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "bottle",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/yum-yum-package-v1.webp": {
+    "width": 1500,
+    "height": 1500,
+    "framing": "package",
+    "surface": "#ffffff",
+    "scale": 1
+  },
+  "/brand/products/historic-olmeda-official-v1.webp": {
+    "width": 1080,
+    "height": 1080,
+    "framing": "bottle",
+    "surface": "#efefef",
     "scale": 1
   }
 }

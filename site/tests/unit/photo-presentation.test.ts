@@ -11,7 +11,31 @@ const manifest: { file: string; sha256?: string; source_file?: string; width?: n
 );
 import { canEnlargePhoto } from "../../lib/images/presentation";
 
-const batch = ["yara", "yara-moi", "asad-bourbon", "khamrah", "eclaire", "hawas-kobra"];
+// yara-moi, khamrah e eclaire saíram daqui no lote 4 (foto oficial do fabricante).
+const batch = ["yara", "asad-bourbon", "hawas-kobra"];
+const officialBatches = [
+  "club-de-nuit-woman", "club-de-nuit-imperiale", "club-de-nuit-maleka", "club-de-nuit-intense-man",
+  "club-de-nuit-urban-elixir", "club-de-nuit-untold", "infinity-gold", "raneen", "turathi-blue", "durrat-al-aroos",
+  "yara-moi", "eclaire", "khamrah", "asad", "asad-elixir", "fakhar-platin", "maahir-legacy", "art-of-nature-ii",
+  "yum-yum", "historic-olmeda",
+];
+const MANUFACTURERS = ["armaf.uk", "www.lattafa-usa.com", "br.afnan.com", "afnan.com", "alwataniah.com"];
+
+it("lotes 3 e 4 usam a foto oficial do fabricante, registrada e íntegra", async () => {
+  for (const id of officialBatches) {
+    const product = seed.products.find(p => p.id === id)!;
+    expect(product.image_path, id).toBe(`/brand/products/${id}-official-v1.webp`);
+    const record = manifest.find(m => m.file === product.image_path!.slice(7)) as
+      ({ sha256?: string; source?: string; width?: number; height?: number } | undefined);
+    expect(record, id).toBeDefined();
+    expect(MANUFACTURERS, id).toContain(new URL(record!.source!).host);
+    const buffer = readFileSync(join(process.cwd(), "public", product.image_path!));
+    expect(createHash("sha256").update(buffer).digest("hex"), id).toBe(record!.sha256);
+    const meta = await sharp(buffer).metadata();
+    expect([meta.width, meta.height], id).toEqual([record!.width, record!.height]);
+    expect(Math.max(meta.width!, meta.height!), id).toBeLessThanOrEqual(1600);
+  }
+});
 const secondBatch = ["fakhar-rose", "victoria", "angham", "tharwah-gold", "fakhar-black", "his-confession", "the-kingdom", "attar-we-sal", "vulcan-feu", "tiara", "bad-femme"];
 
 it("first studio batch preserves source bytes and native dimensions", async () => {

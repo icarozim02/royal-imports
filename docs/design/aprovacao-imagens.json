@@ -506,5 +506,171 @@
         "commercial_permission": "pendente; somente preview"
       }
     ]
+  },
+  "fourth_batch": {
+    "scope": "Revisão técnica local, não autorização comercial",
+    "items": [
+      {
+        "id": "yara-moi",
+        "source": "https://www.lattafa-usa.com/products/yara-moi",
+        "source_title": "Yara Moi",
+        "variants": [
+          "20ML PURE CONCENTRATED PERFUME OIL",
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/yara-moi-official-v1.webp",
+          "/brand/products/yara-moi-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "eclaire",
+        "source": "https://www.lattafa-usa.com/products/eclaire",
+        "source_title": "Eclaire",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/eclaire-official-v1.webp",
+          "/brand/products/eclaire-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "khamrah",
+        "source": "https://www.lattafa-usa.com/products/khamrah",
+        "source_title": "Khamrah",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/khamrah-official-v1.webp",
+          "/brand/products/khamrah-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "asad",
+        "source": "https://www.lattafa-usa.com/products/asad",
+        "source_title": "Asad",
+        "variants": [
+          "12ML TRAVEL",
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/asad-official-v1.webp",
+          "/brand/products/asad-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "asad-elixir",
+        "source": "https://www.lattafa-usa.com/products/asad-elixir",
+        "source_title": "Asad Elixir",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/asad-elixir-official-v1.webp",
+          "/brand/products/asad-elixir-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "fakhar-platin",
+        "source": "https://www.lattafa-usa.com/products/fakhar-platin",
+        "source_title": "Fakhar Platin",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/fakhar-platin-official-v1.webp",
+          "/brand/products/fakhar-platin-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "maahir-legacy",
+        "source": "https://www.lattafa-usa.com/products/maahir-legacy",
+        "source_title": "Maahir Legacy",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/maahir-legacy-official-v1.webp",
+          "/brand/products/maahir-legacy-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "art-of-nature-ii",
+        "source": "https://www.lattafa-usa.com/products/art-of-nature-ii",
+        "source_title": "Art Of Nature II",
+        "variants": [
+          "100ML"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/art-of-nature-ii-official-v1.webp",
+          "/brand/products/art-of-nature-ii-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "yum-yum",
+        "source": "https://armaf.uk/products/yum-yum-eau-de-parfum-100ml",
+        "source_title": "Yum Yum Eau De Parfum 100ml",
+        "variants": [
+          "Default Title"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/yum-yum-official-v1.webp",
+          "/brand/products/yum-yum-package-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      },
+      {
+        "id": "historic-olmeda",
+        "source": "https://afnan.com/products/historic-olmeda",
+        "source_title": "HISTORIC OLMEDA",
+        "variants": [
+          "Eau De Perfum / 100 ML / Unisex"
+        ],
+        "match": "Mesmo frasco da foto anterior (The King of Parfums), conferido lado a lado; fonte trocada pela oficial",
+        "files": [
+          "/brand/products/historic-olmeda-official-v1.webp"
+        ],
+        "reviewer": "Claude",
+        "reviewed_at": "2026-11-23",
+        "commercial_permission": "pendente; somente preview"
+      }
+    ]
   }
 }

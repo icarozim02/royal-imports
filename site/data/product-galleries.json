@@ -100,5 +100,59 @@
       "src": "/brand/products/turathi-blue-package-v1.webp",
       "label": "Frasco e embalagem"
     }
+  ],
+  "yara-moi": [
+    {
+      "src": "/brand/products/yara-moi-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "eclaire": [
+    {
+      "src": "/brand/products/eclaire-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "khamrah": [
+    {
+      "src": "/brand/products/khamrah-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "asad": [
+    {
+      "src": "/brand/products/asad-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "asad-elixir": [
+    {
+      "src": "/brand/products/asad-elixir-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "fakhar-platin": [
+    {
+      "src": "/brand/products/fakhar-platin-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "maahir-legacy": [
+    {
+      "src": "/brand/products/maahir-legacy-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "art-of-nature-ii": [
+    {
+      "src": "/brand/products/art-of-nature-ii-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
+  ],
+  "yum-yum": [
+    {
+      "src": "/brand/products/yum-yum-package-v1.webp",
+      "label": "Frasco e embalagem"
+    }
   ]
 }
