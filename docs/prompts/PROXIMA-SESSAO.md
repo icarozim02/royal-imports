@@ -26,7 +26,7 @@ Hoje o link de um perfume é `/#produto-<id>`. O servidor não vê o `#`, então
 - **Clique no WhatsApp:** evento com produto e seção. Usar só o que funcionar sem cookie de terceiros; a CSP precisa liberar o destino.
 - **LCP:** está em 2,6 s no laboratório e a meta é ≤ 2,5 s. O elemento de LCP é o frasco do hero, com 165×252 px no celular. Medir de novo e otimizar a cadeia crítica, sem tirar o preço da primeira pintura.
 
-### C. Painel do Deyvid (Tasks 7–10), **só com OK explícito do Ícaro**
+### C. Painel do Deyvid (Tasks 7–10): FEITO em 23/11 (Supabase criado com OK; falta conta do Deyvid, ver supabase/README.md)
 - **Projeto Supabase:** criar só com o OK. A migração local já existe (`supabase/migrations/202611230001_catalog.sql`: RLS, MFA aal2, auditoria).
 - **Junto com o painel:**
   - cache do catálogo com revalidação ao salvar (`revalidateTag`/`revalidatePath`);
@@ -38,6 +38,9 @@ Hoje o link de um perfume é `/#produto-<id>`. O servidor não vê o `#`, então
 - Na Vercel, o `npm run build` roda `scripts/prune-public.mjs`, que tira de `public/` o que o catálogo não usa. Conferir no log: "N arquivo(s) fora do ar".
 - `SITE_URL` + `SITE_INDEXABLE=true` só no domínio final.
 - Medir o Lighthouse na Vercel.
+
+### Catálogo completo: FEITO em 24/11
+122 produtos, todos com foto. Ler `docs/design/2026-11-24-catalogo-completo.md` (lista do que o Deyvid confirma: preços divergentes, Nina Ricci, notas faltando).
 
 ## Decisões pendentes (perguntar ao Ícaro, não decidir sozinho)
 1. **Direitos das fotos.**
