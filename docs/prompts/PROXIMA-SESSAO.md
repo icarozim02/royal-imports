@@ -1,73 +1,64 @@
 # Próxima sessão: Royal Imports
 
 > Abrir uma sessão nova do Claude Code com a pasta `C:\Users\Icaro\Desktop\Projetos DEV\Landinpage Royal` e colar a seção "Prompt" abaixo.
-> Preparado em 23/11/2026, depois da auditoria e dos lotes 3 e 4 de imagens. Último commit: `fa48395` (branch `feat/landing`, sem remoto).
+> Preparado em 24/11/2026, depois da junção do trabalho do Codex com o polimento da vitrine. Último commit: `df35218` (branch `feat/landing`, sem remoto).
 
 ---
 
 ## Prompt
 
 Vamos continuar a landing da Royal Imports. Leia primeiro, só isto:
-1. `PROJETO.md` (estado e aprendizados).
-2. `docs/auditoria/2026-11-23-auditoria-completa.md`: achados, o que já foi corrigido e o que está aberto.
-3. `docs/design/confirmacoes-deyvid-catalogo.md`: o que só o Deyvid responde.
+1. `PROJETO.md` (estado e aprendizados; a seção "24/11 — categorias e novo retorno de direção" é a mais recente).
+2. `docs/prompts/ROYAL-CAMPANHA-V3.md`: a direção nova pedida pelo Ícaro (verde, campanha perfume + scooter, página `/scooters`).
+3. `docs/superpowers/plans/2026-11-24-royal-marca-campanha.md`: o plano dessa direção.
 
-Não refaça a auditoria nem a pesquisa de imagens; está tudo registrado. Comece pelo **bloco A** e só passe ao próximo com ele verde.
+Não refaça auditoria, pesquisa de imagens nem o catálogo; está tudo registrado.
 
-### A. Link próprio por perfume (prévia no WhatsApp): FEITO em 23/11 (`/p/[id]`)
-Hoje o link de um perfume é `/#produto-<id>`. O servidor não vê o `#`, então a prévia no WhatsApp sempre mostra a home.
-- Criar uma URL que o servidor veja: `/p/[id]`, ou `/?p=<id>` com `generateMetadata`.
-- Gerar a prévia com o frasco e o nome. Reaproveitar `app/opengraph-image.tsx`, sem preço na imagem.
-- A gaveta continua igual e o botão "Copiar link deste perfume" passa a copiar a URL nova.
-- Voltar/Avançar seguem funcionando: o teste `tests/e2e/discovery.spec.ts` cobre isso.
-- Testes: e2e de `og:image` por produto, e link antigo `#produto-x` continua abrindo a gaveta.
+### 1. Primeiro: ver o que o Codex deixou
+Em 24/11 o Codex começou a campanha V3 com tudo **fora do git**: `hero-slides.ts`, `app/scooters/`, `scooters.spec.ts`, mudanças em `globals.css`, Hero, HeroShowcase, Header, Footer, HomePage, testes etc.
+- Rodar `git status`. Se o Codex ainda estiver mexendo (pergunte ao Ícaro), não tocar nesses arquivos.
+- Se ele terminou: em `site/`, rodar `npm test`, `npm run lint`, `npx tsc --noEmit`, `npm run build`, `npm run test:e2e` e `npm run test:e2e:seed`. Corrigir o que quebrar, olhar a página no celular (375) e no desktop (1440) e commitar em blocos.
+- Conferir o diagnóstico dele de que "o topo só mostra a Yara". Com o catálogo real (seed) há 8 destaques e 8 pontos girando; o fixture do e2e tem só 1 destaque. Não mexer na seleção do topo por causa disso sem provar no seed.
 
-### B. Medição e SEO (Task 11 do plano): FEITO em 23/11 (evento whatsapp_click; LCP mediano 2,42 s)
-- **Clique no WhatsApp:** evento com produto e seção. Usar só o que funcionar sem cookie de terceiros; a CSP precisa liberar o destino.
-- **LCP:** está em 2,6 s no laboratório e a meta é ≤ 2,5 s. O elemento de LCP é o frasco do hero, com 165×252 px no celular. Medir de novo e otimizar a cadeia crítica, sem tirar o preço da primeira pintura.
+### 2. Depois: revisar a V3 com `/impeccable critique`
+Comparar o resultado com o pedido do Ícaro (hero com marca, perfume e scooter; menos branco; texto maior; movimento perceptível) e apontar o que ficou genérico antes de dar por pronto.
 
-### C. Painel do Deyvid (Tasks 7–10): FEITO em 23/11 (Supabase criado com OK; falta conta do Deyvid, ver supabase/README.md)
-- **Projeto Supabase:** criar só com o OK. A migração local já existe (`supabase/migrations/202611230001_catalog.sql`: RLS, MFA aal2, auditoria).
-- **Junto com o painel:**
-  - cache do catálogo com revalidação ao salvar (`revalidateTag`/`revalidatePath`);
-  - `images.remotePatterns` e `img-src` na CSP para o Storage;
-  - o Zod aceita `installments: 0`, mas o banco exige de 1 a 24.
-- **Onboarding do Deyvid:** ele vai precisar de um aplicativo autenticador por causa do MFA.
-
-### D. Publicação (Task 12), **só com OK explícito**
+### 3. Publicação (Task 12), **só com OK explícito**
 - Na Vercel, o `npm run build` roda `scripts/prune-public.mjs`, que tira de `public/` o que o catálogo não usa. Conferir no log: "N arquivo(s) fora do ar".
 - `SITE_URL` + `SITE_INDEXABLE=true` só no domínio final.
-- Medir o Lighthouse na Vercel.
+- Medir o Lighthouse na Vercel. O LCP não foi medido de novo depois das mudanças de 24/11.
 
-### Catálogo completo: FEITO em 24/11
-122 produtos, todos com foto. Ler `docs/design/2026-11-24-catalogo-completo.md` (lista do que o Deyvid confirma: preços divergentes, Nina Ricci, notas faltando).
+### Já feito (não refazer)
+- **A.** Link próprio por perfume `/p/[id]`, com prévia no WhatsApp.
+- **B.** Evento `whatsapp_click`, LCP mediano de 2,42 s (medição antiga).
+- **C.** Painel Supabase criado com OK. Falta a conta do Deyvid: ver `supabase/README.md`.
+- **Catálogo:** 122 produtos, todos com foto (`docs/design/2026-11-24-catalogo-completo.md`).
+- **Fotos fracas:** 19 trocadas por estúdio da distribuidora Brand Collection.
+- **Categorias:** abas dentro do catálogo (`CollectionSelector`), Tailwind via PostCSS, sem WhatsApp flutuante.
 
 ## Decisões pendentes (perguntar ao Ícaro, não decidir sozinho)
-1. **Direitos das fotos.**
-   - 27 fotos vêm de fabricantes (Lattafa USA, Armaf UK, Afnan, Al Wataniah); é a prática comum de revenda, mas não há autorização formal.
-   - 13 vêm de lojas (The King of Parfums; a do Bad Femme vem da Oscar). Ver `docs/design/2026-11-23-lotes3-4-imagens-oficiais.md`.
-2. **OK para criar o projeto Supabase** e para publicar.
-3. **Domínio.**
+1. **Direitos das fotos** de fabricantes e lojas (ver `docs/design/2026-11-23-lotes3-4-imagens-oficiais.md`).
+2. **OK para publicar** e **domínio**.
+3. **Scooter da campanha:** a imagem atual é conceito gerado por IA e precisa aparecer como ilustração, nunca como modelo à venda.
 
 ## Pendências do Deyvid
-- **Foto física das 12 unidades de 25 ml** (9 Brand e 3 Arabic). Hoje elas aparecem como cartão por código, e "Explore as coleções" mostra "Fotos em preparação" duas vezes.
-- **Ameerat Al Arab, Qaed Al Fursan e Musamam White Intense:** foto própria, ou confirmar a versão. O Musamam oficial tem outro adorno.
-- **Volumes:** o cadastro diz 100 ml, mas os fabricantes vendem 105, 90, 85 ou 80 ml em vários itens (lista em `confirmacoes-deyvid-catalogo.md`). Não alterar sem ele.
-- **Dados da loja e da marca:** endereço e horário, arquivo do brasão original, modelos e preços das scooters, políticas e dados jurídicos.
+- Foto física das 12 unidades de 25 ml.
+- Ameerat Al Arab, Qaed Al Fursan e Musamam White Intense: foto própria ou confirmar a versão.
+- Volumes divergentes (lista em `docs/design/confirmacoes-deyvid-catalogo.md`). Não alterar sem ele.
+- Endereço e horário, arquivo do brasão original, modelos e preços das scooters, políticas e dados jurídicos.
 
 ## Regras que não mudam
-- Paleta clara (off-white, grafite), dourado pontual, vermelho só em scooter.
+- **Cores (atualizado em 24/11 pelo Ícaro):** verde de marca e dourado pontual, com áreas claras para leitura e foto. Vermelho só em scooter/mobilidade.
 - Brand Collection sem nome de grife (há teste).
 - O WhatsApp é o único CTA de compra.
 - Não inventar preço, especificação, depoimento ou volume.
-- **Imagens:** só fonte oficial do fabricante, comparada frasco a frasco. Sem retoque, sem IA no frasco, sem texto ou preço dentro da imagem.
-- **Pipeline de imagem:** `site/tests/prepare-studio-batch*.mjs`, com registro em `public/brand/manifest.json`, `catalog-curation.json` e `data/photo-presentation.json`. Fontes baixadas ficam em `para-o-gpt/retorno/revisao-imagens/` (fora do git).
+- **Imagens:** só fonte oficial, comparada frasco a frasco. Sem retoque, sem IA no frasco, sem texto ou preço dentro da imagem.
 - **Supabase, deploy e domínio:** só com OK explícito do Ícaro.
 
-## Como trabalhar (lições desta sessão)
-- **Validar:** em `site/`, rodar `npm test`, `npm run lint`, `npm run test:e2e` e `npm run test:e2e:seed` (npm com `dangerouslyDisableSandbox`). Para simular a publicação: `PRUNE_PUBLIC=1 npm run test:e2e:seed`, que roda numa **cópia** porque apaga arquivos de `public/`.
-- **Sessão paralela** (Codex): tocar só em arquivos que ela não está editando e fazer o build numa cópia; o build na pasta sobrescreve o preview da outra.
-- **Commit:** fazer cedo e em blocos. O V2 passou o dia inteiro fora do git.
-- **Teste de JSON de `public/`:** ler o arquivo com `readFileSync`, nunca com `import`, senão o build da Vercel quebra depois da limpeza de `public/`.
+## Como trabalhar
+- **Validar:** comandos acima, em `site/`, npm com `dangerouslyDisableSandbox`. `PRUNE_PUBLIC=1 npm run test:e2e:seed` só numa **cópia** (apaga arquivos de `public/`).
+- **`npx tsc`** depois de apagar `.next` acusa `PageProps`/`LayoutProps`: rodar `npm run build` antes.
+- **Sessão paralela (Codex):** tocar só em arquivos que ele não está editando; build e testes numa cópia (`%TEMP%/royal-copia`) ou worktree. Arquivo editado pelos dois: commitar só o próprio trecho com `git hash-object -w` + `git update-index --cacheinfo`.
+- **Commit:** cedo e em blocos.
 - **Preview:** `royal-site` na porta 3100 (`npm run dev`).
-- **Subagentes:** cada um custa uns 90 mil tokens só para abrir. Executar direto e usar no máximo uma revisão independente no fim.
+- **Subagentes:** cada um custa uns 90 mil tokens só para abrir. Executar direto e fazer no máximo uma revisão independente no fim.
