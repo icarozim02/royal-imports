@@ -562,3 +562,19 @@ html.lenis body {
  .motion-ok .hero-bottle { animation: campaign-arrive 650ms var(--ease-out) backwards; }
  @keyframes campaign-arrive { from { translate: 48px 0; } }
 }
+
+/* Rotação do topo (HeroShowcase): o invólucro não cria caixa, as peças continuam
+   posicionadas no palco. Só anima a partir da primeira troca (o primeiro frasco é o LCP). */
+.hero-slide { display: contents; }
+.hero-preload { position: absolute; width: 120px; height: 150px; left: -9999px; top: 0; pointer-events: none; }
+.hero-pause[aria-pressed=true] { color: var(--color-ink); font-weight: 600; }
+.hero-rotation { flex-basis: 100%; display: flex; align-items: center; gap: 2px; }
+.hero-dot { width: 24px; height: 24px; display: grid; place-items: center; }
+.hero-dot::before { content: ""; width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--color-muted); transition: background-color 200ms ease, transform 200ms var(--ease-out); }
+.hero-dot[aria-current]::before { background: var(--color-gold); border-color: var(--color-gold); transform: scale(1.25); }
+.hero-pause { min-height: 24px; margin-left: 8px; font-size: 12px; color: var(--color-muted); text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-stage[data-swapped] .hero-slide > *, .hero-stage[data-swapped] ~ .hero-decision .hero-price { animation: hero-swap 480ms var(--ease-out) both; }
+  @keyframes hero-swap { from { opacity: 0; } }
+}
+@media (min-width: 1024px) { .hero-rotation { flex-basis: auto; } }

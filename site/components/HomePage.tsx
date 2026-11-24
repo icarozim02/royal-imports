@@ -26,18 +26,18 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
   const scooters = visible.filter((p) => p.line === "scooter" && p.status === "ativo");
   const mode = heroMode(visible);
 
-  const heroPerfume: Product | null =
-    perfumes.find((p) => p.featured && p.status === "ativo") ??
-    perfumes.find((p) => p.status === "ativo" && p.image_path) ??
-    null;
-  const heroProduct = mode === "scooter" ? scooters[0] : heroPerfume;
+  // Topo: gira os Destaques do painel (até 8, na ordem do ranking). Sem destaque marcado,
+  // o primeiro perfume à venda com foto; com scooter à venda, as scooters.
+  const marked = perfumes.filter((p) => p.featured && p.status === "ativo" && p.image_path).slice(0, 8);
+  const heroPerfumes = marked.length ? marked : perfumes.filter((p) => p.status === "ativo" && p.image_path).slice(0, 1);
+  const heroProducts = mode === "scooter" ? scooters.slice(0, 8) : heroPerfumes;
+  const heroIds = new Set(heroProducts.map((p) => p.id));
 
   // O destaque "nota por nota" nunca repete o produto do hero: outro destaque marcado,
   // senão o primeiro árabe 100 ml com foto e as três camadas de notas; senão some.
   const fullNotes = (p: Product) => p.notes_top.length > 0 && p.notes_heart.length > 0 && p.notes_base.length > 0;
-  const notHero = (p: Product) => p.status === "ativo" && p.id !== heroProduct?.id;
+  const notHero = (p: Product) => p.status === "ativo" && !heroIds.has(p.id);
   const featured: Product | null =
-    perfumes.find((p) => p.featured && notHero(p) && fullNotes(p)) ??
     perfumes.find((p) => p.line === "arabe_100" && notHero(p) && p.image_path && fullNotes(p)) ??
     null;
   const general = whatsappHref(null, settings);
@@ -55,19 +55,18 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
       <main id="conteudo" className="flex-1">
         <Hero
           mode={mode}
-          product={heroProduct ?? null}
           title={
             settings.hero_title ??
             (mode === "scooter"
               ? "Scooter elétrica com banco, aqui em Planaltina."
-              : "Perfume árabe original. O melhor preço da região.")
+              : "Perfumes árabes em Planaltina.")
           }
           text={
             settings.hero_text ??
             "Loja física em Planaltina-DF e envio rastreado para outras cidades. Escolheu? É só chamar no WhatsApp."
           }
-          installments={heroProduct ? installmentsFor(heroProduct, settings) : null}
-          whatsapp={heroProduct ? whatsappHref(heroProduct, settings) : general}
+          slides={heroProducts.map((p) => ({ product: p, installments: installmentsFor(p, settings), whatsapp: whatsappHref(p, settings) }))}
+          whatsapp={general}
         />
         <Collections products={perfumes} scooters={scooters} />
         <BrandMarquee />
@@ -75,7 +74,7 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
           products={perfumes}
           settings={settings}
           initialProductId={initialProductId}
-          highlightExclude={[heroProduct?.id, featured?.id].filter((id): id is string => id != null)}
+          highlightExclude={[...heroIds, featured?.id].filter((id): id is string => id != null)}
         />
         {featured ? (
           <FeaturedPerfume

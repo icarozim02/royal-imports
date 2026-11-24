@@ -146,6 +146,11 @@ for code, line, gender, price, status, ml, prova in itens:
         })
         paths.append((web, label))
         fotos += 1
+    # Vitrine premium (24/11): com foto do frasco sozinho, ele vira a foto principal (frasco
+    # maior e legível no cartão); frasco + caixa passa para a galeria.
+    if len(paths) == 2:
+        paths = [(paths[1][0], None), (paths[0][0], "Frasco e caixa")]
+        for m in manifest[-2:]: m["component"] = "ProductPhoto" if m["file"] == paths[0][0][7:] else "ProductGallery"
     if len(paths) > 1: gal[pid] = [{"src": src, "label": label} for src, label in paths[1:]]
     else: gal.pop(pid, None)
     curation[pid] = paths[0][0]

@@ -67,7 +67,7 @@ it("25 ml items use registered store photos, never the old catalog artwork", () 
   const small = seed.products.filter(p => p.line === "brand_25" || p.line === "arabic_25");
   expect(small.length).toBeGreaterThanOrEqual(79);
   for (const p of small) {
-    expect(p.image_path, p.id).toMatch(/^\/brand\/products\/(brand|arabic)-[a-z0-9-]+-v1\.webp$/);
+    expect(p.image_path, p.id).toMatch(/^\/brand\/products\/(brand|arabic)-[a-z0-9-]+-v1(-frasco)?\.webp$/);
     const record = manifest.find(m => m.file === p.image_path!.slice(7));
     expect(record, p.id).toMatchObject({ product_reference: p.id, sha256: expect.any(String), identification: expect.any(String) });
   }

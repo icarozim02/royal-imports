@@ -132,7 +132,7 @@
       "specs": null,
       "image_path": "/catalog/asad.webp",
       "status": "ativo",
-      "featured": false,
+      "featured": true,
       "sort": 40,
       "id": "e2e-arabe-0",
       "line": "arabe_100",
