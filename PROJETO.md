@@ -50,7 +50,10 @@ Vitrine viva (Claude, 24/11): `tools/vitrine_ranking.py` define o ranking (crit�
 
 Fotos de estúdio (Claude, 24/11): 19 fotos fracas trocadas por estúdio da distribuidora oficial (brandcollectionatacado.com.br) e da loja Brand Collection (Ameerat, Durrat), conferidas com o catálogo Royal (`tools/apply_store_photos.py`; ordem dos scripts no docstring). Ainda fracas, no fim da fila: Brand 356, 340, 267, 070 100 ml, 014; Arabic A038; árabes Qaed Al Fursan e Musamam (só existem variantes diferentes nas lojas).
 
+Polimento (Claude, 24/11, branch `polimento-24-11`, fora da main porque o Codex editava os mesmos arquivos): topo sem a faixa greige que cortava as notas no celular; nome do perfume grande (até 3,5rem) com o frasco à direita; fundo do palco acompanha a cor da foto (estúdio branco não vira quadrado branco); fita de notas do card numa linha só (cards alinhados); botão flutuante do WhatsApp removido (cobria o "Quero este" no celular; o do cabeçalho fica sempre visível). Testes do título alinhados a "Perfumes árabes em Planaltina." (falhavam no HEAD). Checks: 58 unitários, 53 e2e, 8 reais, lint, tsc, build. Trabalho do Codex (categorias, PostCSS, fonte) não entrou.
+
 ## Aprendido
+- Dev server com `@tailwindcss/turbopack` serve CSS velho depois de editar globals.css: apagar `.next` e reiniciar para conferir mudança visual (o Codex está trocando para `@tailwindcss/postcss`).
 - Duas sessões no mesmo projeto: a segunda só edita arquivos que a primeira não tocou e builda numa cópia (build na pasta sobrescreve o preview da outra). Commitar cedo; o V2 passou o dia inteiro fora do git.
 - Next 16 faz streaming dos metadados para navegador comum; robôs da lista htmlLimitedBots (WhatsApp, facebookexternalhit) recebem no `<head>`. Teste de prévia deve mandar o user-agent do WhatsApp.
 - Lighthouse local: descartar a 1ª rodada (otimizador de imagem frio) e usar a mediana das seguintes; script em scratchpad não persiste, comando: `npx --no-install lighthouse http://localhost:3200/ --only-categories=performance --chrome-flags="--headless=new"` sobre `next start` com seed real.

@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore, type CSSProperties } from "react";
+import { photoPresentation } from "@/lib/images/presentation";
 import { ArrowDownIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { OldPrice, PriceTag, ProductPhoto, productMeta, tiersOf } from "@/components/ui/product-bits";
 import { displayName } from "@/lib/catalog/select";
@@ -41,6 +42,7 @@ export function HeroShowcase({ mode, slides, general }: { mode: "perfume" | "sco
   const slide = slides[index];
   const product = slide?.product ?? null;
   const next = count > 1 ? slides[(index + 1) % count].product : null;
+  const surface = product?.image_path ? photoPresentation(product.image_path)?.surface : undefined;
   const specs = product?.specs;
   const strips = !product ? [] : mode === "perfume"
     ? tiersOf(product).map((t) => ({ label: t.label, text: t.notes.join(" · ") }))
@@ -54,7 +56,8 @@ export function HeroShowcase({ mode, slides, general }: { mode: "perfume" | "sco
   return (
     <>
       {product ? (
-        <figure className="hero-stage" data-hero-stage data-swapped={swapped || undefined} {...hold}>
+        // O palco assume a cor do fundo da foto: foto de estúdio branca não vira um quadrado branco no cinza.
+        <figure className="hero-stage" data-hero-stage data-swapped={swapped || undefined} style={surface ? { "--hero-surface": surface } as CSSProperties : undefined} {...hold}>
           <div key={product.id} className="hero-slide">
             <div className="hero-bottle"><ProductPhoto p={product} preload={index === 0} eager={index !== 0} sizes={SIZES} /></div>
             <figcaption className="hero-product-label"><span className="font-typed">{productMeta(product)}</span><span className="font-wide">{displayName(product)}</span></figcaption>

@@ -21,7 +21,7 @@ test.describe("home", () => {
   test("hero mostra o perfume em destaque e Scooters mostra Chegando em breve", async ({ page }) => {
     await page.goto("/");
     const hero = page.locator("#topo");
-    await expect(hero.getByRole("heading", { level: 1 })).toHaveText("Perfume árabe original. O melhor preço da região.");
+    await expect(hero.getByRole("heading", { level: 1 })).toHaveText("Perfumes árabes em Planaltina.");
     await expect(hero.locator("[data-hero-stage]")).toContainText("Destaque Teste");
     await expect(hero.getByRole("img", { name: "Destaque Teste, Perfumes Árabes", exact: true })).toBeVisible();
     await expect(hero.locator("[data-hero-strip]")).toHaveCount(3);
@@ -132,23 +132,13 @@ test.describe("home", () => {
     }
     expect(text).not.toMatch(forbiddenRegex());
   });
-  test("em 390px o WhatsApp fixo nunca cobre os CTAs do hero e aparece ao rolar", async ({ page }) => {
+  test("em 390px o WhatsApp do cabeçalho acompanha a rolagem e nada flutua sobre os cards", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/");
-    const fab = page.locator("[data-whatsapp-fab]");
-    const intersects = (a: { x: number; y: number; width: number; height: number }, b: typeof a) =>
-      a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
-    for (const y of [0, 200, 400]) {
-      await page.evaluate((top) => window.scrollTo(0, top), y);
-      await page.waitForTimeout(250);
-      if (!(await fab.isVisible())) continue;
-      const f = (await fab.boundingBox())!;
-      for (const cta of await page.locator("[data-hero-ctas] a").all()) {
-        expect(intersects(f, (await cta.boundingBox())!)).toBe(false);
-      }
-    }
+    const header = page.locator("header [data-wa-section=cabecalho]");
     await page.locator("#perfumes").scrollIntoViewIfNeeded();
-    await expect(fab).toBeVisible();
+    await expect(header).toBeInViewport();
+    await expect(page.locator("[data-whatsapp-fab]")).toHaveCount(0);
   });
 
   test("destaque nota por nota não repete o produto do hero", async ({ page }) => {

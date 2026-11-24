@@ -8,7 +8,6 @@ import { Hero } from "@/components/sections/Hero";
 import { PerfumeShowcase } from "@/components/sections/PerfumeShowcase";
 import { Scooters } from "@/components/sections/Scooters";
 import { Store } from "@/components/sections/Store";
-import { WhatsAppFab } from "@/components/sections/WhatsAppFab";
 import { WhyRoyal } from "@/components/sections/WhyRoyal";
 import { LocalBusinessJsonLd } from "@/components/LocalBusinessJsonLd";
 import { getCatalog } from "@/lib/catalog/source";
@@ -89,7 +88,6 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
         <Faq faq={settings.faq} />
       </main>
       <Footer whatsappNumber={settings.whatsapp} whatsapp={general} />
-      <WhatsAppFab href={general} />
     </>
   );
 }

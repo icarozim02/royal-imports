@@ -55,7 +55,8 @@ export function ProductCard({
             faceClassName="px-2.5 py-1.5 pr-5"
             data-card-strip=""
           >
-            <span className="block font-typed text-[0.75rem] leading-tight lg:text-[0.8125rem]">
+            {/* Uma linha só: fita de duas linhas desalinhava nome e preço entre os cards. */}
+            <span className="block truncate font-typed text-[0.75rem] leading-tight lg:text-[0.8125rem]">
               {strip.label ? <span className="text-muted">{strip.label}: </span> : null}
               {strip.items.map((t, i) => (
                 // No celular a fita leva só dois itens, para não cobrir a foto.

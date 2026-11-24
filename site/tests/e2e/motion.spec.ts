@@ -131,7 +131,7 @@ test("com movimento, preço do hero e preço abaixo da dobra ficam visíveis ant
 
 test("título do hero tem nome acessível inteiro, palavras soltas ficam fora da árvore", async ({ page }) => {
   await page.goto("/");
-  const title = "Perfume árabe original. O melhor preço da região.";
+  const title = "Perfumes árabes em Planaltina.";
   const h1 = page.getByRole("heading", { level: 1, name: title, exact: true });
   await expect(h1).toHaveAttribute("aria-label", title);
   const words = h1.locator("[data-hero-word]");
