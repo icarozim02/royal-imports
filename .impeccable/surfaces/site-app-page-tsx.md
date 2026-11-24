@@ -33,3 +33,6 @@ LOTE2 IMAGENS:11 novas principais e7 fotos com caixa, fontes Lattafa/King/Oscar;
 
 
 JORNADA24/11 (substitui a revisão de coleções acima): categorias deixam de usar frasco representativo. Nome/formato/contagem selecionam a lista, produto abre detalhe, WhatsApp leva o item identificado. Hero → catálogo/categorias → ajuda WhatsApp → confiança/loja/FAQ → scooters. Sem faixa de fabricantes, trilho separado ou nota por nota redundante. Brasão reforçado no header e loja; navegação mobile visível, sem FAB cobrindo cards. Metadados compartilhados com painel, sem mudança de enum ou banco. Capturas atuais para-o-gpt/telas/2026-11-24-jornada; validação docs/design/2026-11-24-jornada-validacao.md.
+
+
+DIREÇÃO SEGUINTE SOLICITADA PELO ÍCARO EM24/11: verde na identidade, hero com perfumes e mobilidade, nova copy, categorias sem os quadros atuais, tipografia maior e página /scooters. A direção acima descreve a implementação presente, visualmente rejeitada nesse retorno. Nova proposta e critérios em docs/prompts/ROYAL-CAMPANHA-V3.md e docs/superpowers/plans/2026-11-24-royal-marca-campanha.md. Aguardar execução para registrar como design implementado.

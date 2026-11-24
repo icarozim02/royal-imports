@@ -9,7 +9,7 @@ function phoneLabel(raw: string): string {
 
 export function Footer({ whatsappNumber, whatsapp }: { whatsappNumber: string; whatsapp: string }) {
   return (
-    <footer className="on-ink bg-ink text-paper">
+    <footer className="on-ink bg-royal text-paper">
       <div className="mx-auto w-full max-w-[100rem] px-4 pt-14 pb-28 sm:px-6 lg:px-8 lg:pt-20 lg:pb-16">
         <p className="font-wide text-[clamp(1.75rem,7vw,4.5rem)] leading-none font-semibold tracking-[0.06em]">
           <Brand large />
@@ -42,9 +42,9 @@ export function Footer({ whatsappNumber, whatsapp }: { whatsappNumber: string; w
           <nav aria-label="Rodapé">
             <ul className="flex gap-1">
               {[
-                ["#perfumes", "Perfumes"],
-                ["#loja", "Loja"],
-                ["#scooters", "Scooters"],
+                ["/#perfumes", "Perfumes"],
+                ["/#loja", "Loja"],
+                ["/scooters", "Scooters"],
               ].map(([href, label]) => (
                 <li key={href}>
                   <a href={href} className="inline-flex min-h-11 min-w-11 items-center px-2 hover:text-paper hover:underline">

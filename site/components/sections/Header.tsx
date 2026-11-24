@@ -1,13 +1,12 @@
 import { SearchIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { Brand } from "@/components/ui/Brand";
 
-const NAV = [
-  { href: "#perfumes", label: "Perfumes" },
-  { href: "#loja", label: "Loja" },
-  { href: "#scooters", label: "Scooters" },
-];
-
-export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: string }) {
+export function Header({ notice, whatsapp, scootersPage = false, overlay = false }: { notice: string | null; whatsapp: string; scootersPage?: boolean; overlay?: boolean }) {
+  const NAV = [
+    { href: scootersPage ? "/#perfumes" : "#perfumes", label: "Perfumes" },
+    { href: "/scooters", label: "Scooters" },
+    { href: scootersPage ? "/#loja" : "#loja", label: "Loja" },
+  ];
   return (
     <>
       {notice ? (
@@ -15,10 +14,10 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
           {notice}
         </div>
       ) : null}
-      <header className="site-header sticky top-0 z-30 border-b border-line bg-paper">
+      <header className={`site-header sticky top-0 z-30 border-b ${overlay ? "site-header-campaign border-white/20 bg-[#071B15]/90 text-paper" : "border-line bg-paper"}`}>
         <div className="site-header-inner mx-auto w-full max-w-[100rem] px-4 sm:px-6 lg:px-8">
           <a
-            href="#topo"
+            href={scootersPage ? "/" : "#topo"}
             className="font-wide inline-flex min-h-11 items-center text-[0.95rem] font-semibold tracking-[0.14em] whitespace-nowrap sm:text-base"
             aria-label="Royal Imports, início"
           >
@@ -30,6 +29,7 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
                 <li key={n.href}>
                   <a
                     href={n.href}
+                    aria-current={scootersPage && n.label === "Scooters" ? "page" : undefined}
                     className="inline-flex min-h-11 items-center px-3 text-[0.95rem] decoration-gold hover:underline"
                   >
                     {n.label}
@@ -39,11 +39,11 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
             </ul>
           </nav>
           <div className="header-actions">
-          <a href="#buscar-perfumes" aria-label="Buscar perfumes" className="header-search"><SearchIcon size={20} /><span>Buscar</span></a>
+          <a href={scootersPage ? "/#buscar-perfumes" : "#buscar-perfumes"} aria-label="Buscar perfumes" className="header-search"><SearchIcon size={20} /><span>Buscar</span></a>
           <a
             href={whatsapp}
             data-wa-section="cabecalho"
-            className="inline-flex min-h-11 items-center gap-2 border border-ink px-3 text-sm font-medium transition-colors hover:bg-ink hover:text-paper"
+            className={`inline-flex min-h-11 items-center gap-2 border px-3 text-sm font-medium transition-colors ${overlay ? "border-[#E7D4B4] text-[#E7D4B4] hover:bg-[#E7D4B4] hover:text-[#082A22]" : "border-ink hover:bg-ink hover:text-paper"}`}
           >
             <WhatsAppIcon size={18} />
             <span className="sm:hidden">WhatsApp</span>

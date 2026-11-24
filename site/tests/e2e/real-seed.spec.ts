@@ -25,9 +25,9 @@ test("seed real: hero Yara, vitrine cheia, sem grife e sem rolagem horizontal", 
   for (const width of [390, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/");
-    await expect(page.locator("[data-hero-stage]")).toContainText("Yara");
+    await expect(page.locator("#hero-title")).toHaveAccessibleName("Mobilidade e estilo premium.");
     await expect(page.locator("[data-product-card]")).toHaveCount(8);
-    await expect(page.locator("#scooters")).toContainText("Chegando em breve");
+    await expect(page.locator(".campaign-actions a[href='/scooters']")).toHaveAttribute("href", "/scooters");
     await expect(page.locator("[data-featured]")).toHaveCount(0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     expect(await page.locator("body").innerText()).not.toMatch(forbiddenRegex());

@@ -119,10 +119,10 @@ export function PerfumeShowcase({ products, settings, initialProductId }: {
             id="perfumes-title"
             className="font-wide text-[clamp(2.25rem,7vw,4rem)] leading-none font-light tracking-[-0.035em] lg:col-span-6"
           >
-            Perfumes
+            Encontre seu perfume.
           </h2>
           <p className="max-w-[46ch] text-[1.0625rem] leading-relaxed text-muted lg:col-span-6 lg:justify-self-end">
-            Escolha uma categoria e veja os perfumes. Abra um produto para conhecer as notas ou toque em “Quero este” para falar no WhatsApp.
+            Explore as coleções. Veja as notas de cada perfume e escolha o seu pelo WhatsApp.
           </p>
         </Reveal>
 

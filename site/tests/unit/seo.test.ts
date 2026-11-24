@@ -24,7 +24,7 @@ it("only accepts a clean HTTPS origin and never includes admin URLs", () => {
   process.env.SITE_URL = "https://example.com/";
   process.env.SITE_INDEXABLE = "true";
   delete process.env.VERCEL_ENV;
-  expect(sitemap()).toEqual([{ url: "https://example.com", changeFrequency: "weekly", priority: 1 }]);
+  expect(sitemap()).toEqual([{ url: "https://example.com", changeFrequency: "weekly", priority: 1 }, { url: "https://example.com/scooters", changeFrequency: "weekly", priority: 0.7 }]);
   expect(robots()).toMatchObject({ sitemap: "https://example.com/sitemap.xml" });
 });
 

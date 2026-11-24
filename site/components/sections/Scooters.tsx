@@ -14,7 +14,9 @@ function specs(p: Product) {
   ].filter((x): x is { label: string; value: string; unit: string } => x != null);
 }
 
-export function Scooters({ scooters, settings }: { scooters: Product[]; settings: Settings }) {
+export function Scooters({ scooters, settings, showConcept = true }: { scooters: Product[]; settings: Settings; showConcept?: boolean }) {
+  const inquiry = new URL(whatsappHref(null, settings));
+  inquiry.searchParams.set("text", "Olá! Vi as scooters no site da Royal Imports e quero saber sobre modelos e disponibilidade.");
   return (
     <section id="scooters" aria-labelledby="scooters-title" className="border-t-2 border-scooter">
       <div className="mx-auto w-full max-w-[100rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
@@ -26,8 +28,8 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
         </h2>
 
         {scooters.length === 0 ? (
-          <div className="scooter-editorial mt-8 lg:mt-12">
-            <figure className="scooter-concept"><Image src="/brand/scooter-cidade-conceito-v1.webp" alt="Ilustração de scooter vermelha com banco em pátio urbano claro" width={1200} height={800} sizes="(min-width: 1600px) 900px, (min-width: 1024px) 57vw, 100vw" /><figcaption>Imagem conceitual gerada por IA. Modelos a confirmar.</figcaption></figure>
+          <div className={showConcept ? "scooter-editorial mt-8 lg:mt-12" : "mt-8 max-w-3xl"}>
+            {showConcept ? <figure className="scooter-concept"><Image src="/brand/scooter-cidade-conceito-v1.webp" alt="Ilustração de scooter vermelha com banco em pátio urbano claro" width={1200} height={800} sizes="(min-width: 1600px) 900px, (min-width: 1024px) 57vw, 100vw" /><figcaption>Imagem conceitual gerada por IA. Modelos a confirmar.</figcaption></figure> : null}
             <div className="scooter-editorial-copy">
               <p className="font-wide text-[clamp(1.5rem,4vw,2.5rem)] leading-[1.05] font-medium tracking-[-0.03em] text-scooter">
                 Chegando em breve
@@ -37,7 +39,7 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
               </p>
               <div className="mt-7">
               <a
-                href={whatsappHref(null, settings)}
+                href={inquiry.toString()}
                 data-wa-section="scooters"
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 bg-scooter px-7 font-medium text-paper transition-colors hover:bg-[#9f1f26] sm:w-auto"
               >

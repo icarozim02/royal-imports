@@ -124,3 +124,6 @@ Hero sem nome atrás do frasco e sem faixa decorativa: nome lateral, fotografia 
 Integração de CSS mudou do loader @tailwindcss/turbopack para @tailwindcss/postcss4.3.3: o loader anterior não atualizava a folha servida ao editar globals.css. O teste manual tests/css-hmr.mjs reproduziu a falha e confirmou a atualização após a troca. Preservadas configurações de segurança, upload e imagens remotas existentes.
 
 Validação desta etapa em docs/design/2026-11-24-jornada-validacao.md. As descrições antigas de estado de banco/admin são históricas; a etapa atual preserva os módulos existentes e não faz mutações remotas nem deploy.
+
+
+DIREÇÃO SEGUINTE SOLICITADA PELO ÍCARO EM24/11: verde na identidade, hero com perfumes e mobilidade, nova copy, categorias sem os quadros atuais, tipografia maior e página /scooters. A direção acima descreve a implementação presente, visualmente rejeitada nesse retorno. Nova proposta e critérios em docs/prompts/ROYAL-CAMPANHA-V3.md e docs/superpowers/plans/2026-11-24-royal-marca-campanha.md. Aguardar execução para registrar como design implementado.

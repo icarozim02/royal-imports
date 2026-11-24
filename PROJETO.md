@@ -62,3 +62,15 @@ Junção (Claude, 24/11 01h, a pedido do Ícaro): trabalho do Codex commitado co
 - Com outra sessão editando o mesmo arquivo, commitar só o próprio trecho: montar o arquivo a partir do HEAD e gravar com `git hash-object -w` + `git update-index --cacheinfo`. Testar em cópia (`%TEMP%/royal-copia`, node_modules copiado; junção não serve para o Turbopack).
 - Limpeza de public/ no deploy tem de ser testada de ponta a ponta: um import de JSON de public/ num teste quebrou a checagem de tipos do build.
 - `@tailwindcss/turbopack` servia CSS velho no dev; com `@tailwindcss/postcss` (postcss.config.mjs) a edição de globals.css chega ao navegador sem reiniciar.
+
+
+##24/11 — categorias e novo retorno de direção
+
+Jornada local refatorada: categoria seleciona catálogo, produto abre gaveta; marca reforçada, navegação mobile e ajuda WhatsApp contextual. Metadados compartilhados com painel, sem migration. PostCSS substitui loader Tailwind que não atualizava CSS no preview. Scooter clara provisória gerada por IA, procedência registrada.58unitários/53e2e/8seed, lint/build passaram; orientação ARIA final coberta nos53e2e. Relatório docs/design/2026-11-24-jornada-validacao.md. Capturas telas/2026-11-24-jornada.
+
+Retorno posterior do Ícaro: rejeitou hero/copy/quadros de categoria/excesso de branco e texto pequeno. Solicitou verde, campanha com perfumes e scooter, página /scooters e movimento perceptível. Prompt revisado/humanizer em docs/prompts/ROYAL-CAMPANHA-V3.md; plano docs/superpowers/plans/2026-11-24-royal-marca-campanha.md. Preparados para execução, ainda sem aplicar esta nova direção. Os documentos antigos que fixam paleta sem verde/scooters no fim devem ceder ao pedido novo. Diagnóstico: hero de produção renderiza um slideYara, por isso não gira; o plano trata a seleção e a composição, sem mutar banco. Performance atual da nova jornada não aferida após a última mudança; metaLCP segue pendente até medição nova. Sem deploy nesta etapa.
+
+
+## Última correção de direção do hero
+
+Ícaro rejeitou os blocos e os estudos de showroom/Yara. Quer composição gráfica digital da Royal, contínua e criativa, com perfumes e textos/ações sobre o design; sem Yara no hero, mármore ou cenário de loja. Ler docs/design/2026-11-24-correcao-direcao-hero.md antes de retomar. Estudos não integrados; implementação visual ainda não aprovada.

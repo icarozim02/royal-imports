@@ -18,15 +18,15 @@ test.describe("home", () => {
     });
   }
 
-  test("hero mostra o perfume em destaque e Scooters mostra Chegando em breve", async ({ page }) => {
+  test("hero presents one campaign with working perfume and mobility navigation", async ({ page }) => {
     await page.goto("/");
     const hero = page.locator("#topo");
-    await expect(hero.getByRole("heading", { level: 1 })).toHaveText("Perfumes árabes em Planaltina.");
-    await expect(hero.locator("[data-hero-stage]")).toContainText("Destaque Teste");
-    await expect(hero.getByRole("img", { name: "Destaque Teste, Perfumes Árabes", exact: true })).toBeVisible();
-    await expect(hero.locator("[data-hero-strip]")).toHaveCount(3);
-    await expect(page.locator("#scooters")).toContainText("Chegando em breve");
-    await expect(page.locator("#scooters a[href^='https://wa.me/']")).toHaveCount(1);
+    await expect(hero.getByRole("heading", { level: 1 })).toHaveAccessibleName("Mobilidade e estilo premium.");
+    await expect(hero.locator("picture img")).toBeVisible();
+    await expect(hero.getByRole("link", { name: "Ver perfumes" })).toHaveAttribute("href", "#perfumes");
+    await expect(hero.getByRole("link", { name: "Ver scooters" })).toHaveAttribute("href", "/scooters");
+    await expect(hero).not.toContainText("Yara");
+    await expect(page.locator("#scooters")).toHaveCount(0);
   });
 
   test("Quero este do primeiro card leva ao WhatsApp com o produto", async ({ page }) => {
@@ -37,17 +37,13 @@ test.describe("home", () => {
     expect(decodeURIComponent(href)).toContain("*Destaque Teste*");
   });
 
-  test("hero vende o destaque na primeira dobra sem sobrepor preço e botão", async ({ page }) => {
-    for (const width of [360, 390, 768]) {
-      await page.setViewportSize({ width, height: 844 });
-      await page.goto("/");
-      await page.evaluate(() => document.fonts.ready);
-      const link = page.locator("[data-hero-ctas] a[href^='https://wa.me/']");
-      expect(decodeURIComponent((await link.getAttribute("href"))!)).toContain("*Destaque Teste*");
-      const cta = (await link.boundingBox())!;
-      const price = (await page.locator("[data-hero-price]").boundingBox())!;
-      expect(cta.y + cta.height, `${width}px: CTA na primeira dobra`).toBeLessThanOrEqual(844);
-      expect(cta.y >= price.y + price.height || cta.x >= price.x + price.width).toBe(true);
+  test("campaign navigation fits the first viewport without overlapping", async ({ page }) => {
+    for (const width of [360,390,768]) {
+      await page.setViewportSize({width,height:844}); await page.goto("/");
+      const links = page.locator(".campaign-actions a");
+      for (const link of await links.all()) await expect(link).toBeInViewport();
+      const first=(await links.nth(0).boundingBox())!; const second=(await links.nth(1).boundingBox())!;
+      expect(first.x+first.width<=second.x || first.y+first.height<=second.y).toBe(true);
     }
   });
 
@@ -146,7 +142,7 @@ test.describe("home", () => {
     await page.goto("/");
     const order = await page.locator("main > section[id]").evaluateAll(els => els.map(el => el.id));
     expect(order.indexOf("perfumes")).toBeLessThan(order.indexOf("loja"));
-    expect(order.indexOf("loja")).toBeLessThan(order.indexOf("scooters"));
+    expect(order).not.toContain("scooters");
     await expect(page.locator('[data-catalog-help] a')).toHaveAttribute("href", /^https:\/\/wa.me\//);
     await expect(page.locator("#loja .royal-brand img")).toBeVisible();
   });

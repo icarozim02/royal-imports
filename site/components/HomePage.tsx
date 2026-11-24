@@ -3,13 +3,13 @@ import { Footer } from "@/components/sections/Footer";
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { PerfumeShowcase } from "@/components/sections/PerfumeShowcase";
-import { Scooters } from "@/components/sections/Scooters";
 import { Store } from "@/components/sections/Store";
 import { WhyRoyal } from "@/components/sections/WhyRoyal";
 import { LocalBusinessJsonLd } from "@/components/LocalBusinessJsonLd";
 import { getCatalog } from "@/lib/catalog/source";
-import { heroMode, visibleProducts } from "@/lib/catalog/select";
-import { installmentsFor, whatsappHref } from "@/lib/whatsapp";
+import { visibleProducts } from "@/lib/catalog/select";
+import { whatsappHref } from "@/lib/whatsapp";
+
 
 const PERFUME_LINES = new Set(["arabe_100", "arabic_25", "brand_25"]);
 
@@ -18,14 +18,6 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
   const { products, settings } = await getCatalog();
   const visible = visibleProducts(products);
   const perfumes = visible.filter((p) => PERFUME_LINES.has(p.line));
-  const scooters = visible.filter((p) => p.line === "scooter" && p.status === "ativo");
-  const mode = heroMode(visible);
-
-  // Topo: gira os Destaques do painel (até 8, na ordem do ranking). Sem destaque marcado,
-  // o primeiro perfume à venda com foto; com scooter à venda, as scooters.
-  const marked = perfumes.filter((p) => p.featured && p.status === "ativo" && p.image_path).slice(0, 8);
-  const heroPerfumes = marked.length ? marked : perfumes.filter((p) => p.status === "ativo" && p.image_path).slice(0, 1);
-  const heroProducts = mode === "scooter" ? scooters.slice(0, 8) : heroPerfumes;
   const general = whatsappHref(null, settings);
 
   return (
@@ -37,22 +29,11 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
       >
         Pular para o conteúdo
       </a>
-      <Header notice={settings.notice} whatsapp={general} />
+      <Header notice={settings.notice} whatsapp={general} overlay />
       <main id="conteudo" className="flex-1">
         <Hero
-          mode={mode}
-          title={
-            settings.hero_title ??
-            (mode === "scooter"
-              ? "Scooter elétrica com banco, aqui em Planaltina."
-              : "Perfumes árabes em Planaltina.")
-          }
-          text={
-            settings.hero_text ??
-            "Loja física em Planaltina-DF e envio rastreado para outras cidades. Escolheu? É só chamar no WhatsApp."
-          }
-          slides={heroProducts.map((p) => ({ product: p, installments: installmentsFor(p, settings), whatsapp: whatsappHref(p, settings) }))}
-          whatsapp={general}
+          title={settings.hero_title ?? "Mobilidade e estilo premium."}
+          text={settings.hero_text ?? "Perfumes importados e scooters elétricas."}
         />
         <PerfumeShowcase
           products={perfumes}
@@ -62,7 +43,6 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
         <WhyRoyal />
         <Store settings={settings} whatsapp={general} />
         <Faq faq={settings.faq} />
-        <Scooters scooters={scooters} settings={settings} />
       </main>
       <Footer whatsappNumber={settings.whatsapp} whatsapp={general} />
     </>

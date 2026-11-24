@@ -4006,5 +4006,27 @@
     "identification": "frasco conferido com a foto do catálogo Royal",
     "status": "preview; autorização comercial pendente",
     "sha256": "25c43b281acbc22a284810e5e40cf941446ec79c3edb33106d3900bf32ff5124"
+  },
+  {
+    "id": "hero-royal-desktop-v1",
+    "file": "hero-royal-desktop-v1.webp",
+    "component": "Hero",
+    "width": 1672,
+    "height": 941,
+    "origin": "Adaptação por IA da referência visual escolhida pelo Ícaro; interface e textos removidos; composição conceitual",
+    "source": "para-o-gpt/retorno/campanha-referencia-escolhida/hero-royal-desktop-v1.png",
+    "status": "provisória; não representa loja, estoque ou modelo confirmado",
+    "sha256": "7ec9f5e00af7dd528c858afb82bb0590f58369e82e18247617ecd17f9df1764a"
+  },
+  {
+    "id": "hero-royal-mobile-v1",
+    "file": "hero-royal-mobile-v1.webp",
+    "component": "Hero",
+    "width": 941,
+    "height": 1672,
+    "origin": "Adaptação por IA da referência visual escolhida pelo Ícaro; interface e textos removidos; composição conceitual",
+    "source": "para-o-gpt/retorno/campanha-referencia-escolhida/hero-royal-mobile-v1.png",
+    "status": "provisória; não representa loja, estoque ou modelo confirmado",
+    "sha256": "58aae927fa211796befdad4d906877e5b1f8f7f561c04c78b675bd036df80acf"
   }
 ]

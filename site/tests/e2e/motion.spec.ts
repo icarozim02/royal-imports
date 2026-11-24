@@ -57,7 +57,7 @@ test.describe("sem JavaScript", () => {
   test("todo o conteúdo visível e preços no texto real", async ({ page }) => {
     await page.goto("/");
     expect(await invisible(page)).toEqual([]);
-    await expect(page.locator("#topo [data-price]")).toHaveText(shown(25990));
+    await expect(page.locator("[data-product-card]").first().locator("[data-price]")).toHaveText(shown(25990));
   });
 });
 
@@ -73,7 +73,7 @@ for (const width of [390, 1440]) {
       await expect(html).toHaveAttribute("data-motion-ready", "");
 
       // O texto real do preço está no DOM desde o começo (a camada que rola é aria-hidden).
-      await expect(page.locator("#topo [data-price-value]")).toHaveText("259,90");
+      await expect(page.locator("[data-product-card]").first().locator("[data-price-value]")).toHaveText("259,90");
       // Prova de que a checagem enxerga o estado escondido: abaixo da dobra ainda há blocos por entrar.
       expect((await invisible(page)).length).toBeGreaterThan(0);
 
@@ -87,7 +87,7 @@ for (const width of [390, 1440]) {
       await expect(page.locator(".price-roll")).toHaveCount(0, { timeout: 5000 });
       await expect(page.locator("[data-price-value][data-roll]:not([data-rolled])")).toHaveCount(0);
 
-      await expect(page.locator("#topo [data-price]")).toHaveText(shown(25990));
+      await expect(page.locator("[data-product-card]").first().locator("[data-price]")).toHaveText(shown(25990));
       const cards = page.locator("[data-product-card]");
       expect(await cards.count()).toBeGreaterThan(0);
       for (const card of await cards.all()) {
@@ -108,10 +108,10 @@ test("com movimento, preço do hero e preço abaixo da dobra ficam visíveis ant
   await page.goto("/");
   await expect(page.locator("html")).toHaveAttribute("data-motion-ready", "");
   // O preço do hero não rola: nasce pronto.
-  await expect(page.locator("#topo [data-price-value]")).not.toHaveAttribute("data-roll", /.*/);
+  await expect(page.locator("#hero-title")).toBeVisible();
   const state = await page.evaluate(() => {
     const color = (el: Element) => getComputedStyle(el).color;
-    const hero = document.querySelector("#topo [data-price-value]")!;
+    const hero = document.querySelector("#hero-title")!;
     const below = [...document.querySelectorAll("[data-product-card] [data-price-value]")].find(
       (el) => el.getBoundingClientRect().top > window.innerHeight,
     );
@@ -131,11 +131,11 @@ test("com movimento, preço do hero e preço abaixo da dobra ficam visíveis ant
 
 test("título do hero tem nome acessível inteiro, palavras soltas ficam fora da árvore", async ({ page }) => {
   await page.goto("/");
-  const title = "Perfumes árabes em Planaltina.";
+  const title = "Mobilidade e estilo premium.";
   const h1 = page.getByRole("heading", { level: 1, name: title, exact: true });
   await expect(h1).toHaveAttribute("aria-label", title);
-  const words = h1.locator("[data-hero-word]");
-  expect(await words.count()).toBe(title.split(" ").length);
+  const words = h1.locator("span[aria-hidden]");
+  expect(await words.count()).toBe(2);
   for (const w of await words.all()) await expect(w).toHaveAttribute("aria-hidden", "true");
 });
 

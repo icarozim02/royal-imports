@@ -33,7 +33,7 @@ Cabeçalho Royal e navegação → hero/destaques → categorias e catálogo →
 - [x] Reforçar a assinatura no cabeçalho e na loja; navegação mobile visível. Scooters fica por último na navegação e na página.
 - [x] Ajustar os rótulos da categoria no painel com a mesma fonte de dados; sem migração ou alteração de preço/volume/marca.
 - [x] Atualizar testes para verificar categoria sem abrir produto, filtros, teclado, sequência e compra contextual. Rodar unitários/e2e/seed/build/lint e capturar mobile/desktop.
-- [x] Repetir a medição de produção depois da nova estrutura, com contexto de dados e porta registrados.
+- [ ] Repetir a medição de produção depois da nova estrutura, com contexto de dados e porta registrados.
 
 ## Revisão
 
@@ -42,3 +42,5 @@ Uma categoria não tem preço de compra nem fotografia de um único perfume. Sel
 Pendências de volume/embalagem/fotografia e direitos comerciais dos relatórios anteriores continuam válidas. Esta etapa não cria Supabase nem publica o site.
 
 Revisão independente: header/ordem/categorias/detalhe/WhatsApp verificados em cinco larguras. P3 de orientação vertical corrigido com ARIA responsivo e setas cima/baixo; teste mobile atualizado. Resultados completos no relatório de validação.
+
+Direção visual substituída pelo retorno posterior do Ícaro: nova campanha verde e /scooters planejadas em2026-11-24-royal-marca-campanha.md. Medição final adiada para a reconstrução; relatório registra os limites.

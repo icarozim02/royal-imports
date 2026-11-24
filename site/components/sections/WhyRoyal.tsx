@@ -10,7 +10,7 @@ const ITEMS = [
 
 export function WhyRoyal() {
   return (
-    <section aria-labelledby="porque-title" className="on-ink bg-ink text-paper">
+    <section aria-labelledby="porque-title" className="on-ink bg-royal text-paper">
       <div className="mx-auto grid w-full max-w-[100rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-24">
         <h2
           id="porque-title"

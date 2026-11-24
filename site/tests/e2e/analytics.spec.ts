@@ -24,8 +24,8 @@ test("clique no WhatsApp registra seção e produto, sem dado pessoal", async ({
   expect(await events(page)).toEqual([["event", { name: "whatsapp_click", data: { section: "gaveta", product: "e2e-promo" } }]]);
 
   await page.goto("/");
-  await page.locator("[data-hero-ctas] a.royal-button").click();
-  expect((await events(page))[0][1]).toEqual({ name: "whatsapp_click", data: { section: "hero", product: "e2e-destaque" } });
+  await page.locator("[data-product-card]").first().getByRole("link").click();
+  expect((await events(page))[0][1]).toEqual({ name: "whatsapp_click", data: { section: "vitrine", product: "e2e-destaque" } });
 });
 
 test("botão geral registra só a seção", async ({ page }) => {

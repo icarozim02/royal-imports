@@ -71,7 +71,7 @@ test("copiar link do perfume copia o endereço /p/<id>", async ({ page, context 
 // LCP: o frasco do hero pede prioridade alta já no HTML e nunca é lazy.
 test("frasco do hero sai com fetchpriority alta", async ({ request }) => {
   const html = await (await request.get("/")).text();
-  const img = html.match(/<div class="hero-bottle">[\s\S]*?<img[^>]*>/)?.[0] ?? "";
+  const img = html.match(/<picture class="campaign-art"[\s\S]*?<img[^>]*>/)?.[0] ?? "";
   expect(img).toContain('fetchPriority="high"');
   expect(img).not.toContain('loading="lazy"');
 });
