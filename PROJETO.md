@@ -17,6 +17,8 @@ CSP de scripts com nonce por resposta e teste de bloqueio/hidratação. Migraç�
 Paleta clara, grafite, dourado pontual, vermelho só scooters. Brand Collection sem grife. Não inventar produto, preço, spec ou depoimento. WhatsApp único CTA de compra. IA pode tratar assets fielmente; estudo de Yara foi rejeitado por alterar rótulo. Origem/manifesto em site/public/brand/. Anexos em para-o-gpt/retorno/ (fora do git).
 
 ## Continuidade
+**Próxima sessão: colar docs/prompts/PROXIMA-SESSAO.md** (A link por perfume, B medição/LCP, C painel Supabase com OK, D publicação com OK).
+
 Fechar materiais de campanha e LCP; depois continuar painel/integração e operação da etapa4. Supabase/projeto remoto e publicação continuam sujeitos a OK específico. Confirmar dados jurídicos, endereço/horário, políticas, domínio e scooters. Preview http://localhost:3100. Comandos em site/: npm test; npm run test:e2e; npm run build; npm run lint. Notas Lighthouse anteriores não valem como medição da nova composição.
 
 SEO local factual/robots/sitemap condicionados a SITE_URL+SITE_INDEXABLE; previews seguem noindex. Ícone de navegador substituído pelo brasão. Últimos checks:34 unitários,39 e2e de borda e8 com catálogo real; build/lint passaram. Ver relatório para limites de desempenho e integração.
