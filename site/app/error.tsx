@@ -22,7 +22,7 @@ export default function ErrorPage({ error, retry }: { error: unknown; retry: () 
         preço e disponibilidade na hora.
       </p>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-        <a href={fallbackWhatsappHref} className="royal-button">
+        <a href={fallbackWhatsappHref} className="royal-button" data-wa-section="erro">
           <WhatsAppIcon size={18} />
           Chamar no WhatsApp
         </a>

@@ -45,7 +45,7 @@ export function Hero({ mode, product, title, text, installments, whatsapp }: {
             {installments && installments > 1 && product.price_cents != null ? <p className="mt-2 text-sm text-muted">até {installments}x sem juros</p> : null}
           </div> : null}
           <div className="hero-actions" data-hero-ctas>
-            <a href={whatsapp} className="royal-button"><WhatsAppIcon size={18} />{product ? `Quero ${mode === "scooter" ? "esta" : "este"}` : "Chamar no WhatsApp"}</a>
+            <a href={whatsapp} className="royal-button" data-wa-section="hero" data-wa-product={product?.id}><WhatsAppIcon size={18} />{product ? `Quero ${mode === "scooter" ? "esta" : "este"}` : "Chamar no WhatsApp"}</a>
             <a href={mode === "scooter" ? "#scooters" : "#perfumes"} className="hero-browse">{mode === "scooter" ? "Ver scooters" : "Ver perfumes"}<ArrowDownIcon size={17} /></a>
           </div>
         </div>

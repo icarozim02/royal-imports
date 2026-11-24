@@ -22,6 +22,7 @@ export function WhatsAppFab({ href }: { href: string }) {
   return (
     <a
       href={href}
+      data-wa-section="flutuante"
       aria-label="Chamar no WhatsApp"
       aria-hidden={hidden || undefined}
       tabIndex={hidden ? -1 : undefined}

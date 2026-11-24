@@ -245,6 +245,7 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
                 </button>
                 <a
                   href={whatsappHref(null, settings)}
+                  data-wa-section="busca-vazia"
                   className="inline-flex min-h-11 items-center justify-center gap-2 bg-ink px-5 font-medium text-paper"
                 >
                   <WhatsAppIcon size={17} />

@@ -91,6 +91,8 @@ export function ProductCard({
         </div>
         <a
           href={href}
+          data-wa-section="vitrine"
+          data-wa-product={p.id}
           className="relative z-10 mt-4 inline-flex min-h-11 w-full items-center justify-center gap-2 bg-ink px-3 text-[0.9375rem] font-medium text-paper transition-colors hover:bg-[#33363a]"
         >
           <WhatsAppIcon size={17} />

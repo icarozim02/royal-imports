@@ -154,6 +154,8 @@ export function ProductSheet({
             </div>
             <a
               href={link}
+              data-wa-section="gaveta"
+              data-wa-product={view.id}
               className="mt-4 inline-flex min-h-12 w-full items-center justify-center gap-2 bg-ink px-4 font-medium text-paper transition-colors hover:bg-[#33363a]"
             >
               <WhatsAppIcon size={18} />

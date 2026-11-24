@@ -73,6 +73,8 @@ export function FeaturedPerfume({
             </div>
             <a
               href={href}
+              data-wa-section="destaque"
+              data-wa-product={product.id}
               className="inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-7 font-medium text-paper transition-colors hover:bg-[#33363a]"
             >
               <WhatsAppIcon size={18} />

@@ -38,6 +38,7 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
               <div className="mt-7">
               <a
                 href={whatsappHref(null, settings)}
+                data-wa-section="scooters"
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 bg-scooter px-7 font-medium text-paper transition-colors hover:bg-[#9f1f26] sm:w-auto"
               >
                 <WhatsAppIcon size={18} />
@@ -83,6 +84,8 @@ export function Scooters({ scooters, settings }: { scooters: Product[]; settings
                     </div>
                     <a
                       href={whatsappHref(p, settings)}
+                      data-wa-section="scooters"
+                      data-wa-product={p.id}
                       className="inline-flex min-h-12 items-center gap-2 bg-scooter px-6 font-medium text-paper hover:bg-[#9f1f26]"
                     >
                       <WhatsAppIcon size={18} />

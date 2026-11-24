@@ -42,6 +42,7 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
           <a href="#buscar-perfumes" aria-label="Buscar perfumes" className="header-search"><SearchIcon size={20} /><span>Buscar</span></a>
           <a
             href={whatsapp}
+            data-wa-section="cabecalho"
             className="inline-flex min-h-11 items-center gap-2 border border-ink px-4 text-sm font-medium transition-colors hover:bg-ink hover:text-paper"
           >
             <WhatsAppIcon size={18} />

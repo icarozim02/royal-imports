@@ -40,6 +40,7 @@ export function Store({ settings, whatsapp }: { settings: Settings; whatsapp: st
             ) : null}
             <a
               href={whatsapp}
+              data-wa-section="loja"
               className={`inline-flex min-h-12 items-center justify-center gap-2 px-6 font-medium ${
                 q ? "border border-ink hover:bg-ink hover:text-paper" : "bg-ink text-paper hover:bg-[#33363a]"
               }`}

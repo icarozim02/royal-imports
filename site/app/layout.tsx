@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo, Courier_Prime, Gelasio } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import { WhatsAppTracking } from "@/components/analytics/WhatsAppTracking";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { MOTION_BOOT } from "@/lib/motion";
 import { headers } from "next/headers";
@@ -59,6 +61,10 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         {children}
         <SmoothScroll />
+        <WhatsAppTracking />
+        {/* Só na Vercel: o script sai de /_vercel/insights (mesma origem, liberado pela CSP).
+            Fora dela o endereço não existe e daria 404 no console. */}
+        {process.env.VERCEL === "1" ? <Analytics /> : null}
       </body>
     </html>
   );

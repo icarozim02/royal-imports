@@ -17,7 +17,7 @@ export function Footer({ whatsappNumber, whatsapp }: { whatsappNumber: string; w
         <div className="mt-10 grid gap-8 border-t border-white/15 pt-8 sm:grid-cols-3">
           <div>
             <p className="font-typed text-xs tracking-[0.14em] text-white/70 uppercase">WhatsApp</p>
-            <a href={whatsapp} className="mt-2 inline-flex min-h-11 items-center gap-2 text-lg hover:underline">
+            <a href={whatsapp} data-wa-section="rodape" className="mt-2 inline-flex min-h-11 items-center gap-2 text-lg hover:underline">
               <WhatsAppIcon size={18} />
               {phoneLabel(whatsappNumber)}
             </a>
