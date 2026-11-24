@@ -40,7 +40,10 @@ Exemplos de especificação: Jet: 32 km/h, 1000 W, até 70 km, bateria de lítio
 ## Fotos a baixar (depois do OK)
 Uma foto principal por modelo que a Royal vender, a partir de `motochefebrasil.com.br/wp-content/uploads/...` (WebP de 600–2100 px, de 50 a 300 KB cada). Vão para `site/public/brand/scooters/`, com origem registrada em `manifest.json` e `ORIGEM.md`, sem retoque.
 
+## Decisão de 24/11/2026
+O Ícaro confirmou que a Royal **ainda não** é revendedora MotoChefe. Por isso nenhuma foto, nome de modelo ou especificação da MotoChefe entra no site. Vale só a estrutura (linhas, card com três números, selos, perguntas), preenchida com o que o Deyvid cadastrar no painel. As fotos só entram se a revenda for fechada.
+
 ## Depende do Deyvid
-- A Royal é revendedora oficial MotoChefe?
+- Fechar ou não a revenda oficial MotoChefe (ou de outra marca).
 - Quais modelos ele vende ou vai vender, cores, preços e parcelamento.
 - Garantia e assistência que ele oferece.
