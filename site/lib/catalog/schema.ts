@@ -14,7 +14,8 @@ export const productSchema: z.ZodType<Product> = z.object({
   size_ml: z.number().nullable(),
   price_cents: z.number().int().nonnegative().nullable(),
   old_price_cents: z.number().int().nonnegative().nullable(),
-  installments: z.number().int().nonnegative().nullable(),
+  // Mesmo limite do banco (1 a 24); vazio usa o padrão da linha.
+  installments: z.number().int().min(1).max(24).nullable(),
   accords: z.array(z.string()),
   notes_top: z.array(z.string()),
   notes_heart: z.array(z.string()),

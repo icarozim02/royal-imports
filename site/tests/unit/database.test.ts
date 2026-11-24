@@ -22,6 +22,7 @@ beforeAll(async () => {
     insert into auth.users values ('${user}'),('${admin}');
   `);
   await db.exec(readFileSync("../supabase/migrations/202611230001_catalog.sql", "utf8"));
+  await db.exec(readFileSync("../supabase/migrations/202611230003_admin_check.sql", "utf8"));
   await db.exec(`insert into private.admins(user_id) values ('${admin}');
     insert into public.products(id,line,name,status,price_cents) values
     ('visible','arabe_100','Público','ativo',10000), ('draft','arabe_100','Rascunho','oculto',20000);
@@ -52,6 +53,16 @@ describe("PostgreSQL grants + RLS", () => {
     expect((await db.query("update public.products set price_cents=21000 where id='draft' returning revision")).rows).toEqual([{ revision: 2 }]);
     await db.exec("reset role");
     expect((await db.query("select actor,action from private.audit_log where entity_id='draft' order by id desc limit 1")).rows).toEqual([{ actor: admin, action: "UPDATE" }]);
+  });
+  it("painel pergunta ao banco: só admin com MFA recebe true; anon nem executa", async () => {
+    await as("anon");
+    await expect(db.query("select public.catalog_admin_status()")).rejects.toThrow(/permission denied/);
+    await as("authenticated", user, "aal2");
+    expect((await db.query("select public.catalog_admin_status() as ok")).rows).toEqual([{ ok: false }]);
+    await as("authenticated", admin, "aal1");
+    expect((await db.query("select public.catalog_admin_status() as ok")).rows).toEqual([{ ok: false }]);
+    await as("authenticated", admin, "aal2");
+    expect((await db.query("select public.catalog_admin_status() as ok")).rows).toEqual([{ ok: true }]);
   });
   it("revocation takes effect even with an existing MFA JWT", async () => {
     await db.exec(`reset role; update private.admins set enabled=false where user_id='${admin}'`);

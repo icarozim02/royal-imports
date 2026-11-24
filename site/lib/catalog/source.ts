@@ -1,6 +1,7 @@
 import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { unstable_cache } from "next/cache";
 import defaultSeed from "../../data/seed.json";
 import { productSchema, seedSchema, settingsSchema } from "./schema";
 import type { Product, Settings } from "./types";
@@ -39,6 +40,15 @@ async function fromSupabase(): Promise<Catalog> {
   };
 }
 
+/** Tag do catálogo no cache do Next; o painel chama updateTag(CATALOG_TAG) ao salvar. */
+export const CATALOG_TAG = "catalog";
+
+// Cada visita não vira consulta ao banco: o catálogo fica no cache do Next até o painel
+// salvar (updateTag) ou passar 1 h. Se o Supabase cair na revalidação, segue a última cópia.
+// Sem cópia nenhuma o erro sobe para app/error.tsx (WhatsApp): o seed não serve de reserva
+// porque teria preço antigo.
+const cachedSupabase = unstable_cache(fromSupabase, ["catalog-v1"], { tags: [CATALOG_TAG], revalidate: 3600 });
+
 export async function getCatalog(): Promise<Catalog> {
-  return catalogMode(process.env) === "supabase" ? fromSupabase() : fromSeed();
+  return catalogMode(process.env) === "supabase" ? cachedSupabase() : fromSeed();
 }

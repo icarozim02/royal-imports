@@ -8,7 +8,7 @@ import { FALLBACK_WHATSAPP, fallbackWhatsappHref } from "../../lib/contact";
 import ErrorPage from "../../app/error";
 
 function cspOf(): string {
-  return proxy(new NextRequest("http://localhost/")).headers.get("content-security-policy") ?? "";
+  return (proxy(new NextRequest("http://localhost/")) as Response).headers.get("content-security-policy") ?? "";
 }
 
 describe("CSP", () => {
