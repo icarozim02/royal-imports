@@ -10,7 +10,8 @@ export default defineConfig({
   webServer: {
     command: "npm run build && npm run start",
     url: "http://localhost:3000",
-    env: { SEED_PATH: "tests/fixtures/seed.e2e.json" },
+    // Supabase vazio de propósito: o .env.local da máquina não pode trocar a fixture pelo banco real.
+    env: { SEED_PATH: "tests/fixtures/seed.e2e.json", NEXT_PUBLIC_SUPABASE_URL: "", NEXT_PUBLIC_SUPABASE_ANON_KEY: "" },
     // A fixture acompanha o processo de teste; a home usa SSR com nonce.
     // Cada rodada sobe seu servidor para não testar outro catálogo por engano.
     reuseExistingServer: false,

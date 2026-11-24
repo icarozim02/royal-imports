@@ -30,7 +30,7 @@ describe("getCatalog (seed)", () => {
     delete process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
     delete process.env.SEED_PATH;
     const { products, settings } = await getCatalog();
-    expect(products.length).toBe(55);
+    expect(products.length).toBe(122);
     expect(settings.whatsapp).toBeTruthy();
     expect(visibleProducts(products).every((p) => p.status !== "oculto")).toBe(true);
   });
