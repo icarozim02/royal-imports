@@ -713,3 +713,25 @@ footer { background: var(--color-royal); }
  .campaign-actions a { min-height: 52px; padding-block: 14px; }
 }
 }
+
+/* Celular: cabeçalho baixo, categorias lado a lado, busca e ordem numa linha. */
+@layer components {
+@media (max-width: 767px) {
+ .site-header-inner { padding-top: 6px; }
+ .site-header .royal-brand img { width: 32px; }
+ .site-header .royal-wordmark, .site-header-campaign .royal-wordmark { font-size: 21px; }
+ .site-header .royal-imports { font-size: 11px; margin-top: 3px; }
+ .site-nav { margin-top: 4px; }
+ .site-nav a { min-height: 40px; }
+ .collection-choices { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 0; margin-top: 24px; background: transparent; border-bottom: 1px solid var(--color-line); }
+ .collection-choice, .collection-choice[aria-selected=true] { display: flex; flex-direction: column; align-items: start; gap: 4px; padding: 12px 8px 14px 0; border: 0; min-height: 44px; }
+ .collection-choice-name { font-size: 16px; line-height: 1.15; }
+ .collection-choice-format { display: none; }
+ .collection-choice-count { font-size: 13px; color: var(--color-muted); }
+ .collection-choice-count svg { display: none; }
+ .catalog-search { grid-template-columns: minmax(0,1fr) 150px; gap: 8px; padding-top: 16px; }
+ .catalog-search label > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+ .catalog-search input, .catalog-search select { height: 46px; padding-inline: 12px; }
+ .catalog-search select { padding-inline: 8px; font-size: 15px; }
+}
+}

@@ -78,8 +78,8 @@ test("category keyboard navigation clears filters without opening a product", as
   await page.getByRole("button", { name: "Promoções", exact: true }).click();
   const first = page.getByRole("tab", { name: "Perfumes Árabes", exact: true });
   await first.focus();
-  await expect(page.getByRole("tablist")).toHaveAttribute("aria-orientation", "vertical");
-  await page.keyboard.press("ArrowDown");
+  await expect(page.getByRole("tablist")).toHaveAttribute("aria-orientation", "horizontal");
+  await page.keyboard.press("ArrowRight");
   await expect(page.getByRole("tab", { name: "Arabic Collection", exact: true })).toBeFocused();
   await expect(page.getByRole("button", { name: "Promoções", exact: true })).toHaveAttribute("aria-pressed", "false");
   await page.keyboard.press("End");

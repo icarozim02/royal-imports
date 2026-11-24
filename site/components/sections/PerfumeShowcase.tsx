@@ -16,7 +16,7 @@ const PAGE = 8;
 type Gender = "feminino" | "masculino" | null;
 
 const pill =
-  "inline-flex min-h-11 items-center px-4 text-[0.9375rem] border transition-colors aria-pressed:bg-ink aria-pressed:text-paper aria-pressed:border-ink";
+  "inline-flex min-h-11 items-center px-3 text-[0.875rem] sm:px-4 sm:text-[0.9375rem] border transition-colors aria-pressed:bg-ink aria-pressed:text-paper aria-pressed:border-ink";
 
 export function PerfumeShowcase({ products, settings, initialProductId }: {
   products: Product[];
