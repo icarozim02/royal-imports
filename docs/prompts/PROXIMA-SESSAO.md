@@ -22,7 +22,7 @@ Hoje o link de um perfume é `/#produto-<id>`. O servidor não vê o `#`, então
 - Voltar/Avançar seguem funcionando: o teste `tests/e2e/discovery.spec.ts` cobre isso.
 - Testes: e2e de `og:image` por produto, e link antigo `#produto-x` continua abrindo a gaveta.
 
-### B. Medição e SEO (Task 11 do plano)
+### B. Medição e SEO (Task 11 do plano): FEITO em 23/11 (evento whatsapp_click; LCP mediano 2,42 s)
 - **Clique no WhatsApp:** evento com produto e seção. Usar só o que funcionar sem cookie de terceiros; a CSP precisa liberar o destino.
 - **LCP:** está em 2,6 s no laboratório e a meta é ≤ 2,5 s. O elemento de LCP é o frasco do hero, com 165×252 px no celular. Medir de novo e otimizar a cadeia crítica, sem tirar o preço da primeira pintura.
 

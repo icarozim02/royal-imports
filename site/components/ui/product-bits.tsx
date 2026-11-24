@@ -139,8 +139,10 @@ export function ProductPhoto({
         alt={alt ?? altFor(p)}
         fill
         sizes={sizes}
-        preload={preload}
-        loading={!preload && eager ? "eager" : undefined}
+        // Frasco do hero (LCP): fetchpriority=high no próprio <img>, que já vem no topo do
+        // HTML. O Next 16 não deixa somar preload e fetchPriority, e o Lighthouse cobrava a prioridade.
+        fetchPriority={preload ? "high" : undefined}
+        loading={preload || eager ? "eager" : undefined}
         className={soldOut ? "grayscale-[0.7] opacity-80" : ""}
       />
     </div>
