@@ -7,6 +7,7 @@ import { useState, useTransition, type FormEvent } from "react";
 import { saveProduct, type ActionResult } from "@/app/admin/actions";
 import { shrinkPhoto } from "@/lib/admin/photo";
 import { formatPrice } from "@/lib/format";
+import { PERFUME_COLLECTIONS } from "@/lib/catalog/collections";
 import { field, primary } from "./AccessForm";
 
 type Editable = {
@@ -63,9 +64,7 @@ export function ProductForm({ product: p }: { product: Editable | null }) {
 
         <label className={label}>Linha
           <select name="line" value={line} onChange={(e) => setLine(e.target.value)} className={field}>
-            <option value="arabe_100">Perfume árabe 100 ml</option>
-            <option value="arabic_25">Arabic Collection 25 ml</option>
-            <option value="brand_25">Brand Collection 25 ml</option>
+            {PERFUME_COLLECTIONS.map(collection => <option key={collection.line} value={collection.line}>{collection.name} · {collection.format}</option>)}
             <option value="scooter">Scooter</option>
           </select>
         </label>

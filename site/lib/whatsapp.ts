@@ -1,15 +1,10 @@
 import { formatPrice } from "./format";
 import { displayName } from "./catalog/select";
 import type { Line, Product, Settings } from "./catalog/types";
+import { PERFUME_COLLECTIONS } from "./catalog/collections";
 
 export const lineLabel = (line: Line): string =>
-  ({
-    arabe_100: "Perfumes Árabes",
-    arabic_25: "Arabic Collection",
-    brand_25: "Brand Collection",
-    scooter: "Scooter",
-    kit: "Kit",
-  })[line];
+  PERFUME_COLLECTIONS.find(collection => collection.line === line)?.name ?? (line === "scooter" ? "Scooter" : "Kit");
 
 export function installmentsFor(p: Product, s: Settings): number {
   return p.installments ?? s.installments_default[p.line];

@@ -1,5 +1,6 @@
 import { ArrowIcon, WhatsAppIcon } from "@/components/ui/icons";
 import type { Settings } from "@/lib/catalog/types";
+import { Brand } from "@/components/ui/Brand";
 
 export function Store({ settings, whatsapp }: { settings: Settings; whatsapp: string }) {
   const { address, hours } = settings;
@@ -9,6 +10,7 @@ export function Store({ settings, whatsapp }: { settings: Settings; whatsapp: st
     <section id="loja" aria-labelledby="loja-title" className="border-t border-line">
       <div className="mx-auto grid w-full max-w-[100rem] gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-24">
         <div className={address ? "lg:col-span-5" : "lg:col-span-8"}>
+          <div className="store-brand" aria-label="Royal Imports"><Brand /></div>
           <h2
             id="loja-title"
             className="font-wide text-[clamp(2rem,6vw,3.5rem)] leading-[1.02] font-light tracking-[-0.035em] text-balance"

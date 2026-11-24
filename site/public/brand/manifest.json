@@ -1461,6 +1461,18 @@
     "bytes": 118760
   },
   {
+    "id": "scooter-cidade-conceito-v1",
+    "file": "scooter-cidade-conceito-v1.webp",
+    "width": 1200,
+    "height": 800,
+    "component": "Scooters",
+    "source": "para-o-gpt/retorno/scooter-cidade-conceito-v1.png",
+    "origin": "Gerada por IA com imagegen integrada; exportação WebP sem recorte",
+    "status": "conceito provisório; não representa modelo ou estoque confirmado",
+    "product_reference": null,
+    "sha256": "61c646c64ece4d035c588a7708c16ca13f0bf8722a2cd0631e5d1593f185f988"
+  },
+  {
     "id": "bc-v1-brand-194",
     "file": "products/brand-194-v1.webp",
     "width": 1600,

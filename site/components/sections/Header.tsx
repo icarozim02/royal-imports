@@ -3,8 +3,8 @@ import { Brand } from "@/components/ui/Brand";
 
 const NAV = [
   { href: "#perfumes", label: "Perfumes" },
-  { href: "#scooters", label: "Scooters" },
   { href: "#loja", label: "Loja" },
+  { href: "#scooters", label: "Scooters" },
 ];
 
 export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: string }) {
@@ -15,8 +15,8 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
           {notice}
         </div>
       ) : null}
-      <header className="sticky top-0 z-30 border-b border-line bg-paper">
-        <div className="mx-auto flex h-16 w-full max-w-[100rem] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <header className="site-header sticky top-0 z-30 border-b border-line bg-paper">
+        <div className="site-header-inner mx-auto w-full max-w-[100rem] px-4 sm:px-6 lg:px-8">
           <a
             href="#topo"
             className="font-wide inline-flex min-h-11 items-center text-[0.95rem] font-semibold tracking-[0.14em] whitespace-nowrap sm:text-base"
@@ -24,7 +24,7 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
           >
             <Brand />
           </a>
-          <nav aria-label="Seções" className="hidden md:block">
+          <nav aria-label="Seções" className="site-nav">
             <ul className="flex items-center gap-1">
               {NAV.map((n) => (
                 <li key={n.href}>
@@ -43,7 +43,7 @@ export function Header({ notice, whatsapp }: { notice: string | null; whatsapp: 
           <a
             href={whatsapp}
             data-wa-section="cabecalho"
-            className="inline-flex min-h-11 items-center gap-2 border border-ink px-4 text-sm font-medium transition-colors hover:bg-ink hover:text-paper"
+            className="inline-flex min-h-11 items-center gap-2 border border-ink px-3 text-sm font-medium transition-colors hover:bg-ink hover:text-paper"
           >
             <WhatsAppIcon size={18} />
             <span className="sm:hidden">WhatsApp</span>

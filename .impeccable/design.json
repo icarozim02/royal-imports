@@ -89,7 +89,7 @@
       "refersTo": "blotter",
       "description": "Notas de perfume numa tira branca chanfrada.",
       "html": "<div class=\"ds-blotter\"><div class=\"ds-blotter-face\"><span>BASE</span><p>Baunilha · Almíscar · Sândalo</p></div></div>",
-      "css": ".ds-blotter{padding:1px;background:var(--color-line,#E4E2DC);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);font-family:var(--font-typed,'Courier Prime',monospace);color:var(--color-ink,#1E2023)}.ds-blotter-face{background:var(--color-strip,#fff);padding:12px 28px 12px 16px;clip-path:polygon(0 0,calc(100% - 13.41px) 0,100% 13.41px,100% calc(100% - 13.41px),calc(100% - 13.41px) 100%,0 100%)}.ds-blotter span{font-size:10px;letter-spacing:.16em;color:var(--color-muted,#5C5E63)}.ds-blotter p{margin:4px 0 0;font-size:14px;line-height:1.25}"
+      "css": ".ds-blotter{padding:1px;background:var(--color-line,#E4E2DC);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);font-family:var(--font-typed,'Archivo',sans-serif);color:var(--color-ink,#1E2023)}.ds-blotter-face{background:var(--color-strip,#fff);padding:12px 28px 12px 16px;clip-path:polygon(0 0,calc(100% - 13.41px) 0,100% 13.41px,100% calc(100% - 13.41px),calc(100% - 13.41px) 100%,0 100%)}.ds-blotter span{font-size:10px;letter-spacing:.16em;color:var(--color-muted,#5C5E63)}.ds-blotter p{margin:4px 0 0;font-size:14px;line-height:1.25}"
     },
     {
       "name": "Moldura de foto",
@@ -97,12 +97,12 @@
       "refersTo": "photo-frame",
       "description": "Superfície clara sem moldura dupla; fotografia e acordes em áreas separadas.",
       "html": "<div class=\"ds-photo-frame\"><span>Fotografia original do produto</span></div>",
-      "css": ".ds-photo-frame{aspect-ratio:4/5;max-width:240px;padding:5%;border:0;background:#F7F7F7;color:var(--color-muted,#5C5E63);font-family:var(--font-typed,'Courier Prime',monospace);display:grid;place-items:center;text-align:center;border-radius:0}.ds-photo-frame span{font-size:12px;line-height:1.4}"
+      "css": ".ds-photo-frame{aspect-ratio:4/5;max-width:240px;padding:5%;border:0;background:#F7F7F7;color:var(--color-muted,#5C5E63);font-family:var(--font-typed,'Archivo',sans-serif);display:grid;place-items:center;text-align:center;border-radius:0}.ds-photo-frame span{font-size:12px;line-height:1.4}"
     }
   ],
   "narrative": {
-    "direction": "Campanha clara de produto; foto dominante, escala de nome/preço e WhatsApp contextual. Fita limitada a acordes/notas.",
+    "direction": "Campanha clara de produto; categorias reunidas ao catálogo, seleção separada do detalhe, WhatsApp contextual e mobilidade no final. Brasão presente no cabeçalho, loja e rodapé.",
     "source": "DESIGN.md",
-    "limitations": "30 dos43 árabes com fonte curada;13 com imagem antiga e12 itens25ml aguardando foto física. Fotos externas provisórias e direitos comerciais pendentes; banco/admin remotos não entregues."
+    "limitations": "Fotografias externas e identidade autoral provisórias; confirmar direitos e dados comerciais pendentes antes da publicação. Catálogo do painel pode ser posterior aos lotes locais. Esta revisão preserva backend existente e não faz deploy."
   }
 }

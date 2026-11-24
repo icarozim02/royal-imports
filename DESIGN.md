@@ -25,7 +25,7 @@ typography:
     fontSize: "1rem"
     fontWeight: 400
   label:
-    fontFamily: "Courier Prime, monospace"
+    fontFamily: "Archivo, sans-serif"
     fontSize: "0.75rem"
 rounded:
   square: "0px"
@@ -58,17 +58,17 @@ Direção V2, 23/11/2026. Página pública em modo Persuade. Referências priori
 
 Base #F8F8F6, grafite #1E2023, dourado #A7834B pontual, vermelho #BE262E exclusivo de mobilidade. Superfície fotográfica #F6F6F6 e plano lateral greige #EBE7E3. Sem fundo escuro dominante, texto em imagem, Royal em embalagem de terceiros ou selo/review inventado.
 
-Coroa, escudo e R em SVG autoral provisório, criado a pedido do Ícaro; não é o arquivo original da marca. Assinatura Royal (e só ela) em Gelasio, com as métricas da Georgia e servida pelo site, para não trocar de fonte no Android; Georgia fica como fallback. Archivo variável para leitura, títulos de traço firme e preços tabulares. Courier Prime somente metadados, códigos e notas. Títulos peso400; preço600; leitura de corpo 15–17px.
+Coroa, escudo e R em SVG autoral provisório, criado a pedido do Ícaro; não é o arquivo original da marca. Assinatura Royal (e só ela) em Gelasio, com as métricas da Georgia e servida pelo site, para não trocar de fonte no Android; Georgia fica como fallback. Archivo variável para leitura, títulos de traço firme e preços tabulares. Archivo também nos metadados, códigos e notas. Títulos peso400; preço600; leitura de corpo 15–17px.
 
 ## Abertura
 
-Desktop: largura máxima1600px, grid39%/61%, palco650px, gutter32px. Título e descrição/decisão à esquerda; frasco real dominante e nome tipográfico ampliado ao fundo à direita. Fotografia não inclina, não distorce e não usa blend que imprima letras sobre o frasco. A faixa de notas é alinhada na base, sem leque ornamental.
+Desktop: largura máxima1600px, grid39%/61%, palco650px, gutter32px. Título e descrição/decisão à esquerda; frasco real dominante e nome tipográfico ampliado ao lado do frasco à direita. Fotografia não inclina, não distorce e não usa blend que imprima letras sobre o frasco. A faixa de notas é alinhada na base, sem leque ornamental.
 
-Mobile: título, palco310px, identificação e notas, preço/WhatsApp contextual. A decisão quebra linha quando o conteúdo pede; não reduzir alvos de toque para forçar encaixe. CTA principal e preço no HTML inicial. Foto com fetchpriority high/eager só no LCP; nenhuma espera de animação para ler ou comprar.
+Mobile: título, palco330px, identificação e notas, preço/WhatsApp contextual. A decisão quebra linha quando o conteúdo pede; não reduzir alvos de toque para forçar encaixe. CTA principal e preço no HTML inicial. Foto com fetchpriority high/eager só no LCP; nenhuma espera de animação para ler ou comprar.
 
 ## Catálogo e descoberta
 
-Coleções usam produto identificado: Asad100ml de estúdio, SpectroA020 e BrandNº329 das artes fornecidas. Não há papel/madeira/limão como imagem de categoria. Desktop tem três fotos contidas em quadros quadrados; mobile tem imagem4:5 ao lado da identificação, preço inicial e acesso à linha. Nenhuma embalagem de100ml representa linha25ml. Destaques usam trilho horizontal nativo com toque, setas e teclado, sem autoplay. Busca rotulada por nome/código/marca permitida/família, filtros por linha/gênero/promoção e ordem de preço. Estado vazio limpa filtros e oferece atendimento.
+Categorias usam nome, formato e contagem, sem fotografia de um produto representativo. Seleção atualiza o catálogo, sem abrir detalhe; setas/Home/End funcionam por teclado, com orientação vertical e cima/baixo no mobile. Busca rotulada por nome/código/marca permitida/família, filtros por gênero/promoção e ordem de preço. Estado vazio limpa filtros e oferece atendimento. Sem faixa de fabricantes ou trilho separado interrompendo o catálogo.
 
 Cards preservam nome, volume, preço e parcela. Foto contain4:5; fontes antigas permanecem enquadradas e provisórias. As 18 novas fotos de estúdio vindas da referência têm fundo uniforme, sem moldura interna. Não apresentar as imagens restantes como já padronizadas. Somente código/família na Brand Collection.
 
@@ -78,7 +78,7 @@ Dialog nativo: entrada inferior mobile e lateral desktop, foco protegido, Escape
 
 ## Movimento e controles
 
-Entrada de produto no desktop: translação lateral650ms na curva existente cubic-bezier(.23,1,.32,1), sem desaparecer o conteúdo. Ações150–300ms; pressão120ms. Gaveta300ms entrada/220ms saída com cubic-bezier(.32,.72,0,1); reduced motion fade150ms. Trilho manual conserva navegação sem deslocamento suave em reduced motion. Marcas têm botão de pausa/retomada e ficam estáticas/quebram linha em reduced motion. Sem scroll-jacking.
+Entrada de produto no desktop: translação lateral650ms na curva existente cubic-bezier(.23,1,.32,1), sem desaparecer o conteúdo. Ações150–300ms; pressão120ms. Gaveta300ms entrada/220ms saída com cubic-bezier(.32,.72,0,1); reduced motion fade150ms. Categorias respondem sem animação de deslocamento; o carrossel do hero mantém pausa manual e não gira em reduced motion. Sem scroll-jacking.
 
 Alvos≥44px, foco2px com offset3px, cor de papel em superfícies grafite. Hover de movimento apenas com mouse. Preço principal nunca rola; efeito antigo de dígitos abaixo da dobra permanece opt-in. Fontes e fotos são servidas localmente pelo Next.js.
 
@@ -86,9 +86,9 @@ Alvos≥44px, foco2px com offset3px, cor de papel em superfícies grafite. Hover
 
 Origem, dimensões, hashes e situação em site/public/brand/manifest.json e ORIGEM.md. King: preview local, autorização comercial pendente; não certificamos autoria fotográfica da fonte. Yara conserva fonte oficial. Estudos rejeitados e embalagens divergentes não foram publicados como novos assets aprovados. Scooter conceitual tem legenda visível e Chegando em breve.
 
-Banco/admin remotos e políticas jurídicas definitivas não fazem parte do estado implementado. Controles/testes locais e dependências de implantação estão em docs/security/2026-11-23-controles-e-operacao.md. Validação e capturas atuais em docs/design/2026-11-23-validacao-v2.md.
+Os módulos de banco/admin existentes foram preservados nesta etapa; políticas jurídicas definitivas ainda dependem dos dados reais de operação. Controles/testes locais e dependências de implantação estão em docs/security/2026-11-23-controles-e-operacao.md. Validação e capturas atuais em docs/design/2026-11-23-validacao-v2.md.
 
-A fonte principal mantém Archivo com eixo de peso e carregamento antecipado; o eixo de largura foi removido para reduzir o arquivo crítico de aproximadamente90KB para35KB. Courier permanece secundária sem preload.
+A fonte principal mantém Archivo com eixo de peso e carregamento antecipado; o eixo de largura foi removido para reduzir o arquivo crítico de aproximadamente90KB para35KB. Archivo também atende os rótulos e metadados; Courier foi retirada do carregamento em24/11.
 
 Identidade de navegador: app/icon.svg usa a coroa/R; o favicon padrão Next foi retirado e preservado em retorno/. SEO local usa Store/Planaltina sem rua, horário ou review fictício. SITE_URL e SITE_INDEXABLE controlam canonical/sitemap/indexação; preview da Vercel continua noindex mesmo com variáveis de produção herdadas.
 
@@ -109,3 +109,18 @@ Mais11 árabes receberam fonte de estúdio e sete receberam fotografia com caixa
 Os sete novos primários Lattafa usam escala óptica1,15 para compensar o espaço vazio da fonte quadrada; a mesma compensação vale no contain da galeria. Fotos com caixa usam escala1. O hero continua em escala1. Fotografias novas foram convertidas sem perdas e comparadas pelos pixels RGBA decodificados. Não houve composição com cenário de IA nem redesenho do frasco.
 
 O resultado The Kingdom masculino dourado substitui a divergência anterior com a fonte feminina rosa. Tiara foi confrontado com o frasco Tiara Pink da referência; Attar We Sal com Attar Al Wesal. A nomenclatura do cadastro Royal não mudou. Direitos comerciais permanecem pendentes.
+
+
+## Jornada de compra — 24/11/2026 (estado atual)
+
+Esta revisão substitui as descrições anteriores de tríptico de coleções, trilho de destaques e faixa de marcas. A home reúne a escolha de perfumes numa única seção: hero → categorias/catálogo → ajuda no WhatsApp → confiança/loja/FAQ → scooters → rodapé. Os destaques selecionados no painel continuam no hero; notas e fotografias adicionais ficam no detalhe de cada produto.
+
+Categoria é um controle com nome, formato e contagem real, sem preço ou foto de um SKU. A seleção troca o catálogo e limpa os filtros, sem abrir gaveta. Perfumes Árabes indica frascos originais (sem prometer100ml para toda a linha); Arabic Collection indica25ml; Brand Collection indica código/25ml. Nomes compartilhados com o painel e a mensagem WhatsApp em lib/catalog/collections.ts. IDs, banco, preços e volumes preservados. A busca informa quando pesquisa em todas as categorias.
+
+Navegação Perfumes/Loja/Scooters visível no celular; cabeçalho fixo com brasão maior e WhatsApp acessível. Marca também na seção da loja e no rodapé. O botão flutuante foi retirado para não cobrir os produtos. Categoria ativa usa fundo claro, contorno grafite e filete dourado; roving focus e setas/Home/End. Sem novo movimento na seleção: a resposta deve ser imediata. Preservados os controles de pausa do hero, reduced motion e foco/fechamento da gaveta.
+
+Hero sem nome atrás do frasco e sem faixa decorativa: nome lateral, fotografia fiel e preço pronto. Archivo nos rótulos; Gelasio apenas na assinatura Royal. Scooter conceitual nova, clara, sem marca/texto dentro da imagem, com legenda explícita de IA e modelos a confirmar. Origem em public/brand/ORIGEM.md.
+
+Integração de CSS mudou do loader @tailwindcss/turbopack para @tailwindcss/postcss4.3.3: o loader anterior não atualizava a folha servida ao editar globals.css. O teste manual tests/css-hmr.mjs reproduziu a falha e confirmou a atualização após a troca. Preservadas configurações de segurança, upload e imagens remotas existentes.
+
+Validação desta etapa em docs/design/2026-11-24-jornada-validacao.md. As descrições antigas de estado de banco/admin são históricas; a etapa atual preserva os módulos existentes e não faz mutações remotas nem deploy.

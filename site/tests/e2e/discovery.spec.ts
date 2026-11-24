@@ -1,11 +1,18 @@
 import { expect, test } from "@playwright/test";
 
-test("collections use product imagery and open the matching catalog line", async ({ page }) => {
+test("category selection opens its catalog, not a product", async ({ page }) => {
   await page.goto("/");
-  const section = page.getByRole("region", { name: "Explore as coleções." });
-  await expect(section.locator('.collection-photo img[src*="baunilha"], .collection-photo img[src*="bergamota"], .collection-photo img[src*="madeiras"]')).toHaveCount(0);
-  await section.locator('a[href="#perfumes-brand_25"]').click();
-  await expect(page.getByRole("tab", { name: /Brand Collection/ })).toHaveAttribute("aria-selected", "true");
+  await page.getByRole("navigation", { name: "Seções" }).getByRole("link", { name: "Perfumes", exact: true }).click();
+  const categories = page.getByRole("tablist", { name: "Categorias de perfumes" });
+  await expect(categories.locator("img")).toHaveCount(0);
+  await categories.getByRole("tab", { name: "Brand Collection" }).click();
+  await expect(page.getByRole("tabpanel")).toHaveAccessibleName("Brand Collection");
+  await expect(page.locator("[data-product-card]:not([data-line=brand_25])")).toHaveCount(0);
+  await expect(page.getByRole("dialog")).toBeHidden();
+  await page.locator("[data-product-card] [data-open]").first().click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(categories.getByRole("tab", { name: "Brand Collection" })).toHaveAttribute("aria-selected", "true");
 });
 
 test("header search opens the catalog input on mobile", async ({ page }) => {
@@ -22,7 +29,7 @@ test("global search finds a Brand code without requiring its tab first", async (
   const cards = page.locator("[data-product-card]");
   await expect(cards).toHaveCount(1);
   await expect(cards.first()).toHaveAttribute("data-line", "brand_25");
-  await expect(page.getByRole("tabpanel")).toHaveAccessibleName("Resultados em todas as linhas");
+  await expect(page.getByRole("tabpanel")).toHaveAccessibleName("Resultados em todas as categorias");
 });
 
 test("search combines with filters, resets an empty result, and orders prices", async ({ page }) => {
@@ -64,14 +71,20 @@ test("browser back closes the product and forward restores it", async ({ page })
   await expect(page.getByRole("dialog")).toBeVisible();
 });
 
-test("highlight rail supports controls and reduced-motion navigation", async ({ page }) => {
+test("category keyboard navigation clears filters without opening a product", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
-  const rail = page.getByRole("list", { name: "Perfumes em foco" });
-  await page.getByRole("button", { name: "Próximos destaques" }).click();
-  await expect.poll(() => rail.evaluate(el => el.scrollLeft)).toBeGreaterThan(100);
-  await rail.focus();
-  await page.keyboard.press("ArrowLeft");
-  await expect.poll(() => rail.evaluate(el => el.scrollLeft)).toBe(0);
+  await page.getByRole("button", { name: "Promoções", exact: true }).click();
+  const first = page.getByRole("tab", { name: "Perfumes Árabes", exact: true });
+  await first.focus();
+  await expect(page.getByRole("tablist")).toHaveAttribute("aria-orientation", "vertical");
+  await page.keyboard.press("ArrowDown");
+  await expect(page.getByRole("tab", { name: "Arabic Collection", exact: true })).toBeFocused();
+  await expect(page.getByRole("button", { name: "Promoções", exact: true })).toHaveAttribute("aria-pressed", "false");
+  await page.keyboard.press("End");
+  await expect(page.getByRole("tabpanel")).toHaveAccessibleName("Brand Collection");
+  await page.keyboard.press("Home");
+  await expect(first).toBeFocused();
+  await expect(page.getByRole("dialog")).toBeHidden();
 });

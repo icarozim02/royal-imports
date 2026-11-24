@@ -10,12 +10,9 @@ const nextConfig: NextConfig = {
   images: storage
     ? { remotePatterns: [{ protocol: "https", hostname: storage.hostname, pathname: "/storage/v1/object/public/products/**" }] }
     : undefined,
-  // The CSS loader reused stale output across runs during the V2 redesign.
   experimental: {
     // Foto do painel: o navegador já reduz para ≤1600 px; folga para foto grande sem redução.
     serverActions: { bodySizeLimit: "6mb" },
-    turbopackFileSystemCacheForBuild: false,
-    turbopackFileSystemCacheForDev: false,
   },
   async headers() {
     return [{
@@ -27,14 +24,6 @@ const nextConfig: NextConfig = {
         { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
       ],
     }];
-  },
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
   },
 };
 

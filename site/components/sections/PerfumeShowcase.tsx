@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Reveal } from "@/components/motion/Reveal";
 import { WhatsAppIcon } from "@/components/ui/icons";
 import { visibleProducts } from "@/lib/catalog/select";
@@ -8,27 +8,21 @@ import type { Line, Product, Settings } from "@/lib/catalog/types";
 import { installmentsFor, whatsappHref } from "@/lib/whatsapp";
 import { ProductCard } from "./ProductCard";
 import { ProductSheet } from "./ProductSheet";
-import { ProductHighlights } from "./ProductHighlights";
+import { CollectionSelector } from "./CollectionSelector";
+import { PERFUME_COLLECTIONS, type PerfumeLine } from "@/lib/catalog/collections";
 import { displayName } from "@/lib/catalog/select";
 
-const TABS: { line: Line; name: string; size: string }[] = [
-  { line: "arabe_100", name: "Árabes", size: "100 ml" },
-  { line: "arabic_25", name: "Arabic Collection", size: "25 ml" },
-  { line: "brand_25", name: "Brand Collection", size: "25 ml" },
-];
 const PAGE = 8;
 type Gender = "feminino" | "masculino" | null;
 
 const pill =
   "inline-flex min-h-11 items-center px-4 text-[0.9375rem] border transition-colors aria-pressed:bg-ink aria-pressed:text-paper aria-pressed:border-ink";
 
-export function PerfumeShowcase({ products, settings, initialProductId, highlightExclude = [] }: {
+export function PerfumeShowcase({ products, settings, initialProductId }: {
   products: Product[];
   settings: Settings;
   /** Veio de /p/<id>: o endereço vira /#produto-<id> e a gaveta abre como num link antigo. */
   initialProductId?: string;
-  /** Hero e destaque "nota por nota" já aparecem na página; o trilho mostra outros. */
-  highlightExclude?: string[];
 }) {
   const [line, setLine] = useState<Line>("arabe_100");
   const [gender, setGender] = useState<Gender>(null);
@@ -39,10 +33,9 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
   const [selected, setSelected] = useState<Product | null>(null);
   const [trigger, setTrigger] = useState<HTMLElement | null>(null);
   const sectionRef = useRef<HTMLElement>(null);
-  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const counts = useMemo(
-    () => Object.fromEntries(TABS.map((t) => [t.line, visibleProducts(products, { line: t.line }).length])),
+    () => Object.fromEntries(PERFUME_COLLECTIONS.map((t) => [t.line, visibleProducts(products, { line: t.line }).length])) as Record<PerfumeLine, number>,
     [products],
   );
 
@@ -63,6 +56,8 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
     setLine(l);
     setLimit(PAGE);
     setQuery("");
+    setGender(null);
+    setPromo(false);
   }, []);
 
   // Links "#perfumes-<linha>" (bloco de coleções) abrem a aba certa.
@@ -81,14 +76,6 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
     return () => window.removeEventListener("hashchange", fromHash);
   }, [chooseLine]);
 
-  const onTabKey = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
-    const delta = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
-    if (!delta && e.key !== "Home" && e.key !== "End") return;
-    e.preventDefault();
-    const next = e.key === "Home" ? 0 : e.key === "End" ? TABS.length - 1 : (i + delta + TABS.length) % TABS.length;
-    chooseLine(TABS[next].line);
-    tabRefs.current[next]?.focus();
-  };
 
   const open = useCallback((p: Product, el: HTMLElement) => {
     setTrigger(el);
@@ -122,12 +109,11 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
 
   const shown = list.slice(0, limit);
   const rest = list.length - shown.length;
-  const activeTab = TABS.find((t) => t.line === line)!;
+  const activeTab = PERFUME_COLLECTIONS.find((t) => t.line === line)!;
 
   return (
     <section id="perfumes" ref={sectionRef} aria-labelledby="perfumes-title" className="border-t border-line">
       <div className="mx-auto w-full max-w-[100rem] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <ProductHighlights products={products.filter(p => p.line === "arabe_100" && p.status === "ativo" && p.image_path && !highlightExclude.includes(p.id)).slice(0, 4)} onOpen={open} />
         <Reveal className="grid gap-4 lg:grid-cols-12 lg:items-end">
           <h2
             id="perfumes-title"
@@ -136,45 +122,17 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
             Perfumes
           </h2>
           <p className="max-w-[46ch] text-[1.0625rem] leading-relaxed text-muted lg:col-span-6 lg:justify-self-end">
-            Toque no perfume para ver as notas. Gostou? Toque em “Quero este” e o pedido já vai escrito no WhatsApp.
+            Escolha uma categoria e veja os perfumes. Abra um produto para conhecer as notas ou toque em “Quero este” para falar no WhatsApp.
           </p>
         </Reveal>
 
-        <div role="tablist" aria-label="Linhas de perfume" className="mt-10 grid grid-cols-3 border-b border-line lg:mt-14 lg:flex lg:gap-10">
-          {TABS.map((t, i) => {
-            const active = t.line === line;
-            return (
-              <button
-                key={t.line}
-                ref={(el) => {
-                  tabRefs.current[i] = el;
-                }}
-                id={`tab-${t.line}`}
-                role="tab"
-                type="button"
-                aria-selected={active}
-                aria-controls="vitrine-panel"
-                tabIndex={active ? 0 : -1}
-                onClick={() => chooseLine(t.line)}
-                onKeyDown={(e) => onTabKey(e, i)}
-                className={`-mb-px flex min-h-14 flex-col items-start justify-end gap-0.5 border-b-2 pr-2 pb-3 text-left transition-colors ${
-                  active ? "border-ink text-ink" : "border-transparent text-muted hover:text-ink"
-                }`}
-              >
-                <span className="text-[0.9375rem] leading-tight font-medium lg:text-lg">{t.name}</span>
-                <span className="font-typed text-xs">
-                  {t.size} · {counts[t.line]}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        <CollectionSelector value={line} counts={counts} searching={!!query.trim()} onChange={chooseLine} />
 
         <div className="catalog-search">
           <label className="catalog-query"><span>Encontrar perfume</span><input id="buscar-perfumes" type="search" value={query} maxLength={120} placeholder="Nome, marca, código ou família" onChange={e => { setQuery(e.target.value); setLimit(PAGE); }} /></label>
           <label className="catalog-order"><span>Ordenar por</span><select value={order} onChange={e => setOrder(e.target.value)}><option value="catalog">Ordem do catálogo</option><option value="price-up">Menor preço</option><option value="price-down">Maior preço</option></select></label>
         </div>
-        {query.trim() ? <p className="mt-3 text-sm text-muted">Busca em todas as linhas. Escolha uma coleção para voltar a navegar por linha.</p> : null}
+        {query.trim() ? <p className="mt-3 text-sm text-muted">Busca em todas as categorias. Escolha uma categoria para voltar ao catálogo dela.</p> : null}
         <div className="mt-5 flex flex-wrap items-center gap-2" role="group" aria-label="Filtrar">
           {(
             [
@@ -213,7 +171,11 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
           </p>
         </div>
 
-        <div id="vitrine-panel" role="tabpanel" aria-labelledby={query.trim() ? undefined : `tab-${activeTab.line}`} aria-label={query.trim() ? "Resultados em todas as linhas" : undefined} className="mt-8">
+        <div id="vitrine-panel" role="tabpanel" aria-labelledby={query.trim() ? undefined : `tab-${activeTab.line}`} aria-label={query.trim() ? "Resultados em todas as categorias" : undefined} className="mt-8">
+          <div className="mb-7 border-t border-line pt-6">
+            <h3 className="font-wide text-2xl tracking-tight">{query.trim() ? "Resultados da busca" : activeTab.name}</h3>
+            <p className="mt-2 text-sm text-muted">{query.trim() ? "Perfumes encontrados em todas as categorias." : activeTab.description}</p>
+          </div>
           {shown.length ? (
             <ul className="grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-5 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-7 lg:gap-y-14">
               {shown.map((p) => (
@@ -267,6 +229,10 @@ export function PerfumeShowcase({ products, settings, initialProductId, highligh
               </button>
             </div>
           ) : null}
+        </div>
+        <div data-catalog-help className="catalog-help">
+          <div><h3 className="font-wide text-2xl tracking-tight">Precisa de ajuda para escolher?</h3><p className="mt-2 max-w-[48ch] text-muted">Conte o que você gosta de usar. A Royal Imports te ajuda a encontrar um perfume pelo WhatsApp.</p></div>
+          <a href={whatsappHref(null, settings)} data-wa-section="catalogo-ajuda" className="inline-flex min-h-12 items-center justify-center gap-2 bg-ink px-6 font-medium text-paper hover:bg-[#33363a]"><WhatsAppIcon size={18} />Falar com a Royal Imports</a>
         </div>
       </div>
 

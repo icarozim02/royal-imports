@@ -69,3 +69,10 @@ PNG/JPEG convertidos para WebP sem perdas, sem mudar recorte, dimensão, cor, lu
 Lattafa: sete primários e sete conjuntos com caixa, todos1500×1500. King: Attar Al Wesal, Vulcan Feu e Tiara Pink,1000×1000. Oscar Fragrances: B.A.D Femme,1600×1600. Aliases de nome e correspondência física conferidos nas pranchas; nomes e dados Royal preservados. Uso provisório no preview, autorização comercial pendente.
 
 Restam13 árabes com imagens antigas, detalhados em docs/design/confirmacoes-deyvid-catalogo.md. As fontes de80/85/90/105ml ou de outra marca/variante não foram atribuídas automaticamente ao cadastro100ml Royal.
+
+
+## Mobilidade — 24/11/2026
+
+scooter-cidade-conceito-v1.webp: imagem gerada por IA com imagegen integrada, provisória. Original1536×1024 em para-o-gpt/retorno/scooter-cidade-conceito-v1.png. Exportação1200×800 WebP(q85), sem recorte, via tests/prepare-mobility-image.mjs. Scooter vermelha sem marca em pátio claro, sem texto, sem perfume e sem alegação de modelo em estoque ou lugar real. Legenda visível: Imagem conceitual gerada por IA. Modelos a confirmar. Substitui scooter-conceito na seção de mobilidade; o arquivo antigo fica no acervo. Prompt em docs/prompts/ROYAL-IMAGENS.md.
+
+A revisão de categorias retirou fotos de produtos dos controles de categoria. Não gerou nem alterou frascos. Catálogo de produção pode ter atualizações do painel posteriores aos lotes locais; os números históricos dos relatórios não substituem o conteúdo atual do banco.
