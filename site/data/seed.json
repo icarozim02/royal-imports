@@ -1487,7 +1487,7 @@
         "Cumarina"
       ],
       "specs": null,
-      "image_path": "/brand/products/durrat-al-aroos-official-v1.webp",
+      "image_path": "/brand/products/durrat-al-aroos-loja-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 400
@@ -1523,7 +1523,7 @@
         "Notas amadeiradas"
       ],
       "specs": null,
-      "image_path": "/catalog/ameerat-al-arab.webp",
+      "image_path": "/brand/products/ameerat-al-arab-loja-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 410
@@ -1632,7 +1632,7 @@
         "Âmbar"
       ],
       "specs": null,
-      "image_path": "/brand/products/brand-126-v1.webp",
+      "image_path": "/brand/products/brand-126-loja-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 10
@@ -1815,10 +1815,10 @@
       "sort": 60
     },
     {
-      "id": "brand-105",
+      "id": "brand-007",
       "line": "brand_25",
-      "name": "Brand Collection Nº 105",
-      "code": "105",
+      "name": "Brand Collection Nº 007",
+      "code": "007",
       "family": null,
       "brand": null,
       "gender": "feminino",
@@ -1828,22 +1828,31 @@
       "installments": null,
       "accords": [],
       "notes_top": [
-        "Framboesa",
-        "Néroli",
-        "Limão de Amalfi"
+        "Magnólia",
+        "Melão",
+        "Pêssego",
+        "Pera",
+        "Bergamota",
+        "Tangerina"
       ],
       "notes_heart": [
+        "Tuberosa",
+        "Ameixa",
+        "Violeta",
+        "Orquídea",
+        "Frésia",
         "Jasmim",
-        "Flor de Laranjeira Africana",
-        "Gardênia"
+        "Lírio-do-vale",
+        "Rosa"
       ],
       "notes_base": [
-        "Mel Branco",
-        "Patchouli",
-        "Âmbar"
+        "Almíscar",
+        "Baunilha",
+        "Cedro",
+        "Amora"
       ],
       "specs": null,
-      "image_path": "/brand/products/brand-105-v1-frasco.webp",
+      "image_path": "/brand/products/brand-007-loja-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 70
@@ -1883,6 +1892,62 @@
       "sort": 80
     },
     {
+      "id": "brand-105",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 105",
+      "code": "105",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Framboesa",
+        "Néroli",
+        "Limão de Amalfi"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Flor de Laranjeira Africana",
+        "Gardênia"
+      ],
+      "notes_base": [
+        "Mel Branco",
+        "Patchouli",
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-105-v1-frasco.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 90
+    },
+    {
+      "id": "brand-387",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 387",
+      "code": "387",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-387-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 100
+    },
+    {
       "id": "brand-027",
       "line": "brand_25",
       "name": "Brand Collection Nº 027",
@@ -1918,7 +1983,7 @@
       "image_path": "/brand/products/brand-027-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 90
+      "sort": 110
     },
     {
       "id": "brand-008",
@@ -1954,7 +2019,7 @@
       "image_path": "/brand/products/brand-008-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 100
+      "sort": 120
     },
     {
       "id": "brand-136",
@@ -1990,7 +2055,7 @@
       "image_path": "/brand/products/brand-136-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 110
+      "sort": 130
     },
     {
       "id": "brand-296",
@@ -2020,7 +2085,51 @@
       "image_path": "/brand/products/brand-296-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 120
+      "sort": 140
+    },
+    {
+      "id": "brand-374",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 374",
+      "code": "374",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-374-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 150
+    },
+    {
+      "id": "brand-054",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 054",
+      "code": "054",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-054-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 160
     },
     {
       "id": "brand-097",
@@ -2055,7 +2164,7 @@
       "image_path": "/brand/products/brand-097-v1.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 130
+      "sort": 170
     },
     {
       "id": "brand-427",
@@ -2092,7 +2201,7 @@
       "image_path": "/brand/products/brand-427-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 140
+      "sort": 180
     },
     {
       "id": "brand-373",
@@ -2124,7 +2233,7 @@
       "image_path": "/brand/products/brand-373-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 150
+      "sort": 190
     },
     {
       "id": "brand-350",
@@ -2155,7 +2264,7 @@
       "image_path": "/brand/products/brand-350-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 160
+      "sort": 200
     },
     {
       "id": "brand-159",
@@ -2191,7 +2300,190 @@
       "image_path": "/brand/products/brand-159-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 170
+      "sort": 210
+    },
+    {
+      "id": "brand-181",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 181",
+      "code": "181",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-181-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 220
+    },
+    {
+      "id": "brand-424",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 424",
+      "code": "424",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Sálvia Esclaréia",
+        "Pimenta Rosa",
+        "Acorde Verde"
+      ],
+      "notes_heart": [
+        "Jasmim",
+        "Flor de Laranjeira",
+        "Óleo de Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Benjoim",
+        "Almíscar"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-424-v1-frasco.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 230
+    },
+    {
+      "id": "brand-214",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 214",
+      "code": "214",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 9990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Limão",
+        "Pimenta Preta",
+        "Hortelã"
+      ],
+      "notes_heart": [
+        "Lavanda",
+        "Gerânio",
+        "Sálvia Esclareia",
+        "Maçã Verde"
+      ],
+      "notes_base": [
+        "Âmbar",
+        "Cedro",
+        "Patchouli",
+        "Musk"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-214-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 240
+    },
+    {
+      "id": "brand-297",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 297",
+      "code": "297",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Bergamota",
+        "Framboesa"
+      ],
+      "notes_heart": [
+        "Rosa búlgara",
+        "Jasmim sambac",
+        "Acorde de praliné"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Patchouli",
+        "Âmbar",
+        "Madeiras"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-297-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 250
+    },
+    {
+      "id": "brand-386",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 386",
+      "code": "386",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-386-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 260
+    },
+    {
+      "id": "brand-194",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 194",
+      "code": "194",
+      "family": "Floral oriental",
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Pimenta rosa",
+        "Tangerina",
+        "Bergamota"
+      ],
+      "notes_heart": [
+        "Gardênia",
+        "Pelargonium",
+        "Algodão-doce"
+      ],
+      "notes_base": [
+        "Almíscar",
+        "Baunilha",
+        "Sândalo"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-194-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 270
     },
     {
       "id": "brand-285",
@@ -2232,119 +2524,7 @@
       "image_path": "/brand/products/brand-285-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 180
-    },
-    {
-      "id": "brand-424",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 424",
-      "code": "424",
-      "family": null,
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Sálvia Esclaréia",
-        "Pimenta Rosa",
-        "Acorde Verde"
-      ],
-      "notes_heart": [
-        "Jasmim",
-        "Flor de Laranjeira",
-        "Óleo de Rosa"
-      ],
-      "notes_base": [
-        "Baunilha",
-        "Benjoim",
-        "Almíscar"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-424-v1-frasco.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 190
-    },
-    {
-      "id": "brand-190",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 190",
-      "code": "190",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-190-v1-frasco.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 200
-    },
-    {
-      "id": "brand-297",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 297",
-      "code": "297",
-      "family": null,
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 8990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Bergamota",
-        "Framboesa"
-      ],
-      "notes_heart": [
-        "Rosa búlgara",
-        "Jasmim sambac",
-        "Acorde de praliné"
-      ],
-      "notes_base": [
-        "Baunilha",
-        "Patchouli",
-        "Âmbar",
-        "Madeiras"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-297-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 210
-    },
-    {
-      "id": "brand-178",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 178",
-      "code": "178",
-      "family": "Aromática especiada",
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-178-v1-frasco.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 220
+      "sort": 280
     },
     {
       "id": "brand-435",
@@ -2375,7 +2555,42 @@
       "image_path": "/brand/products/brand-435-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 230
+      "sort": 290
+    },
+    {
+      "id": "brand-242",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 242",
+      "code": "242",
+      "family": "Amadeirado aromático",
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Hortelã",
+        "Maçã verde",
+        "Limão siciliano"
+      ],
+      "notes_heart": [
+        "Fava Tonka",
+        "Gerânio",
+        "Ambroxan"
+      ],
+      "notes_base": [
+        "Baunilha de Madagascar",
+        "Vetiver",
+        "Musgo de Carvalho",
+        "Cedro"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-242-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 300
     },
     {
       "id": "brand-382",
@@ -2409,7 +2624,187 @@
       "image_path": "/brand/products/brand-382-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 240
+      "sort": 310
+    },
+    {
+      "id": "brand-190",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 190",
+      "code": "190",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-190-v1-frasco.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 320
+    },
+    {
+      "id": "brand-283",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 283",
+      "code": "283",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Framboesa",
+        "Lichia"
+      ],
+      "notes_heart": [
+        "Rosa Damascena"
+      ],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-283-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 330
+    },
+    {
+      "id": "brand-178",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 178",
+      "code": "178",
+      "family": "Aromática especiada",
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-178-v1-frasco.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 340
+    },
+    {
+      "id": "brand-043",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 043",
+      "code": "043",
+      "family": "Amadeirado oriental",
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Jasmim"
+      ],
+      "notes_heart": [
+        "Notas amadeiradas"
+      ],
+      "notes_base": [
+        "Âmbar"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-043-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 350
+    },
+    {
+      "id": "brand-084",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 084",
+      "code": "084",
+      "family": "Aromático fougère",
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Lavanda",
+        "Bergamota",
+        "Lúcia-lima",
+        "Abacaxi"
+      ],
+      "notes_heart": [
+        "Cumarina",
+        "Musgo de Carvalho",
+        "Gerânio",
+        "Rosa",
+        "Maçã vermelha",
+        "Frutas secas"
+      ],
+      "notes_base": [
+        "Sândalo",
+        "Fava tonka"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-084-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 360
+    },
+    {
+      "id": "brand-246",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 246",
+      "code": "246",
+      "family": null,
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-246-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 370
+    },
+    {
+      "id": "brand-433",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 433",
+      "code": "433",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-433-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 380
     },
     {
       "id": "brand-336",
@@ -2440,7 +2835,29 @@
       "image_path": "/brand/products/brand-336-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 250
+      "sort": 390
+    },
+    {
+      "id": "brand-440",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 440",
+      "code": "440",
+      "family": null,
+      "brand": null,
+      "gender": "masculino",
+      "size_ml": 25,
+      "price_cents": 7990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [],
+      "notes_heart": [],
+      "notes_base": [],
+      "specs": null,
+      "image_path": "/brand/products/brand-440-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 400
     },
     {
       "id": "brand-173",
@@ -2471,7 +2888,37 @@
       "image_path": "/brand/products/brand-173-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 260
+      "sort": 410
+    },
+    {
+      "id": "brand-193",
+      "line": "brand_25",
+      "name": "Brand Collection Nº 193",
+      "code": "193",
+      "family": "Floral frutado",
+      "brand": null,
+      "gender": "feminino",
+      "size_ml": 25,
+      "price_cents": 8990,
+      "old_price_cents": null,
+      "installments": null,
+      "accords": [],
+      "notes_top": [
+        "Lichia",
+        "Groselha vermelha"
+      ],
+      "notes_heart": [
+        "Rosa"
+      ],
+      "notes_base": [
+        "Baunilha",
+        "Vetiver"
+      ],
+      "specs": null,
+      "image_path": "/brand/products/brand-193-loja-v1.webp",
+      "status": "ativo",
+      "featured": false,
+      "sort": 420
     },
     {
       "id": "brand-357",
@@ -2493,7 +2940,7 @@
       "image_path": "/brand/products/brand-357-v1.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 270
+      "sort": 430
     },
     {
       "id": "brand-069",
@@ -2522,7 +2969,7 @@
       "image_path": "/brand/products/brand-069-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 280
+      "sort": 440
     },
     {
       "id": "brand-034",
@@ -2553,7 +3000,7 @@
       "image_path": "/brand/products/brand-034-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 290
+      "sort": 450
     },
     {
       "id": "brand-019",
@@ -2587,7 +3034,7 @@
       "image_path": "/brand/products/brand-019-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 300
+      "sort": 460
     },
     {
       "id": "brand-324",
@@ -2616,7 +3063,7 @@
       "image_path": "/brand/products/brand-324-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 310
+      "sort": 470
     },
     {
       "id": "brand-177",
@@ -2649,7 +3096,7 @@
       "image_path": "/brand/products/brand-177-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 320
+      "sort": 480
     },
     {
       "id": "brand-057",
@@ -2683,7 +3130,7 @@
       "image_path": "/brand/products/brand-057-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 330
+      "sort": 490
     },
     {
       "id": "brand-109",
@@ -2714,7 +3161,7 @@
       "image_path": "/brand/products/brand-109-v1.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 340
+      "sort": 500
     },
     {
       "id": "brand-133",
@@ -2757,7 +3204,7 @@
       "image_path": "/brand/products/brand-133-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 350
+      "sort": 510
     },
     {
       "id": "brand-132",
@@ -2788,7 +3235,7 @@
       "image_path": "/brand/products/brand-132-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 360
+      "sort": 520
     },
     {
       "id": "brand-021",
@@ -2827,7 +3274,7 @@
       "image_path": "/brand/products/brand-021-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 370
+      "sort": 530
     },
     {
       "id": "brand-303",
@@ -2857,7 +3304,7 @@
       "image_path": "/brand/products/brand-303-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 380
+      "sort": 540
     },
     {
       "id": "brand-138",
@@ -2898,7 +3345,7 @@
       "image_path": "/brand/products/brand-138-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 390
+      "sort": 550
     },
     {
       "id": "brand-329",
@@ -2935,7 +3382,7 @@
       "image_path": "/brand/products/brand-329-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 400
+      "sort": 560
     },
     {
       "id": "brand-216",
@@ -2972,7 +3419,7 @@
       "image_path": "/brand/products/brand-216-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 410
+      "sort": 570
     },
     {
       "id": "brand-423",
@@ -3008,7 +3455,7 @@
       "image_path": "/brand/products/brand-423-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 420
+      "sort": 580
     },
     {
       "id": "brand-321",
@@ -3044,29 +3491,7 @@
       "image_path": "/brand/products/brand-321-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 430
-    },
-    {
-      "id": "brand-356",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 356",
-      "code": "356",
-      "family": "Floral",
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-356-v1-frasco.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 440
+      "sort": 590
     },
     {
       "id": "brand-087-80ml",
@@ -3098,7 +3523,7 @@
       "image_path": "/brand/products/brand-087-80ml-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 450
+      "sort": 600
     },
     {
       "id": "brand-087",
@@ -3130,7 +3555,7 @@
       "image_path": "/brand/products/brand-087-v1-frasco.webp",
       "status": "esgotado",
       "featured": false,
-      "sort": 460
+      "sort": 610
     },
     {
       "id": "brand-323",
@@ -3162,7 +3587,7 @@
       "image_path": "/brand/products/brand-323-v1-frasco.webp",
       "status": "esgotado",
       "featured": false,
-      "sort": 470
+      "sort": 620
     },
     {
       "id": "brand-325",
@@ -3193,57 +3618,14 @@
       "image_path": "/brand/products/brand-325-v1-frasco.webp",
       "status": "esgotado",
       "featured": false,
-      "sort": 480
+      "sort": 630
     },
     {
-      "id": "brand-007",
+      "id": "brand-356",
       "line": "brand_25",
-      "name": "Brand Collection Nº 007",
-      "code": "007",
-      "family": null,
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Magnólia",
-        "Melão",
-        "Pêssego",
-        "Pera",
-        "Bergamota",
-        "Tangerina"
-      ],
-      "notes_heart": [
-        "Tuberosa",
-        "Ameixa",
-        "Violeta",
-        "Orquídea",
-        "Frésia",
-        "Jasmim",
-        "Lírio-do-vale",
-        "Rosa"
-      ],
-      "notes_base": [
-        "Almíscar",
-        "Baunilha",
-        "Cedro",
-        "Amora"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-007-v1-frasco.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 490
-    },
-    {
-      "id": "brand-374",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 374",
-      "code": "374",
-      "family": null,
+      "name": "Brand Collection Nº 356",
+      "code": "356",
+      "family": "Floral",
       "brand": null,
       "gender": "feminino",
       "size_ml": 25,
@@ -3255,10 +3637,10 @@
       "notes_heart": [],
       "notes_base": [],
       "specs": null,
-      "image_path": "/brand/products/brand-374-v1.webp",
+      "image_path": "/brand/products/brand-356-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 500
+      "sort": 640
     },
     {
       "id": "brand-340",
@@ -3295,7 +3677,7 @@
       "image_path": "/brand/products/brand-340-v1.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 510
+      "sort": 650
     },
     {
       "id": "brand-267",
@@ -3330,367 +3712,7 @@
       "image_path": "/brand/products/brand-267-v1-frasco.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 520
-    },
-    {
-      "id": "brand-214",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 214",
-      "code": "214",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 9990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Bergamota",
-        "Limão",
-        "Pimenta Preta",
-        "Hortelã"
-      ],
-      "notes_heart": [
-        "Lavanda",
-        "Gerânio",
-        "Sálvia Esclareia",
-        "Maçã Verde"
-      ],
-      "notes_base": [
-        "Âmbar",
-        "Cedro",
-        "Patchouli",
-        "Musk"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-214-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 530
-    },
-    {
-      "id": "brand-194",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 194",
-      "code": "194",
-      "family": "Floral oriental",
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Pimenta rosa",
-        "Tangerina",
-        "Bergamota"
-      ],
-      "notes_heart": [
-        "Gardênia",
-        "Pelargonium",
-        "Algodão-doce"
-      ],
-      "notes_base": [
-        "Almíscar",
-        "Baunilha",
-        "Sândalo"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-194-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 540
-    },
-    {
-      "id": "brand-193",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 193",
-      "code": "193",
-      "family": "Floral frutado",
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 8990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Lichia",
-        "Groselha vermelha"
-      ],
-      "notes_heart": [
-        "Rosa"
-      ],
-      "notes_base": [
-        "Baunilha",
-        "Vetiver"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-193-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 550
-    },
-    {
-      "id": "brand-043",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 043",
-      "code": "043",
-      "family": "Amadeirado oriental",
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Jasmim"
-      ],
-      "notes_heart": [
-        "Notas amadeiradas"
-      ],
-      "notes_base": [
-        "Âmbar"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-043-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 560
-    },
-    {
-      "id": "brand-246",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 246",
-      "code": "246",
-      "family": null,
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-246-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 570
-    },
-    {
-      "id": "brand-283",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 283",
-      "code": "283",
-      "family": null,
-      "brand": null,
-      "gender": "feminino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Framboesa",
-        "Lichia"
-      ],
-      "notes_heart": [
-        "Rosa Damascena"
-      ],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-283-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 580
-    },
-    {
-      "id": "brand-242",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 242",
-      "code": "242",
-      "family": "Amadeirado aromático",
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Hortelã",
-        "Maçã verde",
-        "Limão siciliano"
-      ],
-      "notes_heart": [
-        "Fava Tonka",
-        "Gerânio",
-        "Ambroxan"
-      ],
-      "notes_base": [
-        "Baunilha de Madagascar",
-        "Vetiver",
-        "Musgo de Carvalho",
-        "Cedro"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-242-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 590
-    },
-    {
-      "id": "brand-084",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 084",
-      "code": "084",
-      "family": "Aromático fougère",
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [
-        "Lavanda",
-        "Bergamota",
-        "Lúcia-lima",
-        "Abacaxi"
-      ],
-      "notes_heart": [
-        "Cumarina",
-        "Musgo de Carvalho",
-        "Gerânio",
-        "Rosa",
-        "Maçã vermelha",
-        "Frutas secas"
-      ],
-      "notes_base": [
-        "Sândalo",
-        "Fava tonka"
-      ],
-      "specs": null,
-      "image_path": "/brand/products/brand-084-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 600
-    },
-    {
-      "id": "brand-054",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 054",
-      "code": "054",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 8990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-054-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 610
-    },
-    {
-      "id": "brand-387",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 387",
-      "code": "387",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-387-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 620
-    },
-    {
-      "id": "brand-386",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 386",
-      "code": "386",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-386-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 630
-    },
-    {
-      "id": "brand-433",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 433",
-      "code": "433",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-433-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 640
-    },
-    {
-      "id": "brand-181",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 181",
-      "code": "181",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 8990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-181-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 650
+      "sort": 660
     },
     {
       "id": "brand-070-100ml",
@@ -3728,7 +3750,7 @@
       "image_path": "/brand/products/brand-070-100ml-v1.webp",
       "status": "ativo",
       "featured": false,
-      "sort": 660
+      "sort": 670
     },
     {
       "id": "brand-014",
@@ -3748,28 +3770,6 @@
       "notes_base": [],
       "specs": null,
       "image_path": "/brand/products/brand-014-v1.webp",
-      "status": "ativo",
-      "featured": false,
-      "sort": 670
-    },
-    {
-      "id": "brand-440",
-      "line": "brand_25",
-      "name": "Brand Collection Nº 440",
-      "code": "440",
-      "family": null,
-      "brand": null,
-      "gender": "masculino",
-      "size_ml": 25,
-      "price_cents": 7990,
-      "old_price_cents": null,
-      "installments": null,
-      "accords": [],
-      "notes_top": [],
-      "notes_heart": [],
-      "notes_base": [],
-      "specs": null,
-      "image_path": "/brand/products/brand-440-v1.webp",
       "status": "ativo",
       "featured": false,
       "sort": 680

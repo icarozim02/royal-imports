@@ -233,12 +233,6 @@
       "label": "Frasco e caixa"
     }
   ],
-  "brand-007": [
-    {
-      "src": "/brand/products/brand-007-v1.webp",
-      "label": "Frasco e caixa"
-    }
-  ],
   "brand-356": [
     {
       "src": "/brand/products/brand-356-v1.webp",
@@ -482,6 +476,102 @@
   "arabic-a031": [
     {
       "src": "/brand/products/arabic-a031-v1.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-043": [
+    {
+      "src": "/brand/products/brand-043-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-084": [
+    {
+      "src": "/brand/products/brand-084-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-126": [
+    {
+      "src": "/brand/products/brand-126-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-181": [
+    {
+      "src": "/brand/products/brand-181-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-194": [
+    {
+      "src": "/brand/products/brand-194-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-214": [
+    {
+      "src": "/brand/products/brand-214-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-242": [
+    {
+      "src": "/brand/products/brand-242-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-246": [
+    {
+      "src": "/brand/products/brand-246-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-283": [
+    {
+      "src": "/brand/products/brand-283-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-374": [
+    {
+      "src": "/brand/products/brand-374-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-386": [
+    {
+      "src": "/brand/products/brand-386-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-387": [
+    {
+      "src": "/brand/products/brand-387-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-433": [
+    {
+      "src": "/brand/products/brand-433-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "brand-440": [
+    {
+      "src": "/brand/products/brand-440-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "ameerat-al-arab": [
+    {
+      "src": "/brand/products/ameerat-al-arab-loja-v1-caixa.webp",
+      "label": "Frasco e caixa"
+    }
+  ],
+  "durrat-al-aroos": [
+    {
+      "src": "/brand/products/durrat-al-aroos-loja-v1-caixa.webp",
       "label": "Frasco e caixa"
     }
   ]

@@ -48,6 +48,8 @@ Bloco C + catálogo completo (Claude, 23–24/11 madrugada): Supabase `royal-imp
 
 Vitrine viva (Claude, 24/11): `tools/vitrine_ranking.py` define o ranking (critério no próprio arquivo, sem dado de venda ainda). Os 8 primeiros são Destaque e giram no topo a cada 6 s (HeroShowcase; pausa e pontos; parado com movimento reduzido); cada linha segue o ranking e fotos com cenário ficam no fim. Brand usa o frasco sozinho como foto principal. Deyvid ajusta pelo painel (Destaque e Ordem). Commit 4e094ae; 57 unitários, 53 e2e, 8 reais. Fotos ainda fracas (fim da fila): Durrat, Ameerat, Qaed, Musamam e ~20 Brand de revenda/PDF; precisam de foto do Deyvid ou fonte oficial.
 
+Fotos de estúdio (Claude, 24/11): 19 fotos fracas trocadas por estúdio da distribuidora oficial (brandcollectionatacado.com.br) e da loja Brand Collection (Ameerat, Durrat), conferidas com o catálogo Royal (`tools/apply_store_photos.py`; ordem dos scripts no docstring). Ainda fracas, no fim da fila: Brand 356, 340, 267, 070 100 ml, 014; Arabic A038; árabes Qaed Al Fursan e Musamam (só existem variantes diferentes nas lojas).
+
 ## Aprendido
 - Duas sessões no mesmo projeto: a segunda só edita arquivos que a primeira não tocou e builda numa cópia (build na pasta sobrescreve o preview da outra). Commitar cedo; o V2 passou o dia inteiro fora do git.
 - Next 16 faz streaming dos metadados para navegador comum; robôs da lista htmlLimitedBots (WhatsApp, facebookexternalhit) recebem no `<head>`. Teste de prévia deve mandar o user-agent do WhatsApp.

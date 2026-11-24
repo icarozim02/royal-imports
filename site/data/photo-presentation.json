@@ -1350,5 +1350,215 @@
     "height": 1600,
     "framing": "bottle",
     "surface": "#d7d7d7"
+  },
+  "/brand/products/brand-007-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#d7d7d7"
+  },
+  "/brand/products/brand-043-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#e9e8e4"
+  },
+  "/brand/products/brand-043-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-054-loja-v1.webp": {
+    "width": 1000,
+    "height": 1000,
+    "framing": "bottle",
+    "surface": "#ffffff"
+  },
+  "/brand/products/brand-084-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#ecebe7"
+  },
+  "/brand/products/brand-084-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-126-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#e9e9e9"
+  },
+  "/brand/products/brand-126-loja-v1-caixa.webp": {
+    "width": 1000,
+    "height": 1000,
+    "framing": "package",
+    "surface": "#ffffff"
+  },
+  "/brand/products/brand-181-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#eae9e7"
+  },
+  "/brand/products/brand-181-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-193-loja-v1.webp": {
+    "width": 1000,
+    "height": 1000,
+    "framing": "bottle",
+    "surface": "#cac9c4"
+  },
+  "/brand/products/brand-194-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#eae6e7"
+  },
+  "/brand/products/brand-194-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ede9e8"
+  },
+  "/brand/products/brand-214-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#eaeaea"
+  },
+  "/brand/products/brand-214-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-242-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-242-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-246-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#ecebe9"
+  },
+  "/brand/products/brand-246-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#e9e9e9"
+  },
+  "/brand/products/brand-283-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#f8f7f3"
+  },
+  "/brand/products/brand-283-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f2f2f2"
+  },
+  "/brand/products/brand-374-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#f5f5f3"
+  },
+  "/brand/products/brand-374-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f1f1f1"
+  },
+  "/brand/products/brand-386-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-386-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#ececec"
+  },
+  "/brand/products/brand-387-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#f0f0f0"
+  },
+  "/brand/products/brand-387-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#efefef"
+  },
+  "/brand/products/brand-433-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#f6f5f3"
+  },
+  "/brand/products/brand-433-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f1f1f1"
+  },
+  "/brand/products/brand-440-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#faf8f6"
+  },
+  "/brand/products/brand-440-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f3f3f3"
+  },
+  "/brand/products/ameerat-al-arab-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#fbfbf7"
+  },
+  "/brand/products/ameerat-al-arab-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f0f0f0"
+  },
+  "/brand/products/durrat-al-aroos-loja-v1.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "bottle",
+    "surface": "#f0f0f0"
+  },
+  "/brand/products/durrat-al-aroos-loja-v1-caixa.webp": {
+    "width": 1600,
+    "height": 1600,
+    "framing": "package",
+    "surface": "#f0f0f0"
   }
 }

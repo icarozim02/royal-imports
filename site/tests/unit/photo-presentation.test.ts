@@ -15,8 +15,7 @@ import { canEnlargePhoto } from "../../lib/images/presentation";
 const batch = ["yara", "asad-bourbon", "hawas-kobra"];
 const officialBatches = [
   "club-de-nuit-woman", "club-de-nuit-imperiale", "club-de-nuit-maleka", "club-de-nuit-intense-man",
-  "club-de-nuit-urban-elixir", "club-de-nuit-untold", "infinity-gold", "raneen", "turathi-blue", "durrat-al-aroos",
-  "yara-moi", "eclaire", "khamrah", "asad", "asad-elixir", "fakhar-platin", "maahir-legacy", "art-of-nature-ii",
+  "club-de-nuit-urban-elixir", "club-de-nuit-untold", "infinity-gold", "raneen", "turathi-blue", "yara-moi", "eclaire", "khamrah", "asad", "asad-elixir", "fakhar-platin", "maahir-legacy", "art-of-nature-ii",
   "yum-yum", "historic-olmeda",
 ];
 const MANUFACTURERS = ["armaf.uk", "www.lattafa-usa.com", "br.afnan.com", "afnan.com", "alwataniah.com"];
@@ -84,5 +83,18 @@ it("second studio batch preserves decoded source pixels and native dimensions", 
     expect(pixelHash).toBe((record as { source_pixel_sha256?: string }).source_pixel_sha256);
     const meta = await sharp(bytes).metadata();
     expect([meta.width, meta.height]).toEqual([record.width, record.height]);
+  }
+});
+
+// Fotos fracas trocadas por estúdio da distribuidora/loja Brand Collection (24/11):
+// registradas com origem e hash, frasco como foto principal.
+it("fotos de estúdio da loja estão registradas e íntegras", () => {
+  const store = seed.products.filter(p => p.image_path?.includes("-loja-v1"));
+  expect(store.length).toBeGreaterThanOrEqual(19);
+  for (const p of store) {
+    const record = manifest.find(m => m.file === p.image_path!.slice(7)) as ({ sha256?: string; source?: string } | undefined);
+    expect(record?.source, p.id).toMatch(/brandcollectionatacado|perfumebrandcollection/);
+    const buffer = readFileSync(join(process.cwd(), "public", p.image_path!));
+    expect(createHash("sha256").update(buffer).digest("hex"), p.id).toBe(record!.sha256);
   }
 });

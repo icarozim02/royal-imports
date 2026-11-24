@@ -28,17 +28,18 @@ ORDEM = {
         "victoria", "his-confession", "club-de-nuit-urban-elixir", "raneen", "al-noble-wazeer", "art-of-nature-ii",
         "club-de-nuit-imperiale", "turathi-blue", "club-de-nuit-maleka", "historic-olmeda", "infinity-gold",
         "asad-elixir", "tiara", "fakhar-platin", "intrude", "shagaf-al-ward", "attar-we-sal",
+        "durrat-al-aroos", "ameerat-al-arab",  # foto de estúdio nova (24/11)
         # foto com cenário: fim da linha até chegar foto de estúdio
-        "durrat-al-aroos", "ameerat-al-arab", "qaed-al-fursan", "musamam-white-intense",
+        "qaed-al-fursan", "musamam-white-intense",
     ],
     "brand_25": [f"brand-{c}" for c in [
-        "126", "100", "012", "070", "039", "005", "105", "116", "027", "008", "136", "296", "097", "427", "373", "350",
-        "159", "285", "424", "190", "297", "178", "435", "382", "336", "173", "357", "069", "034", "019", "324", "177",
-        "057", "109", "133", "132", "021", "303", "138", "329", "216", "423", "321", "356", "087-80ml",
+        "126", "100", "012", "070", "039", "005", "007", "116", "105", "387", "027", "008", "136", "296", "374", "054",
+        "097", "427", "373", "350", "159", "181", "424", "214", "297", "386", "194", "285", "435", "242", "382", "190",
+        "283", "178", "043", "084", "246", "433", "336", "440", "173", "193", "357", "069", "034", "019", "324", "177",
+        "057", "109", "133", "132", "021", "303", "138", "329", "216", "423", "321", "087-80ml",
         "087", "323", "325",  # esgotados
-        # foto de revenda com cenário, mão ou loja, e as recortadas do PDF
-        "007", "374", "340", "267", "214", "194", "193", "043", "246", "283", "242", "084", "054", "387", "386",
-        "433", "181", "070-100ml", "014", "440",
+        # foto de revenda com cenário ou recortada do PDF: fim até chegar foto de estúdio
+        "356", "340", "267", "070-100ml", "014",
     ]],
     "arabic_25": [f"arabic-{c}" for c in ["a017", "a020", "a006", "a027", "a022", "a008", "a004", "a021", "a019", "a031", "a038"]],
 }
