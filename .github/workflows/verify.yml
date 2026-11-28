@@ -27,7 +27,8 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm audit --omit=dev --audit-level=low
-      - run: python3 -m unittest discover -s ../tools/tests -v
+      - run: python3 -m unittest discover -s tools/tests -v
+        working-directory: .
       - run: python3 ../tools/scan_secrets.py
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
