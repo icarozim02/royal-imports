@@ -23,6 +23,7 @@ export function SettingsForm({ settings: s }: { settings: S }) {
       <h1 className="text-[1.75rem] leading-tight">Configurações</h1>
       <form onSubmit={submit} className="mt-6 flex flex-col gap-4" noValidate>
         <label className={label}>WhatsApp (com 55 e DDD)<input name="whatsapp" inputMode="tel" defaultValue={s.whatsapp} className={field} /></label>
+        <label className={label}>Confirme o novo WhatsApp, se for alterá-lo<input name="confirm_whatsapp" inputMode="tel" autoComplete="off" className={field} /></label>
         <label className={label}>Endereço da loja<input name="address" defaultValue={s.address ?? ""} className={field} /></label>
         <label className={label}>Horário<input name="hours" defaultValue={s.hours ?? ""} placeholder="Seg a sáb, 9h às 18h" className={field} /></label>
         <label className={label}>Aviso no topo do site (vazio = sem aviso)<input name="notice" defaultValue={s.notice ?? ""} className={field} /></label>

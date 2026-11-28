@@ -26,6 +26,8 @@ beforeAll(async () => {
   await db.exec(`insert into private.admins(user_id) values ('${admin}');
     insert into public.products(id,line,name,status,price_cents) values
     ('visible','arabe_100','Público','ativo',10000), ('draft','arabe_100','Rascunho','oculto',20000);
+    insert into public.settings(whatsapp,installments_default) values
+    ('5561991662978','{"arabe_100":5,"arabic_25":2,"brand_25":2,"scooter":1,"kit":1}');
     insert into private.product_internal(product_id,cost_cents,supplier) values ('visible',100,'privado');`);
 }, 30000);
 afterAll(async () => { await db.close(); });
@@ -43,16 +45,27 @@ describe("PostgreSQL grants + RLS", () => {
     expect((await db.query("update public.products set price_cents=1 returning id")).rows).toEqual([]);
     await expect(db.query("insert into public.products(id,line,name) values ('attack','arabe_100','X')")).rejects.toThrow(/row-level security/);
     await expect(db.query(`insert into private.admins(user_id) values ('${user}')`)).rejects.toThrow(/permission denied/);
+    expect((await db.query("update public.settings set whatsapp='5511999999999' returning whatsapp")).rows).toEqual([]);
+    expect((await db.query("delete from public.products where id='visible'")).rowCount).toBe(0);
   });
   it("approved admin without MFA cannot mutate", async () => {
     await as("authenticated", admin);
     expect((await db.query("update public.products set price_cents=1 returning id")).rows).toEqual([]);
+    expect((await db.query("update public.settings set whatsapp='5511999999999' returning whatsapp")).rows).toEqual([]);
   });
   it("approved MFA admin can update drafts; trigger records revision and author privately", async () => {
     await as("authenticated", admin, "aal2");
     expect((await db.query("update public.products set price_cents=21000 where id='draft' returning revision")).rows).toEqual([{ revision: 2 }]);
     await db.exec("reset role");
     expect((await db.query("select actor,action from private.audit_log where entity_id='draft' order by id desc limit 1")).rows).toEqual([{ actor: admin, action: "UPDATE" }]);
+  });
+  it("records a commercial contact change without exposing the audit log", async () => {
+    await as("authenticated", admin, "aal2");
+    expect((await db.query("update public.settings set whatsapp='5561991662979' returning revision")).rows).toEqual([{ revision: 2 }]);
+    await expect(db.query("select * from private.audit_log")).rejects.toThrow(/permission denied/);
+    await db.exec("reset role");
+    expect((await db.query("select actor, before_data->>'whatsapp' as previous, after_data->>'whatsapp' as current from private.audit_log where entity='settings' order by id desc limit 1")).rows)
+      .toEqual([{ actor: admin, previous: "5561991662978", current: "5561991662979" }]);
   });
   it("painel pergunta ao banco: só admin com MFA recebe true; anon nem executa", async () => {
     await as("anon");

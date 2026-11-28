@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Product, Settings, Line } from "../../lib/catalog/types";
 import { formatPrice, parsePrice } from "../../lib/format";
-import { installmentsFor, whatsappHref } from "../../lib/whatsapp";
+import { installmentsFor, mobilitySearchHref, whatsappHref } from "../../lib/whatsapp";
 import { displayName, heroMode, visibleProducts } from "../../lib/catalog/select";
 import { productSchema, settingsSchema, seedSchema } from "../../lib/catalog/schema";
 
@@ -67,6 +67,23 @@ describe("whatsappHref", () => {
     expect(
       decodeURIComponent(whatsappHref(mk({ size_ml: null, price_cents: null }), settings).slice(prefix.length)),
     ).toBe("Olá! Vi no site o *Yara* (Perfumes Árabes). Ainda tem?");
+  });
+  it("consulta de scooter não promete estoque nem usa mensagem de perfume", () => {
+    const url = whatsappHref(mk({ line: "scooter", name: "Modelo urbano", size_ml: null, price_cents: null }), settings);
+    expect(decodeURIComponent(url)).toContain("Modelo urbano");
+    expect(decodeURIComponent(url)).toContain("disponibilidade, prazo e valor final");
+    expect(decodeURIComponent(url)).not.toContain("Ainda tem?");
+  });
+  it("pedido livre identifica modelo ou link sem coletar dados no site", () => {
+    const url = mobilitySearchHref(settings);
+    expect(url).toMatch(/^https:\/\/wa\.me\/5561991662978\?text=/);
+    expect(decodeURIComponent(url)).toContain("nome ou link do modelo");
+    expect(decodeURIComponent(url)).toContain("minha cidade");
+  });
+  it("pedido por categoria identifica a linha de interesse", () => {
+    const url = mobilitySearchHref(settings, "Ciclomotores");
+    expect(decodeURIComponent(url)).toContain("Ciclomotores");
+    expect(decodeURIComponent(url)).toContain("minha cidade");
   });
 });
 

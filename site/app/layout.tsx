@@ -1,10 +1,5 @@
 import type { Metadata } from "next";
 import { Archivo, Gelasio } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import { WhatsAppTracking } from "@/components/analytics/WhatsAppTracking";
-import { SmoothScroll } from "@/components/motion/SmoothScroll";
-import { MOTION_BOOT } from "@/lib/motion";
-import { headers } from "next/headers";
 import { canIndexSite, siteOrigin } from "@/lib/site-origin";
 import "./globals.css";
 
@@ -38,25 +33,16 @@ export const metadata: Metadata = {
   robots: { index: canIndexSite(), follow: canIndexSite() },
 };
 
-export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const nonce = (await headers()).get("x-nonce") ?? undefined;
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
       className={`${archivo.variable} ${gelasio.variable} h-full antialiased`}
-      // O boot abaixo põe html.motion-ok antes da primeira pintura.
+      // A vitrine injeta seu boot de movimento; o painel não carrega esse código.
       suppressHydrationWarning
     >
-      <head>
-        <script nonce={nonce} dangerouslySetInnerHTML={{ __html: MOTION_BOOT }} />
-      </head>
       <body className="min-h-full flex flex-col">
         {children}
-        <SmoothScroll />
-        <WhatsAppTracking />
-        {/* Só na Vercel: o script sai de /_vercel/insights (mesma origem, liberado pela CSP).
-            Fora dela o endereço não existe e daria 404 no console. */}
-        {process.env.VERCEL === "1" ? <Analytics /> : null}
       </body>
     </html>
   );

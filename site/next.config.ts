@@ -11,8 +11,8 @@ const nextConfig: NextConfig = {
     ? { remotePatterns: [{ protocol: "https", hostname: storage.hostname, pathname: "/storage/v1/object/public/products/**" }] }
     : undefined,
   experimental: {
-    // Foto do painel: o navegador já reduz para ≤1600 px; folga para foto grande sem redução.
-    serverActions: { bodySizeLimit: "6mb" },
+    // 3 MB de foto processada + campos do formulário; abaixo do limite padrão de 4,5 MB da Vercel.
+    serverActions: { bodySizeLimit: "4mb" },
   },
   async headers() {
     return [{

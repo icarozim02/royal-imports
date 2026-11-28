@@ -50,7 +50,11 @@ components:
     backgroundColor: "#F7F7F7"
 ---
 
-# Royal Imports — presença de produto
+# Royal Imports — campanha e catálogo
+
+## Mobilidade sob consulta — 28/11/2026
+
+A rota `/scooters` ganhou orientação por tipo, vitrine condicional, busca de modelo pelo WhatsApp, explicação da proposta e FAQ. A cena principal e a imagem do estado vazio são conceituais e identificadas. Como não há modelo Royal confirmado no seed, a página mostra “Modelos em curadoria”; fotos e dados da LUVVE/MotoChefe não foram incorporados. Detalhes e pendências em `docs/design/2026-11-28-mobilidade-referencias.md`.
 
 Direção V2, 23/11/2026. Página pública em modo Persuade. Referências prioritárias MotoChefe, Atlântico Stor e, por orientação mais recente do Ícaro, The King of Parfums. Produto, preço e conversa no WhatsApp comandam a composição.
 
@@ -62,9 +66,9 @@ Coroa, escudo e R em SVG autoral provisório, criado a pedido do Ícaro; não é
 
 ## Abertura
 
-Desktop: largura máxima1600px, grid39%/61%, palco650px, gutter32px. Título e descrição/decisão à esquerda; frasco real dominante e nome tipográfico ampliado ao lado do frasco à direita. Fotografia não inclina, não distorce e não usa blend que imprima letras sobre o frasco. A faixa de notas é alinhada na base, sem leque ornamental.
+Estado atual24/11: referência escolhida explicitamente pelo Ícaro (401f58ab). Uma composição contínua, scooter vermelha dominante e perfumes secundários, tons taupe/grafite naturais e ouro. A imagem recebe título serifado, links e assinatura em HTML. A marca Royal comanda a abertura; o hero não vende um SKU isolado. Gelasio no título da campanha e assinatura; Archivo no catálogo e controles. Título claro#FFF6E7 e ênfasechampagne#F1DEBB; botão dourado#D4AF6A sobre texto verde#082A22. Verde permanece na marca, navegação e áreas de catálogo/loja, sem recolorir toda a cena.
 
-Mobile: título, palco330px, identificação e notas, preço/WhatsApp contextual. A decisão quebra linha quando o conteúdo pede; não reduzir alvos de toque para forçar encaixe. CTA principal e preço no HTML inicial. Foto com fetchpriority high/eager só no LCP; nenhuma espera de animação para ler ou comprar.
+Desktop1672×941 e mobile941×1672 com art direction. Header fora da fotografia para não cobrir espelhos. Na versão mobile, apenas parede vazia superior é cortada; produtos e rodas permanecem inteiros. Imagens conceituais de IA identificadas, não fotografias comerciais de inventário. Fonte selecionada via picture; prioridade alta somente no LCP. Relatório e limites em docs/design/2026-11-24-campanha-referencia.md.
 
 ## Catálogo e descoberta
 
@@ -127,3 +131,6 @@ Validação desta etapa em docs/design/2026-11-24-jornada-validacao.md. As descr
 
 
 DIREÇÃO SEGUINTE SOLICITADA PELO ÍCARO EM24/11: verde na identidade, hero com perfumes e mobilidade, nova copy, categorias sem os quadros atuais, tipografia maior e página /scooters. A direção acima descreve a implementação presente, visualmente rejeitada nesse retorno. Nova proposta e critérios em docs/prompts/ROYAL-CAMPANHA-V3.md e docs/superpowers/plans/2026-11-24-royal-marca-campanha.md. Aguardar execução para registrar como design implementado.
+
+
+A escolha visual mais recente foi aplicada conforme docs/design/2026-11-24-campanha-referencia.md. Descrições anteriores de hero em blocos/Yara/cenário verde são históricas. Critérios visuais revisados e testes locais passaram; LCP3,204s ainda acima da meta, sem aprovação de publicação.

@@ -74,3 +74,10 @@ Retorno posterior do Ícaro: rejeitou hero/copy/quadros de categoria/excesso de 
 ## Última correção de direção do hero
 
 Ícaro rejeitou os blocos e os estudos de showroom/Yara. Quer composição gráfica digital da Royal, contínua e criativa, com perfumes e textos/ações sobre o design; sem Yara no hero, mármore ou cenário de loja. Ler docs/design/2026-11-24-correcao-direcao-hero.md antes de retomar. Estudos não integrados; implementação visual ainda não aprovada.
+
+
+##24/11 — referência principal aplicada
+
+O Ícaro escolheu a referência401f58ab (scooter vermelha dominante, perfumesapoio, tons neutros e dourado). Essa escolha prevalece sobre a interpretação anterior de hero em blocos e sobre o estudo rejeitado Yara/showroom. Hero agora é uma campanha contínua com backgrounds desktop/mobile limpos e interfaceHTML; semYara no topo e sem preço de SKU atribuído à cena. Catálogo com fotos/preços mantidos. /scooters própria, links e sitemap ajustados. Cena conceitual identificada; não é inventário comercial.
+
+61unitários/55e2e/8seed, lint/build passaram. Revisão independente360–1440 sem cortes/overflow; contraste do destaque corrigido. Produção local3111: Lighthouse93/a11y100,LCP3204ms,CLS0,TBT52ms. MetaLCP pendente, não declarar publicação aprovada. Documentação atual em docs/design/2026-11-24-campanha-referencia.md; originais/assets/procedência em retorno/campanha-referencia-escolhida e public/brand. Sem deploy ou mutation remota.

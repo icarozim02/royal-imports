@@ -5,7 +5,8 @@ import { MAX_IMAGE_BYTES, normalizeProductImage } from "../../lib/images/normali
 it("rejects executable, forged and oversized files before upload", async () => {
   await expect(normalizeProductImage(Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"><script>bad()</script></svg>'))).rejects.toThrow(/JPG, PNG ou WebP/);
   await expect(normalizeProductImage(Buffer.from([255, 216, 255, 0, 0]))).rejects.toThrow(/Não consegui/);
-  await expect(normalizeProductImage(Buffer.alloc(MAX_IMAGE_BYTES + 1))).rejects.toThrow(/12 MB/);
+  expect(MAX_IMAGE_BYTES).toBe(3 * 1024 * 1024);
+  await expect(normalizeProductImage(Buffer.alloc(MAX_IMAGE_BYTES + 1))).rejects.toThrow(/3 MB/);
 });
 
 it("reencodes, strips metadata and scales proportionally without enlarging", async () => {

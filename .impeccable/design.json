@@ -101,8 +101,8 @@
     }
   ],
   "narrative": {
-    "direction": "Campanha clara de produto; categorias reunidas ao catálogo, seleção separada do detalhe, WhatsApp contextual e mobilidade no final. Brasão presente no cabeçalho, loja e rodapé.",
+    "direction": "Campanha contínua conforme referência401f58ab escolhida: scooter vermelha dominante, perfumes secundários, tons taupe/grafite e dourado, HTML sobre imagem; catálogo claro e /scooters própria.",
     "source": "DESIGN.md",
-    "limitations": "Fotografias externas e identidade autoral provisórias; confirmar direitos e dados comerciais pendentes antes da publicação. Catálogo do painel pode ser posterior aos lotes locais. Esta revisão preserva backend existente e não faz deploy."
+    "limitations": "Campanha conceitual de IA identificada; fotos comerciais de scooters e direitos/dados pendentes permanecem. Lighthouse93/100,LCP3.204s,CLS0: metaLCP não cumprida."
   }
 }

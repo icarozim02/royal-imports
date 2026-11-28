@@ -1,38 +1,21 @@
 ---
-version: 1
 slug: "site-app-page-tsx"
-primary_target: "site/app/page.tsx"
-related_targets: ["site/components/HomePage.tsx", "site/components/sections"]
+primary_target: "site/components/HomePage.tsx"
+related_targets: ["site/app/page.tsx", "site/components/sections", "site/app/scooters/page.tsx"]
 ---
 
-# Home — Persuade
+# Royal — campanha, catálogo e mobilidade
 
-## Direction contract
+THESIS: a marca apresenta suas duas áreas em uma campanha contínua; catálogo e WhatsApp conduzem a compra.
 
-THESIS: presença de produto; uma campanha de perfume real dentro de uma loja contemporânea, com fotografia reconhecível, escala forte e preço pronto.
+OWN-WORLD: referência principal401f58ab escolhida pelo Ícaro. Hero taupe/grafite com scooter vermelha e perfumes secundários, título Gelasio claro/champagne e botão dourado. Verde#082A22 na marca/apoios, papel#F8F8F6 no catálogo. Sem Yara como protagonista, Royal em embalagens de terceiros ou interface gravada na imagem.
 
-OWN-WORLD: base clara #F8F8F6, grafite #1E2023, dourado pontual #A7834B, vermelho somente mobilidade. Archivo com peso variável, números tabulares, coroa/R provisórios e Gelasio restrita à assinatura.
+STORY: reconhecer Royal → escolher perfumes ou scooters → escolher categoria/produto → detalhes → WhatsApp. /scooters é página própria, com dados reais ou Chegando em breve.
 
-STORY: reconhecer o frasco, ler o preço, explorar as três linhas, conferir notas/foto e chamar no WhatsApp com o perfume identificado.
+FIRST VIEWPORT: imagem de campanha desktop1672×941 e mobile941×1672; picture art direction, high/eager só no LCP. Cabeçalho fora da imagem para não ocultar espelhos. Textos e links são HTML; objetos inteiros. No mobile só parede vazia superior pode sair do quadro.
 
-FIRST VIEWPORT: grid desktop39/61, limite1600px e gutter32px; fotografia vertical dominante sobre campo claro, nome ampliado ao lado, notas na base. Mobile tem palco330px próprio e decisão compacta. Preço no HTML, independente de JavaScript/movimento.
+SIGNATURE: cena contínua escolhida; categorias grandes numa faixa verde suave; detalhe com foco, Escape e histórico; feedback de seleção e pressão. Movimento reduzido mantém toda navegação/conteúdo. Nenhuma animação bloqueia a compra.
 
-SIGNATURE: apresentação lateral do frasco no desktop; categorias tipográficas reunidas ao catálogo; detalhe com abertura/fechamento contínuos, foco nativo e ampliação real. Sem autoplay no trilho ou bloqueio da rolagem.
+PROOF: fotos/preços do catálogo preservados, WhatsApp contextual e ausência de dados inventados. Hero explicitamente conceitual, não prova de estoque/modelo/local. Imagens e fonte no manifesto/ORIGEM.
 
-FORM: direção pinada pelo Prompt Mestre V2 e referências aprovadas pelo Ícaro; seed:54680479e63e0ced consultado, sem substituir a decisão explícita do usuário por uma direção aleatória. A fita antiga foi rebaixada a notação de acordes; papel/limão não são imagem principal.
-
-PROOF: fotos/dados do catálogo, comparação de embalagem e volume na referência King, preço e WhatsApp contextuais. Sem depoimentos/specs inventados. Novas fotos de fonte externa são provisórias para preview, direitos pendentes; divergências não substituem automaticamente o catálogo.
-
-QUALITY: 360/390/768/1024/1440/1920px, primeira dobra740/844px, foco, sem JS, reduced motion, busca vazia, produto sem foto/notas e esgotado. Ver docs/design/2026-11-23-validacao-v2.md para resultados, inclusive falhas.
-
-REVISÃO COLEÇÕES: Ícaro rejeitou o tríptico de matéria-prima. A navegação agora apresenta frascos identificados do catálogo, com quadros de produto no desktop e composição horizontal no celular. Nenhuma imagem botânica representa uma coleção inteira.
-
-LOTE1 IMAGENS: seis mestres copiados sem alterar bytes, enquadramento controlado por metadados, fundo claro e acordes fora da fotografia. Khamrah na coleção árabe; duas entradas25ml com indicação Fotos em preparação até confirmar embalagem real. As12 unidades25ml usam fallback e as artes originais ficam guardadas. Papel/limão retirados também da loja. Direitos de publicação e24 fontes árabes restantes pendentes. Medição isolada padrão mobile: performance96/a11y100, LCP2,513s, CLS0; LCP ainda ligeiramente acima da meta, sem declarar aprovação.
-
-LOTE2 IMAGENS:11 novas principais e7 fotos com caixa, fontes Lattafa/King/Oscar; pixels da fonte preservados em WebP sem perdas.30 dos43 árabes curados;13 fontes antigas continuam pendentes, além dos12 itens25ml sem fotografia física. Escala óptica1,15 nos novos sete primários Lattafa e no contain da galeria; caixa/hero em1. Relatório docs/design/2026-11-23-lote2-imagens.md. Medição padrão isolada atual93/100, LCP3,046s e CLS0; não usar a nota anterior como atual. Direitos comerciais e informações conflitantes continuam pendentes.
-
-
-JORNADA24/11 (substitui a revisão de coleções acima): categorias deixam de usar frasco representativo. Nome/formato/contagem selecionam a lista, produto abre detalhe, WhatsApp leva o item identificado. Hero → catálogo/categorias → ajuda WhatsApp → confiança/loja/FAQ → scooters. Sem faixa de fabricantes, trilho separado ou nota por nota redundante. Brasão reforçado no header e loja; navegação mobile visível, sem FAB cobrindo cards. Metadados compartilhados com painel, sem mudança de enum ou banco. Capturas atuais para-o-gpt/telas/2026-11-24-jornada; validação docs/design/2026-11-24-jornada-validacao.md.
-
-
-DIREÇÃO SEGUINTE SOLICITADA PELO ÍCARO EM24/11: verde na identidade, hero com perfumes e mobilidade, nova copy, categorias sem os quadros atuais, tipografia maior e página /scooters. A direção acima descreve a implementação presente, visualmente rejeitada nesse retorno. Nova proposta e critérios em docs/prompts/ROYAL-CAMPANHA-V3.md e docs/superpowers/plans/2026-11-24-royal-marca-campanha.md. Aguardar execução para registrar como design implementado.
+QUALITY: home e /scooters360/390/768/1024/1440, sem overflow/cortes;61unitários/55e2e/8seed, lint/build passaram. Revisão independente sem bloqueios de layout; contraste da ênfase corrigido. Lighthouse produção93/100,LCP3,204s,CLS0: LCP pendente. Relatório docs/design/2026-11-24-campanha-referencia.md.

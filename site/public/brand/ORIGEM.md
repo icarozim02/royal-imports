@@ -76,3 +76,12 @@ Restam13 árabes com imagens antigas, detalhados em docs/design/confirmacoes-dey
 scooter-cidade-conceito-v1.webp: imagem gerada por IA com imagegen integrada, provisória. Original1536×1024 em para-o-gpt/retorno/scooter-cidade-conceito-v1.png. Exportação1200×800 WebP(q85), sem recorte, via tests/prepare-mobility-image.mjs. Scooter vermelha sem marca em pátio claro, sem texto, sem perfume e sem alegação de modelo em estoque ou lugar real. Legenda visível: Imagem conceitual gerada por IA. Modelos a confirmar. Substitui scooter-conceito na seção de mobilidade; o arquivo antigo fica no acervo. Prompt em docs/prompts/ROYAL-IMAGENS.md.
 
 A revisão de categorias retirou fotos de produtos dos controles de categoria. Não gerou nem alterou frascos. Catálogo de produção pode ter atualizações do painel posteriores aos lotes locais; os números históricos dos relatórios não substituem o conteúdo atual do banco.
+
+
+## Campanha escolhida pelo Ícaro —24/11/2026
+
+hero-royal-desktop-v1.webp(1672×941,122874bytes) e hero-royal-mobile-v1.webp(941×1672,86100bytes): adaptações por IA da imagem401f58ab escolhida explicitamente pelo usuário. Originais e referência em para-o-gpt/retorno/campanha-referencia-escolhida/. Geração com ferramenta imagegen integrada, sem API/CLI externo. Exportação WebPq85 sem ampliação pelo script tests/prepare-campaign.mjs; hashes no manifesto.
+
+Desktop: preservar composição taupe/grafite, scooter vermelha completa, trio de perfumes secundário e luz; remover toda interface/logo/título/botão, reconstruindo parede vazia. Mobile: mesma campanha em9:16, parte superior vazia para HTML, scooter e perfumes completos na parte inferior. Não acrescentarYara, marcaRoyal nos produtos ou especificações. Prompts associados no relatório docs/design/2026-11-24-campanha-referencia.md e histórico da ferramenta.
+
+Status: cena conceitual de IA provisória, não prova embalagem original, fabricante, modelo, estoque ou loja real. A identificação visível da composição permanece no hero. Não reutilizar como fotografia de um SKU. Fotos reais do catálogo mantidas. Estudos anteriores Yara/showroom não foram integrados.

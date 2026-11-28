@@ -2,6 +2,7 @@
 // As cores RGB de todos os pixels ficam iguais à fonte; só o canal alfa muda.
 // uso (dentro de site/): node scripts/recorte-fundo.cjs <foto> <saida.png> [tolerancia=18] [sombra=46]
 // Feito para as fotos de produto (scooters do Deyvid, frascos): fundo liso e claro, produto inteiro dentro da foto.
+// eslint-disable-next-line @typescript-eslint/no-require-imports -- ferramenta CommonJS executada diretamente pelo Node
 const sharp = require(process.env.SHARP || "sharp");
 const [, , src, out, tolArg, shArg] = process.argv;
 const TOL = Number(tolArg || 18), SH = Number(shArg || 46);

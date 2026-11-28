@@ -1,6 +1,7 @@
 import { ArrowIcon, WhatsAppIcon } from "@/components/ui/icons";
 import type { Settings } from "@/lib/catalog/types";
 import { Brand } from "@/components/ui/Brand";
+import { StoreMap } from "./StoreMap";
 
 export function Store({ settings, whatsapp }: { settings: Settings; whatsapp: string }) {
   const { address, hours } = settings;
@@ -54,13 +55,7 @@ export function Store({ settings, whatsapp }: { settings: Settings; whatsapp: st
         </div>
         {q ? (
           <div className="lg:col-span-7">
-            <iframe
-              title={`Mapa: ${address}`}
-              src={`https://www.google.com/maps?q=${q}&output=embed`}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="aspect-[4/3] w-full border border-line grayscale-[0.4]"
-            />
+            <StoreMap address={address!} />
           </div>
         ) : null}
       </div>

@@ -123,6 +123,11 @@ export type SettingsRow = {
   installments_default: Record<Line, number>;
 };
 
+/** A changed sales destination requires a deliberate second entry. */
+export function confirmWhatsappChange(current: string, next: string, confirmation: string): boolean {
+  return current === next || confirmation.replace(/\D/g, "") === next;
+}
+
 export function readSettings(f: FormData): Result<SettingsRow> {
   const whatsapp = text(f, "whatsapp").replace(/\D/g, "");
   if (whatsapp.length < 12 || whatsapp.length > 15) {

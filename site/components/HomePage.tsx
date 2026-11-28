@@ -6,6 +6,7 @@ import { PerfumeShowcase } from "@/components/sections/PerfumeShowcase";
 import { Store } from "@/components/sections/Store";
 import { WhyRoyal } from "@/components/sections/WhyRoyal";
 import { LocalBusinessJsonLd } from "@/components/LocalBusinessJsonLd";
+import { PublicExperience } from "@/components/PublicExperience";
 import { getCatalog } from "@/lib/catalog/source";
 import { visibleProducts } from "@/lib/catalog/select";
 import { whatsappHref } from "@/lib/whatsapp";
@@ -22,6 +23,7 @@ export async function HomePage({ initialProductId }: { initialProductId?: string
 
   return (
     <>
+      <PublicExperience />
       <LocalBusinessJsonLd phone={settings.whatsapp} />
       <a
         href="#conteudo"

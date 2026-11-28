@@ -9,3 +9,10 @@ test("painel sem banco avisa que está desligado e fica fora do Google", async (
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
   }
 });
+
+test("painel não inicializa o movimento da vitrine", async ({ page }) => {
+  await page.goto("/admin");
+  await expect(page.getByText(/Painel desligado/)).toBeVisible();
+  await expect(page.locator("html")).not.toHaveClass(/motion-ok/);
+  await expect(page.locator("html")).not.toHaveAttribute("data-motion-ready", "");
+});

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseList, readProduct, readSettings, slugify } from "../../lib/admin/input";
+import { confirmWhatsappChange, parseList, readProduct, readSettings, slugify } from "../../lib/admin/input";
 
 const form = (o: Record<string, string | string[]>) => {
   const f = new FormData();
@@ -50,6 +50,12 @@ describe("configurações do painel", () => {
     expect(readSettings(form({ ...ok, whatsapp: "61 9916-2978" })).ok).toBe(false);
     expect(readSettings(form({ ...ok, inst_kit: "0" })).ok).toBe(false);
     expect(readSettings(form({ ...ok, faq_q: "Entregam?", faq_a: "" })).ok).toBe(false);
+  });
+  it("exige repetição do novo WhatsApp, mas não ao manter o número atual", () => {
+    expect(confirmWhatsappChange("5561991662978", "5561991662978", "")).toBe(true);
+    expect(confirmWhatsappChange("5561991662978", "5561991662979", "")).toBe(false);
+    expect(confirmWhatsappChange("5561991662978", "5561991662979", "55 61 99166-2979")).toBe(true);
+    expect(confirmWhatsappChange("5561991662978", "5561991662979", "5561991662978")).toBe(false);
   });
 });
 
